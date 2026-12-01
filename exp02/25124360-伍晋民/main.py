@@ -1,22 +1,4 @@
-"""实验 2：基于 TextCNN 的情感分类（A 随机词嵌入 vs B 实验 1 Word2Vec 初始化）。
-
-本文件把官方参考实现 exp02-textcnn/run_lab.py 与 exp01-word2vec/lab_common.py
-的必要部分合并成一个可独立运行的单文件，逻辑、校验、随机种子和输出格式均与参考
-实现保持一致。运行前需要实验 1 导出的 window_5 交接目录。
-
-用法（在项目根目录执行）：
-    python exp02_提交/main.py train \
-        --train-csv data/train_sample.csv \
-        --dev-csv data/dev.csv \
-        --test-csv data/test.csv \
-        --handoff outputs/lab1/window_5 \
-        --output-dir outputs/textcnn \
-        --epochs 5
-
-    python exp02_提交/main.py predict \
-        --output-dir outputs/textcnn \
-        "The screen is very clear, but the battery life is terrible."
-"""
+"""实验 2：基于 TextCNN 的情感分类（A 随机词嵌入 vs B 实验 1 Word2Vec 初始化）。"""
 import argparse
 import csv
 import hashlib
@@ -32,9 +14,6 @@ import torch
 from torch import nn
 from torch.utils.data import DataLoader, TensorDataset
 
-# ---------------------------------------------------------------------------
-# 一、预处理契约（必须与实验 1 完全一致，否则交接文件校验会失败）
-# ---------------------------------------------------------------------------
 PREPROCESSING = {
     "version": 1, "language": "English", "unicode": "NFKC",
     "lowercase": True, "html_unescape": True, "remove_html_tags": True,
@@ -65,7 +44,6 @@ class Review:
         return tokenize(self.title + " " + self.text)
 
     def key(self):
-        # 只比较模型可见文本，忽略标签，用于查重和划分重叠检查
         return hashlib.sha256(" ".join(self.tokens()).encode()).digest()
 
 
@@ -116,45 +94,35 @@ def write_table(path, fields, rows):
         writer.writerows(rows)
 
 
-# ---------------------------------------------------------------------------
-# 二、TextCNN 模型
-# ---------------------------------------------------------------------------
 class TextCNN(nn.Module):
     def __init__(self, vocab_size, embedding_size):
         super().__init__()
-        # padding_idx=0：PAD 行不参与梯度更新，初始化为零
         self.embedding = nn.Embedding(vocab_size, embedding_size, padding_idx=0)
-        # Conv2d(1, 100, (窗口宽度, 词向量维度))：每个窗口输出 100 个特征图
         self.convolutions = nn.ModuleList(
             nn.Conv2d(1, NUM_FILTERS, (width, embedding_size)) for width in KERNELS
         )
-        # 三个窗口各做 1-max 池化，拼成 300 维，接 dropout + 线性分类
         self.classifier = nn.Sequential(nn.Dropout(0.5), nn.Linear(NUM_FILTERS * len(KERNELS), 2))
 
     def forward(self, token_ids):
-        embedded = self.embedding(token_ids).unsqueeze(1)   # (batch, 1, 100, dim)
-        # 每条评论的有效词长；窗口越过有效长度的位置不能参与池化
+        embedded = self.embedding(token_ids).unsqueeze(1)
+        # 有效词长：越界窗口不能参与池化
         lengths = token_ids.ne(0).sum(dim=1)
         features = []
         for width, conv in zip(KERNELS, self.convolutions):
-            activated = conv(embedded).squeeze(-1).relu()   # (batch, 100, 位置数)
-            # 短句：至少保留一次补齐后的卷积，避免没有任何合法窗口
+            activated = conv(embedded).squeeze(-1).relu()
             valid_starts = (lengths - width + 1).clamp_min(1)
             valid = torch.arange(activated.size(-1), device=token_ids.device) < valid_starts[:, None]
-            # 先屏蔽越界窗口再加 0，再沿位置做 1-max 池化
+            # 越界窗口不参与池化
             pooled = activated.masked_fill(~valid[:, None, :], 0).amax(dim=-1)
             features.append(pooled)
         return self.classifier(torch.cat(features, dim=1))
 
 
-# ---------------------------------------------------------------------------
-# 三、读取并校验实验 1 的交接文件
-# ---------------------------------------------------------------------------
 def load_handoff(folder, train_file):
     vocab = json.loads((folder / "vocab.json").read_text(encoding="utf-8"))
     preprocessing = json.loads((folder / "preprocessing.json").read_text(encoding="utf-8"))
     manifest = json.loads((folder.parent / "run_manifest.json").read_text(encoding="utf-8"))
-    # 词表和词向量必须来自同一份训练 CSV 的同一版预处理
+    # 词表、向量与训练集必须同源
     if preprocessing != PREPROCESSING or manifest["training_sha256"] != sha256(train_file):
         raise ValueError("词表和词向量必须来自用这份训练 CSV 跑出的实验 1 结果。")
     ids = vocab["token_to_id"]
@@ -168,9 +136,6 @@ def load_handoff(folder, train_file):
     return vocab, torch.tensor(matrix, dtype=torch.float32)
 
 
-# ---------------------------------------------------------------------------
-# 四、数据划分与编码
-# ---------------------------------------------------------------------------
 def load_splits(train_file, dev_file, test_file):
     require_training_file(train_file)
     train, dev, test = (list(read_reviews(p)) for p in (train_file, dev_file, test_file))
@@ -178,7 +143,7 @@ def load_splits(train_file, dev_file, test_file):
     train_keys, test_keys = keys(train), keys(test)
     if train_keys & (keys(dev) | test_keys):
         raise ValueError("训练集与开发/测试集重叠，请在实验 1 中排除这两个文件后重新抽样。")
-    # 原始 dev/test 可能共享评论；保留 test 不动，从 dev 中剔除重复项
+    # dev 与 test 可能有重复，保留 test，从 dev 中剔除
     clean_dev = [row for row in dev if row.key() not in test_keys]
     for name, rows in (("train", train), ("dev", clean_dev), ("test", test)):
         if {row.label for row in rows} != {1, 2}:
@@ -198,11 +163,7 @@ def dataset(rows, vocab):
     return TensorDataset(ids, labels)
 
 
-# ---------------------------------------------------------------------------
-# 五、评价指标
-# ---------------------------------------------------------------------------
 def metrics(target, prediction):
-    # 混淆矩阵：行=真实类别，列=预测类别，顺序为负面、正面
     matrix = torch.bincount(target * 2 + prediction, minlength=4).reshape(2, 2)
     true_positive = matrix.diag()
     totals = matrix.sum(0) + matrix.sum(1)          # 每类的“预测数 + 真实数”
@@ -225,17 +186,14 @@ def evaluate(model, loader, loss_fn):
     return {**metrics(target, prediction), "loss": total / len(target)}, prediction.tolist()
 
 
-# ---------------------------------------------------------------------------
-# 六、训练一组模型
-# ---------------------------------------------------------------------------
 def train_model(name, data, initial, vocab, epochs, seed):
     train, dev, test = data
-    # 每组都重置模型、dropout 和 minibatch 顺序，保证 A/B 只差词嵌入初始化
+    # A/B 只差词嵌入初始化，其余全部重置
     torch.manual_seed(seed)
     model = TextCNN(len(vocab["id_to_token"]), vocab["vector_size"])
     if initial is not None:
         with torch.no_grad():
-            # 只拷贝第 2 行以后：PAD 保持全零，UNK 行由两组共享同一随机初值
+            # 跳过 PAD/UNK 两行
             model.embedding.weight[2:].copy_(initial[2:])
     train_loader = DataLoader(train, batch_size=BATCH_SIZE, shuffle=True,
                               generator=torch.Generator().manual_seed(seed))
@@ -257,7 +215,7 @@ def train_model(name, data, initial, vocab, epochs, seed):
         history.append({"model": name, "epoch": epoch, "train_loss": loss_sum / len(train),
                         "dev_loss": score["loss"], "dev_macro_f1": score["macro_f1"]})
         print(f"{name} epoch {epoch}: dev macro-F1 {score['macro_f1']:.4f}", flush=True)
-        # 按开发集 Macro-F1 保存最佳轮次
+        # 按开发集 Macro-F1 保留最佳轮次
         if score["macro_f1"] > best_score:
             best_score, best_epoch = score["macro_f1"], epoch
             best_state = {key: value.detach().clone() for key, value in model.state_dict().items()}
@@ -266,9 +224,6 @@ def train_model(name, data, initial, vocab, epochs, seed):
     return model, {"best_dev_epoch": best_epoch, **score}, predictions, history
 
 
-# ---------------------------------------------------------------------------
-# 七、训练曲线
-# ---------------------------------------------------------------------------
 def plot_history(history, output):
     import matplotlib
     matplotlib.use("Agg")
@@ -287,9 +242,6 @@ def plot_history(history, output):
     plt.close(fig)
 
 
-# ---------------------------------------------------------------------------
-# 八、主流程
-# ---------------------------------------------------------------------------
 def run(args):
     train, dev, test, removed = load_splits(args.train_csv, args.dev_csv, args.test_csv)
     vocab, embedding = load_handoff(args.handoff, args.train_csv)
@@ -313,7 +265,6 @@ def run(args):
         torch.save(model.state_dict(), args.output_dir / f"{name}.pt")
         history.extend(series)
 
-    # 误判样本：只要 A 或 B 有一个判错就记录，方便对比两组差异
     errors = []
     for review, a, b in zip(test, predictions["A_random"], predictions["B_word2vec"]):
         gold = review.label - 1
