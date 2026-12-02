@@ -1,0 +1,503 @@
+:root {
+  --control-bg: #fffaf4;
+  --control-fg: #194e48;
+  --control-border: #b9cbbd;
+  --control-side: #9db49f;
+  --control-shadow: rgba(43, 73, 55, .16);
+  --control-radius: 12px;
+}
+
+button,
+.plan-item,
+.conv-item,
+.lib-card,
+summary,
+.plan-name,
+.fedge-label {
+  --control-bg: #fffaf4;
+  --control-fg: #194e48;
+  --control-border: #b9cbbd;
+  --control-side: #9db49f;
+  position: relative;
+  isolation: isolate;
+  border-color: transparent !important;
+  background: transparent !important;
+  color: var(--control-fg) !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  min-height: 44px;
+  padding: 8px 14px;
+  overflow: visible;
+  cursor: pointer;
+  transition: color .16s ease, opacity .16s ease, filter .16s ease;
+}
+
+button::before,
+.plan-item::before,
+.conv-item::before,
+.lib-card::before,
+summary::before,
+.plan-name::before,
+.fedge-label::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 4px;
+  border: 1.5px solid var(--control-border);
+  border-radius: var(--control-radius);
+  background: var(--control-bg);
+  box-shadow: 0 4px 0 var(--control-side), 0 7px 13px var(--control-shadow, rgba(43, 73, 55, .16));
+  transition: transform .16s ease, box-shadow .16s ease, background .16s ease, border-color .16s ease;
+  pointer-events: none;
+}
+
+button:hover:not(:disabled)::before,
+.plan-item:hover::before,
+.conv-item:hover::before,
+.lib-card:hover::before,
+summary:hover::before,
+.plan-name:hover::before,
+.fedge-label:hover::before {
+  --control-border: #6f9e80;
+  transform: translateY(-2px) rotate(-.35deg);
+  box-shadow: 0 6px 0 var(--control-side), 0 10px 16px var(--control-shadow, rgba(43, 73, 55, .18));
+}
+
+button:active:not(:disabled)::before,
+button.is-pressing:not(:disabled)::before,
+.plan-item:active::before,
+.conv-item:active::before,
+.lib-card:active::before,
+summary:active::before,
+.plan-name:active::before,
+.fedge-label:active::before {
+  transform: translateY(3px) scale(.965);
+  box-shadow: 0 1px 0 var(--control-side), 0 3px 5px var(--control-shadow, rgba(43, 73, 55, .13));
+}
+
+button.is-rebounding:not(:disabled)::before,
+.is-rebounding.plan-item::before,
+.is-rebounding.conv-item::before,
+.is-rebounding.lib-card::before,
+summary.is-rebounding::before,
+.is-rebounding.plan-name::before,
+.is-rebounding.fedge-label::before {
+  animation: control-rebound .34s cubic-bezier(.2, .9, .25, 1.35);
+}
+
+@keyframes control-rebound {
+  0% { transform: translateY(3px) scale(.965); }
+  52% { transform: translateY(-3px) scale(1.035, .985); }
+  78% { transform: translateY(1px) scale(.992, 1.012); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+button:focus-visible,
+summary:focus-visible,
+.plan-name:focus-visible,
+.plan-item:focus-visible,
+.conv-item:focus-visible,
+.lib-card:focus-visible {
+  outline: 3px solid #f5a623;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .5;
+  filter: saturate(.55);
+}
+
+button:disabled::before {
+  box-shadow: 0 2px 0 #c8cfc6;
+  transform: none;
+}
+
+button.primary,
+button.insp-primary,
+#btnSend {
+  --control-bg: #f3e8b5;
+  --control-fg: #194e48;
+  --control-border: #d8c98d;
+  --control-side: #c4b680;
+  font-weight: 700;
+}
+
+button.primary.outline,
+button.ghost {
+  --control-bg: #fff8ed;
+}
+
+button.mini {
+  --control-radius: 10px;
+  min-height: 40px;
+  padding: 6px 11px;
+}
+
+button[aria-pressed="true"],
+.workspace-tab.active,
+.plan-item.active,
+.conv-item.active {
+  --control-bg: #e3f2bb;
+  --control-border: #93b16e;
+  --control-side: #7f9d64;
+  --control-fg: #07594e;
+}
+
+#workbench.chat-mode #tabChat.active {
+  --control-bg: #f9d8e3;
+  --control-border: #dda4b6;
+  --control-side: #c68ca0;
+  --control-fg: #a43d62;
+}
+
+.plan-item,
+.conv-item,
+.lib-card {
+  min-height: 44px;
+  padding: 7px 9px;
+}
+
+.plan-item .del,
+.conv-item .del,
+.lib-act {
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0;
+}
+
+.plan-item .del,
+.conv-item .del,
+.lib-act,
+.edge-delete {
+  --control-bg: #fff0ed;
+  --control-fg: #a43c3c;
+  --control-border: #e4b1a8;
+  --control-side: #c88f85;
+}
+
+summary {
+  min-height: 44px;
+  align-items: center;
+  border-radius: var(--control-radius);
+}
+
+details > summary {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+}
+
+details > summary::after {
+  content: "▾";
+  margin-left: auto;
+  transition: transform .2s ease;
+}
+
+details[open] > summary::after {
+  transform: rotate(180deg);
+}
+
+select,
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+textarea {
+  border: 1.5px solid #b9cbbd;
+  border-radius: 10px;
+  background: #fffdf8;
+  box-shadow: 0 3px 0 #d0d9ca, 0 5px 10px rgba(43, 73, 55, .08);
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+
+select {
+  min-height: 42px;
+  cursor: pointer;
+}
+
+select:hover,
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]):hover,
+textarea:hover {
+  border-color: #6f9e80;
+}
+
+select:focus,
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]):focus,
+textarea:focus {
+  border-color: #4f876b;
+  box-shadow: 0 2px 0 #b5c6ae, 0 0 0 3px rgba(239, 190, 62, .28);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #4f876b;
+  cursor: pointer;
+}
+
+.insp-drop {
+  border: 2px dashed #8fafa3;
+  border-radius: 16px;
+  box-shadow: 0 5px 0 #d4dfca, 0 9px 18px rgba(43, 73, 55, .1);
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+
+.insp-drop:hover,
+.insp-composer.is-dragging .insp-drop {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #c0d2b3, 0 12px 20px rgba(43, 73, 55, .13);
+}
+
+.insp-drop:active {
+  transform: translateY(2px) scale(.99);
+  box-shadow: 0 2px 0 #d4dfca;
+}
+
+.fedge-label {
+  position: absolute;
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 8px;
+}
+
+.fedge-label select {
+  min-height: 30px;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.fnode .stay-edit button {
+  min-width: 34px;
+  width: 34px;
+  min-height: 34px;
+  height: 34px;
+  padding: 0;
+}
+
+.fnode .node-del {
+  z-index: 30;
+  min-width: 34px;
+  width: 34px;
+  min-height: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  top: 174px;
+  right: -10px;
+  --control-fg: #c83e46;
+  color: #c83e46;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.fnode .node-del::before {
+  border-radius: 50%;
+}
+
+.edge-delete {
+  min-width: 34px;
+  min-height: 34px;
+  width: 34px;
+  padding: 0;
+}
+
+.workspace-switch {
+  overflow: visible;
+}
+
+.workspace-switch::before {
+  display: none;
+}
+
+.workspace-tab {
+  min-height: 58px;
+}
+
+.transit-options button {
+  min-height: 82px;
+}
+
+@media (max-width: 980px) {
+  button {
+    min-height: 46px;
+  }
+
+  .workspace-tab {
+    min-height: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button,
+  button::before,
+  .plan-item::before,
+  .conv-item::before,
+  .lib-card::before,
+  summary::before,
+  .plan-name::before,
+  .fedge-label::before,
+  .insp-drop,
+  select,
+  input,
+  textarea {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.leaflet-bar a,
+.leaflet-popup-close-button {
+  --control-bg: #fffaf4;
+  --control-fg: #194e48;
+  --control-border: #b9cbbd;
+  --control-side: #9db49f;
+  position: relative;
+  isolation: isolate;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--control-fg) !important;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.leaflet-bar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  text-align: center;
+}
+
+.leaflet-bar a::before,
+.leaflet-popup-close-button::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 4px;
+  border: 1.5px solid var(--control-border);
+  border-radius: 11px;
+  background: var(--control-bg);
+  box-shadow: 0 4px 0 var(--control-side), 0 7px 13px rgba(43, 73, 55, .16);
+  transition: transform .16s ease, box-shadow .16s ease;
+  pointer-events: none;
+}
+
+.leaflet-bar a:hover::before,
+.leaflet-popup-close-button:hover::before {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--control-side), 0 10px 16px rgba(43, 73, 55, .18);
+}
+
+.leaflet-bar a:active::before,
+.leaflet-bar a.is-pressing::before,
+.leaflet-popup-close-button:active::before,
+.leaflet-popup-close-button.is-pressing::before {
+  transform: translateY(3px) scale(.965);
+  box-shadow: 0 1px 0 var(--control-side), 0 3px 5px rgba(43, 73, 55, .13);
+}
+
+.leaflet-bar a.is-rebounding::before,
+.leaflet-popup-close-button.is-rebounding::before {
+  animation: control-rebound .34s cubic-bezier(.2, .9, .25, 1.35);
+}
+
+.leaflet-popup-close-button {
+  display: block;
+  padding: 0;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leaflet-bar a::before,
+  .leaflet-popup-close-button::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.side-section > summary {
+  justify-content: flex-start;
+  min-height: 44px;
+  padding: 8px 10px;
+  line-height: 1.25;
+  text-align: left;
+}
+
+.side-section > summary::after {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+.side-section .side-head {
+  min-height: 36px;
+  align-items: center;
+  line-height: 1.25;
+}
+
+.side-section .side-head button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.plan-item,
+.conv-item,
+.lib-card {
+  align-items: center;
+}
+
+.plan-item .t,
+.conv-item .t {
+  display: -webkit-box;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.conv-item > span:first-child {
+  flex: 0 0 auto;
+  line-height: 1;
+}
+
+.plan-item .del,
+.conv-item .del {
+  flex: 0 0 36px;
+  align-self: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.lib-card .t {
+  line-height: 1.3;
+}
+
+#inspiration .insp-primary,
+.insp-dialog .insp-primary {
+  border-color: transparent !important;
+  background: transparent !important;
+}
+
+#inspiration .insp-summary {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  line-height: 1.25;
+  text-align: left;
+}

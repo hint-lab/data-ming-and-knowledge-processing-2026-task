@@ -1,0 +1,8 @@
+﻿旅游攻略助手
+
+1. 解压整个项目，安装 Python 3.11。Windows 安装时勾选 Add Python to PATH。
+2. Windows 双击 run.bat。macOS 或 Linux 在本目录运行 sh run.sh。
+3. 服务就绪后会打开浏览器，默认访问 http://127.0.0.1:5045/。
+4. 先读 README.txt 获取功能概览。手动安装环境、填写 API 和启动服务的步骤见 docs/USAGE.md。
+
+首次运行会联网安装依赖。在线旅行规划需要接收者自己的模型和高德配置；图形配置也包含可选的博查搜索密钥，用于口碑分析和自动找机位。灵感分析的接口填写方式见 .env.example。

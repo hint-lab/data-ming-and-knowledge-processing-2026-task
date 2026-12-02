@@ -1,0 +1,108 @@
+/* 出片打卡点面板 */
+#photoHost { display:none; }
+#workbench.photo-mode #photoHost { display:block; }
+#workbench.photo-mode #inspirationHost,
+#workbench.photo-mode #mapPreview { display:none; }
+#workbench.photo-mode .workspace-switch { background:#eef3f7; border-color:#cfdde6; }
+#workbench.photo-mode #tabPhoto.active { background:#dfeaf7; color:#24547d; }
+.photo-panel { display:flex; flex-direction:column; gap:14px; padding:0 2px 24px; }
+.photo-head { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; }
+.photo-head-copy { min-width:0; }
+.photo-head h2 { font:650 24px/1.3 "Microsoft YaHei","PingFang SC",sans-serif; margin:0 0 4px; color:#194e48; }
+.photo-sub { margin:0; max-width:640px; color:#637c73; font-size:13px; line-height:1.6; }
+.photo-actions { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.photo-actions button { border-radius:6px; }
+.photo-actions .photo-filter { min-height:34px; padding:4px 8px; border:1px solid #c9d4cf; border-radius:6px; background:#fffaf9; color:#194e48; }
+.photo-toggle { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:#46625c; }
+.photo-toggle input { accent-color:#07594e; }
+.photo-message { margin:0; padding:9px 12px; border-radius:6px; font-size:13px; background:#eef5e6; color:#2f5d3a; border:1px solid #cfe2bd; }
+.photo-message[data-kind="error"] { background:#fdeff1; border-color:#f0c8d0; color:#a8394f; }
+.photo-message[data-kind="success"] { background:#e8f6ec; border-color:#bfe3c8; color:#24603a; }
+.photo-progress { display:flex; align-items:center; gap:14px; padding:12px 14px; border:1px solid #d7dfcf; border-radius:8px; background:#fffaf9; }
+.photo-ring { --ratio:0%; position:relative; flex:none; width:58px; height:58px; border-radius:50%; background:conic-gradient(#07594e var(--ratio),#e2e9de 0); display:grid; place-items:center; }
+.photo-ring::after { content:""; position:absolute; inset:6px; border-radius:50%; background:#fffaf9; }
+.photo-ring span { position:relative; z-index:1; font-size:13px; font-weight:700; color:#194e48; }
+.photo-progress-copy { display:flex; flex-direction:column; gap:3px; font-size:13px; color:#637c73; }
+.photo-progress-copy strong { font-size:15px; color:#194e48; }
+.photo-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:14px; }
+.photo-card { display:flex; flex-direction:column; gap:10px; padding:14px 15px 12px; border:1px solid #d7dfcf; border-radius:9px; background:#fffaf9; box-shadow:0 1px 2px #194e4810; }
+.photo-cover { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:7px; background:#e9eee4; display:block; }
+.photo-card[data-scene="water"] { border-top:3px solid #77b4c9; }
+.photo-card[data-scene="landmark"] { border-top:3px solid #c9a05a; }
+.photo-card[data-scene="street"] { border-top:3px solid #b58468; }
+.photo-card[data-scene="park"] { border-top:3px solid #7fae72; }
+.photo-card[data-scene="indoor"] { border-top:3px solid #9a8fbe; }
+.photo-card[data-scene="food"] { border-top:3px solid #d98f6a; }
+.photo-card[data-scene="night"] { border-top:3px solid #4e5a8a; }
+.photo-card[data-scene="generic"] { border-top:3px solid #a8b6a2; }
+.photo-card[data-checked="1"] { background:#f7fbf3; }
+.photo-card-head { display:grid; grid-template-columns:auto 1fr; gap:4px 9px; align-items:start; }
+.photo-index { grid-row:span 2; font:700 12px/1 ui-monospace,monospace; color:#8fa294; padding-top:3px; }
+.photo-card-head h3 { margin:0; font-size:15px; line-height:1.45; color:#194e48; }
+.photo-badges { grid-column:2; display:flex; flex-wrap:wrap; gap:5px; }
+.photo-badge { font-size:11px; padding:2px 7px; border-radius:99px; background:#e8f0e2; color:#3b6149; }
+.photo-badge.dim { background:#eef0ee; color:#6d7d75; }
+.photo-badge.done { background:#ffe315; color:#4a3c00; font-weight:600; }
+.photo-stamp { margin:0; font-size:12px; color:#3f7a4d; background:#eaf6ec; border-radius:5px; padding:5px 8px; }
+.photo-facts { display:grid; gap:7px; margin:0; }
+.photo-facts div { display:grid; grid-template-columns:62px 1fr; gap:8px; align-items:start; }
+.photo-facts dt { font-size:12px; color:#7d9187; padding-top:1px; }
+.photo-facts dd { margin:0; font-size:13px; line-height:1.6; color:#2f4a44; }
+.photo-tips { margin:0; padding-left:18px; display:grid; gap:4px; font-size:12.5px; color:#4c625c; line-height:1.6; }
+.photo-tags { display:flex; flex-wrap:wrap; gap:5px; }
+.photo-tag { font-size:11.5px; padding:2px 8px; border-radius:99px; background:#f1efe4; color:#6b6250; }
+.photo-tag.prop { background:#eef1f8; color:#4b5a82; }
+.photo-card-foot { display:flex; align-items:center; gap:8px; margin-top:auto; padding-top:8px; border-top:1px dashed #e0e6dc; }
+.photo-check { padding:5px 12px; border-radius:6px; border:1px solid #b9cfb4; background:#fff; color:#2f6146; font-size:12.5px; cursor:pointer; }
+.photo-check:hover { background:#eaf5e6; }
+.photo-check.done { background:#ffe315; border-color:#e6cf00; color:#4a3c00; font-weight:600; }
+.photo-card-foot .link-btn { margin-left:auto; border:0; background:none; color:#7d9187; font-size:12.5px; padding:4px 2px; cursor:pointer; text-decoration:underline; }
+.photo-card-foot .link-btn.danger { margin-left:0; color:#b06a6a; }
+.photo-source { font-size:12.5px; color:#5b7a8f; text-decoration:underline; }
+.photo-source.dim { color:#8a9c92; text-decoration:none; cursor:default; }
+.photo-empty, .photo-placeholder { padding:26px 18px; border:1px dashed #cfd8cd; border-radius:9px; color:#6f8379; font-size:13.5px; line-height:1.7; background:#fffdf7; }
+.photo-empty p, .photo-placeholder p { margin:0; }
+.photo-footnote { margin:0; color:#82958b; font-size:12px; line-height:1.6; }
+.photo-dialog { width:min(560px,92vw); max-height:86vh; padding:16px 18px 18px; border:1px solid #d7dfcf; border-radius:12px; background:#fffdf9; color:#194e48; box-shadow:0 18px 48px #194e4833; }
+.photo-dialog::backdrop { background:#194e4840; }
+.photo-dialog header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:10px; }
+.photo-dialog header h3 { margin:0; font-size:17px; }
+.photo-dialog header .link-btn { border:0; background:none; color:#7d9187; cursor:pointer; text-decoration:underline; font-size:12.5px; }
+.photo-dialog-body { display:flex; flex-direction:column; gap:11px; overflow:auto; max-height:calc(86vh - 70px); }
+.photo-field { display:flex; flex-direction:column; gap:4px; font-size:12.5px; color:#55705f; }
+.photo-field input, .photo-field textarea { padding:7px 9px; border:1px solid #cfd8cd; border-radius:6px; font-size:13px; color:#194e48; background:#fff; }
+.photo-field textarea { resize:vertical; line-height:1.6; }
+.photo-hint { margin:0; font-size:12px; color:#82958b; line-height:1.6; }
+.photo-error { margin:0; font-size:12.5px; color:#a8394f; }
+.photo-step { display:flex; flex-direction:column; gap:7px; padding:11px 12px; border:1px solid #e2e7da; border-radius:8px; background:#fbfdf7; }
+.photo-step h4 { margin:0; font-size:13.5px; color:#33544c; }
+.photo-prompt, .photo-reply { width:100%; padding:8px 10px; border:1px solid #cfd8cd; border-radius:6px; font:12.5px/1.6 ui-monospace,"Cascadia Mono",monospace; background:#fff; color:#2f4a44; resize:vertical; }
+.photo-dialog-actions { display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; }
+.photo-dialog-actions button { border-radius:6px; }
+.photo-bookmarklet-row { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.photo-bookmarklet { display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border:1px dashed #b9cfb4; border-radius:7px; background:#eef5e6; color:#2f5d3a; font-size:13px; font-weight:600; text-decoration:none; cursor:grab; }
+.photo-bookmarklet:hover { background:#e3f0dc; border-color:#94b78c; }
+.photo-bookmarklet:active { cursor:grabbing; }
+.photo-demo-note { display:flex; align-items:center; flex-wrap:wrap; gap:10px; padding:9px 12px; border:1px solid #ecdfb6; border-radius:7px; background:#fdf6e6; }
+.photo-demo-text { font-size:12.5px; color:#6d5a22; line-height:1.6; }
+.photo-captured-list { display:flex; flex-direction:column; gap:6px; max-height:46vh; overflow:auto; }
+.photo-captured-row { display:flex; align-items:flex-start; gap:9px; padding:7px 9px; border:1px solid #e2e7da; border-radius:7px; background:#fff; cursor:pointer; }
+.photo-captured-row:hover { background:#f7fbf3; }
+.photo-captured-row input { margin-top:3px; accent-color:#07594e; }
+.photo-captured-text { display:flex; flex-direction:column; gap:2px; min-width:0; }
+.photo-captured-text strong { font-size:13px; font-weight:500; color:#194e48; line-height:1.5; overflow-wrap:anywhere; }
+.photo-captured-text small { font-size:11.5px; color:#8a9c92; }
+.photo-select { width:100%; min-height:34px; padding:5px 8px; border:1px solid #cfd8cd; border-radius:6px; background:#fff; color:#194e48; font-size:13px; }
+.photo-keyword { margin:0; font-size:12px; color:#55705f; line-height:1.6; }
+.photo-status { margin:0; font-size:12px; color:#3f6b52; line-height:1.65; white-space:pre-line; }
+.photo-status:empty { display:none; }
+.photo-search-link { color:#1a6a8f; text-decoration:underline; }
+.photo-search-link:hover { color:#14506d; }
+.photo-dialog-actions .xhs-search { background:#ff2442; border-color:#ff2442; color:#fff; }
+.photo-dialog-actions .dy-search { background:#161823; border-color:#161823; color:#fff; }
+.photo-dialog-actions .xhs-search:hover { background:#e01d38; }
+.photo-dialog-actions .dy-search:hover { background:#2b2d3a; }
+@media (max-width:900px) {
+  .photo-grid { grid-template-columns:1fr; }
+  .photo-actions .photo-filter, .photo-toggle { width:100%; }
+}

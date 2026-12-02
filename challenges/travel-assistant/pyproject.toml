@@ -1,0 +1,67 @@
+[project]
+name = "travel-assistant"
+version = "1.8.0"
+description = "本地旅游攻略助手：对话生成行程、卡片画板、地图模式（真实道路导航）"
+readme = "README.txt"
+requires-python = ">=3.10"
+
+# ⚠ 依赖清单有 3 处，必须保持一致（tools/review_static.py 会自动核对包名）：
+#     pyproject.toml  [project.dependencies] / [project.optional-dependencies]
+#     requirements-api.txt   ← setup.bat 默认安装这一份（API 模式，轻量）
+#     requirements.txt       ← setup.bat full 安装这一份（本地模型 + PDF，重）
+# 版本一律锁定：不锁定时 pip 会在 chromadb 的依赖树上回溯到几乎装不完，原因详见
+# requirements-api.txt 顶部的注释。
+dependencies = [
+    "fastapi==0.143.0",
+    "uvicorn[standard]==0.54.0",
+    "pydantic==2.14.1",
+    "sqlmodel==0.0.48",
+    "httpx==0.28.1",
+    "python-dotenv==1.2.4",
+    "chromadb==1.5.9",
+    "Pillow==12.3.0",
+    "jieba==0.42.1",
+    "numpy==2.4.6",
+]
+
+[project.optional-dependencies]
+# 本地 GGUF 推理（LLM_PROVIDER=local 才需要）
+local = ["llama-cpp-python>=0.3.0"]
+# PDF 导出（缺失会自动降级为提示，不影响其他功能）
+pdf = ["weasyprint>=62.3"]
+# 等价于 requirements.txt
+full = ["llama-cpp-python>=0.3.0", "weasyprint>=62.3"]
+# 开发自检用
+dev = ["ruff>=0.6", "pytest==9.2.0", "pytest-asyncio==1.5.0"]
+
+# ---------------------------------------------------------------------------
+# 代码风格与静态检查（可选工具，装上就能用）
+# ---------------------------------------------------------------------------
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+# E501 行长由 line-length 控制，交给 formatter；其余保持默认
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# 自检脚本里 print 是主要输出手段
+"tools/*.py" = ["T201"]
+"tests/*.py" = ["T201"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+asyncio_default_fixture_loop_scope = "function"
+
+# ---------------------------------------------------------------------------
+# 打包（tools/make_release.py 用的是 zip 方案，这里只是让 pip install . 也能工作）
+# ---------------------------------------------------------------------------
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["server"]

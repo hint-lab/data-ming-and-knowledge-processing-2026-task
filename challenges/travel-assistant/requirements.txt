@@ -1,0 +1,19 @@
+# 完整模式：本地 GGUF 推理 + PDF 导出。双击 setup.bat full 安装这一份。
+#
+# ⚠ 等于 pyproject.toml 的 [project.dependencies] + [project.optional-dependencies].full
+#   （tools/review_static.py 会自动核对）。
+#
+# 前 8 个是 API 模式的基础依赖，版本锁定原因见 requirements-api.txt 顶部注释。
+# 后 2 个本机未安装（当前以 API 模式运行），故只给最低版本，未锁定。
+fastapi==0.143.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.1
+sqlmodel==0.0.48
+httpx==0.28.1
+python-dotenv==1.2.4
+chromadb==1.5.9
+pillow==12.3.0
+jieba==0.42.1
+numpy==2.4.6
+llama-cpp-python>=0.3.0
+weasyprint>=62.3

@@ -1,0 +1,22 @@
+{
+  "checked_on": "2026-11-03",
+  "provenance": "Public Amap place pages, not a captured authenticated API response. IDs, names, categories and coordinates transcribed from the linked pages; numeric typecodes mapped from the official POI classification table. No ratings, prices or reviews included.",
+  "pois": [
+    {
+      "id": "B023B05MLT",
+      "name": "杭州西湖风景名胜区-湖滨公园",
+      "type": "风景名胜;公园广场;公园",
+      "typecode": "110101",
+      "location": "120.158818,30.256583",
+      "source_url": "https://ditu.amap.com/place/B023B05MLT"
+    },
+    {
+      "id": "B023B0BMJ6",
+      "name": "浙江美术馆",
+      "type": "科教文化服务;美术馆;美术馆",
+      "typecode": "140400",
+      "location": "120.156894,30.231049",
+      "source_url": "https://ditu.amap.com/place/B023B0BMJ6"
+    }
+  ]
+}

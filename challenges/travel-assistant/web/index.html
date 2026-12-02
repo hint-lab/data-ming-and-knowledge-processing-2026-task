@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>旅游攻略助手</title>
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/style.css?v=13">
+<link rel="stylesheet" href="/static/inspiration.css?v=4">
+<link rel="stylesheet" href="/static/workspace.css?v=8">
+<link rel="stylesheet" href="/static/mascot.css?v=7">
+<link rel="stylesheet" href="/static/controls.css?v=3">
+<link rel="stylesheet" href="/static/animal.css?v=5">
+<link rel="stylesheet" href="/static/ux-polish.css?v=1">
+<link rel="stylesheet" href="/static/photo.css?v=9">
+</head>
+<body>
+
+<header id="topbar">
+  <div class="brand"><img src="/static/mascot/brand-map-pig.png?v=1" alt=""><span>旅游攻略助手</span></div>
+  <div class="plan-select-wrap">
+    <select id="planSelect" title="切换计划"><option value="">选择计划…</option></select>
+  </div>
+  <div class="plan-name" id="planName" title="点击改名">（未选择计划）</div>
+  <div class="spacer"></div>
+  <details class="travel-settings"><summary>旅行设置</summary><div class="settings-content">
+  <label class="pref">预算
+    <select id="budgetSelect">
+      <option value="cheap">省钱</option>
+      <option value="moderate" selected>中等</option>
+      <option value="expensive">豪华</option>
+    </select>
+  </label>
+  <label class="pref">新路线默认交通
+    <select id="transitSelect">
+      <option value="">逐段推荐</option>
+      <option value="walk">🚶 步行</option>
+      <option value="bike">🚲 骑行</option>
+      <option value="transit">🚌 公交</option>
+      <option value="drive">🚗 驾车</option>
+    </select>
+  </label>
+  <label class="pref">同行
+    <select id="matesSelect">
+      <option value="" selected>未确认</option>
+      <option value="solo">一个人</option>
+      <option value="couple">两人</option>
+      <option value="family_with_kids">带娃</option>
+      <option value="elderly">陪长辈</option>
+    </select>
+  </label>
+  <button class="ghost" id="btnPreferences">偏好画像</button>
+  <button class="ghost" id="btnWindows" title="编辑每日可用时间窗口">每日时间窗</button>
+  </div></details>
+  <button class="ghost" id="btnExport" title="导出 PDF 行程单">导出 PDF</button>
+  <span id="mockBadge" class="badge" title="Mock 模式：使用内置示例数据，不调外部搜索/地图 API">MOCK</span>
+</header>
+
+<div id="layout">
+  <!-- 左栏 -->
+  <aside id="sidebar">
+    <div class="side-section">
+      <div class="side-head">
+        <span>我的旅行</span>
+        <button id="btnNewPlan" class="mini">新建</button>
+      </div>
+      <div id="planList" class="plan-list"></div>
+    </div>
+    <details class="side-section history-section"><summary>历史对话</summary>
+      <div class="side-head">
+        <span>对话</span>
+        <button id="btnNewConv" class="mini">＋ 新对话</button>
+      </div>
+      <div id="convList" class="conv-list"></div>
+    </details>
+    <details class="side-section grow"><summary>地点卡片库</summary>
+      <div class="side-head">
+        <span>卡片库</span>
+        <span><span id="cardCount" class="mini-static"></span> <button id="btnNewCardLib" class="mini" title="搜索地点或手动新建一张卡片">＋ 新建</button></span>
+      </div>
+      <div id="cardLib" class="card-lib"></div>
+    </details>
+  </aside>
+
+  <section id="workbench" aria-label="旅行灵感工作区">
+    <section id="quickStart" class="quick-start" aria-labelledby="quickStartTitle">
+      <div class="quick-start-copy">
+        <span class="quick-start-kicker">YOUR NEXT JOURNEY</span>
+        <h1 id="quickStartTitle">把想去的地方，变成一场好旅行。</h1>
+        <p>告诉我目的地和偏好，或导入收藏的攻略；剩下的交给你的旅行工作台。</p>
+      </div>
+      <div class="quick-start-actions">
+        <button type="button" class="quick-start-primary" id="quickStartNewPlan">＋ 新建旅行计划</button>
+        <button type="button" class="quick-prompt" data-prompt="杭州 2 天 1 晚，两个人，喜欢自然风景和本地美食，希望行程不要太赶。">杭州周末慢游</button>
+        <button type="button" class="quick-prompt" data-prompt="帮我规划上海 3 天游，喜欢城市漫步、博物馆和特色咖啡馆，预算中等。">城市文化漫步</button>
+        <button type="button" class="quick-prompt" data-prompt="我还没有确定目的地，喜欢山水自然、安静的小众景点，请先帮我梳理旅行偏好。">先探索旅行灵感</button>
+        <button type="button" class="quick-start-dismiss" id="quickStartDismiss" aria-label="收起新手提示" title="收起提示">×</button>
+      </div>
+    </section>
+    <div class="workspace-switch" role="tablist" aria-label="工作区模式">
+      <button id="tabInspiration" class="workspace-tab active" role="tab" aria-selected="true" aria-controls="inspirationHost">导入灵感</button>
+      <button id="tabPhoto" class="workspace-tab" role="tab" aria-selected="false" aria-controls="photoHost">出片打卡</button>
+      <button id="tabChat" class="workspace-tab" role="tab" aria-selected="false" aria-controls="conversationPanel">聊天</button>
+    </div>
+    <div id="inspirationHost"></div>
+    <div id="photoHost"></div>
+    <section id="mapPreview" aria-label="地图预览">
+      <header class="section-heading"><h2>地图</h2><button id="btnExpandMap" class="ghost">展开地图</button></header>
+      <div id="mapPreviewHost"></div>
+    </section>
+    <details id="conversationPanel"><summary>对话规划 / 历史记录</summary>
+  <main id="chatcol">
+    <div id="chatScroll" class="chat-scroll">
+      <div id="emptyHint" class="empty-hint">
+        <div class="big">👋</div>
+        <p>新建或选择一个计划，然后告诉我你的需求，例如：</p>
+        <p class="example">「杭州 2 天 1 晚，两人，想吃本地菜」</p>
+        <p>也可以随时问：「我这安排合理吗？」</p>
+      </div>
+      <div id="messages"></div>
+    </div>
+    <div class="composer">
+      <textarea id="inputBox" rows="2" placeholder="输入需求，Enter 发送，Shift+Enter 换行"></textarea>
+      <button id="btnSend">发送</button>
+    </div>
+  </main>
+
+  </details>
+  </section>
+  <!-- 右栏：画板 -->
+  <section id="canvascol">
+    <header class="canvas-heading"><h2>行程画板</h2></header>
+    <div class="canvas-toolbar">
+      <button id="btnCanvasMode" class="primary view-mode-button" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M8 8h3M8 12h8M8 16h5"/></svg>画板</button>
+      <button id="btnModeToggle" class="primary outline view-mode-button" aria-pressed="false" title="切换地图模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg>地图</button>
+      <button id="btnInit" class="primary">一键整理</button>
+      <button id="btnSuggest" class="primary outline" hidden>求建议</button>
+      <button id="btnAddCard" class="primary outline" title="新建一张卡片并放到画板中央">添加卡片</button>
+      <div class="spacer"></div>
+      <button id="btnZoomOut" class="mini" title="缩小">−</button>
+      <button id="btnZoomFit" class="mini" title="适应画布">适应</button>
+      <button id="btnZoomIn" class="mini" title="放大">＋</button>
+      <button id="btnUndo" class="mini" title="撤销 (Ctrl+Z)">撤销</button>
+      <button id="btnRedo" class="mini" title="重做 (Ctrl+Y)">重做</button>
+      <span id="saveState" class="save-state"></span>
+    </div>
+    <div id="canvasWrap">
+      <div id="flowCanvas">
+        <svg id="edgeSvg"></svg>
+        <div id="nodeLayer"></div>
+      </div>
+      <div id="edgeTooltip" class="edge-tooltip"></div>
+      <div id="canvasEmpty" class="canvas-empty">生成行程后，在这里拖动卡片安排旅程</div>
+    </div>
+    <div id="mapWrap" class="hidden">
+      <div id="mapCanvas"></div>
+      <div id="mapLoading" class="map-loading hidden">正在计算真实道路路线…</div>
+    </div>
+    <div id="suggestPanel" class="suggest-panel hidden"></div>
+  </section>
+</div>
+<div id="appToast" class="app-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<!-- 交通方式确认弹窗 -->
+<div id="modalTransit" class="modal hidden">
+  <div class="modal-box">
+    <h3>🚏 这个计划主要用什么交通方式？</h3>
+    <p>用于计算卡片之间的路线与耗时，之后可随时在顶栏修改。</p>
+    <div class="transit-options">
+      <button data-mode="walk">🚶<br>步行</button>
+      <button data-mode="bike">🚲<br>骑行</button>
+      <button data-mode="transit">🚌<br>公交</button>
+      <button data-mode="drive">🚗<br>驾车</button>
+    </div>
+    <div class="modal-actions">
+      <button id="transitLater" class="ghost">暂不设置（默认步行）</button>
+    </div>
+  </div>
+</div>
+
+<!-- 新建卡片弹窗 -->
+<div id="modalNewCard" class="modal hidden">
+  <div class="modal-box new-card-modal">
+    <h3>🆕 新建卡片</h3>
+    <label>类型
+      <select id="newCardType">
+        <option value="attraction">🎡 景点</option>
+        <option value="meal">🍜 餐厅</option>
+        <option value="hotel">🏨 住宿</option>
+      </select>
+    </label>
+    <label for="newCardTitle">名称</label>
+    <div class="new-card-query">
+      <input id="newCardTitle" maxlength="80" autocomplete="off" placeholder="输入景点名称，自动搜索" aria-controls="newCardSearchResults">
+      <button id="newCardSearch" type="button" class="ghost">搜索</button>
+    </div>
+    <p id="newCardSearchHint" class="new-card-hint"></p>
+    <div id="newCardSearchStatus" class="new-card-search-status" role="status" aria-live="polite"></div>
+    <div id="newCardSearchResults" class="new-card-search-results" aria-label="地点搜索结果"></div>
+    <div id="newCardSelected" class="new-card-selected hidden"></div>
+    <label>一句话简介<br><input id="newCardSub" maxlength="500" placeholder="可选，例如：湖边安静的老洋房咖啡"></label>
+    <label>停留分钟<br><input id="newCardStay" type="number" value="90" min="15" max="720"></label>
+    <details id="newCardManual" class="new-card-manual">
+      <summary>没有合适结果？手动填写来源链接</summary>
+      <label>来源链接（手动录入必填）<br><input id="newCardUrl" type="url" placeholder="https://... 来源页/大众点评/攻略页"></label>
+    </details>
+    <label>小贴士<br><input id="newCardTip" maxlength="1000" placeholder="可选，例如：靠窗位要早到"></label>
+    <div class="modal-actions">
+      <button id="newCardCancel" class="ghost">取消</button>
+      <button id="newCardOk" class="primary">创建</button>
+    </div>
+  </div>
+</div>
+
+<!-- 子卡片编辑弹窗 -->
+<div id="modalChild" class="modal hidden">
+  <div class="modal-box">
+    <h3 id="childModalTitle">添加子卡片</h3>
+    <input id="childId" type="hidden">
+    <input id="childParentId" type="hidden">
+    <label>类型
+      <select id="childKind">
+        <option value="activity">游玩项目</option>
+        <option value="dish">菜品</option>
+        <option value="package">套餐</option>
+        <option value="generic">通用子卡片</option>
+      </select>
+    </label>
+    <label>标题<br><input id="childTitle" maxlength="200" placeholder="例如：湖边游船、双人招牌套餐"></label>
+    <label>详细信息<br><textarea id="childDetails" rows="4" maxlength="4000" placeholder="开放时段、包含内容、注意事项等"></textarea></label>
+    <label>来源链接（可选）<br><input id="childSource" type="url" placeholder="https://...；手工记录可留空"></label>
+    <div class="modal-actions">
+      <button id="childCancel" class="ghost">取消</button>
+      <button id="childSave" class="primary">保存子卡片</button>
+    </div>
+  </div>
+</div>
+
+<!-- 时间窗编辑弹窗 -->
+<div id="modalWindows" class="modal hidden">
+  <div class="modal-box">
+    <h3>🗓 每日可用时间窗</h3>
+    <div id="windowsList"></div>
+    <button id="btnAddDay" class="ghost">＋ 加一天</button>
+    <div class="modal-actions">
+      <button id="windowsCancel" class="ghost">取消</button>
+      <button id="windowsSave" class="primary">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 新建计划弹窗 -->
+<div id="modalNewPlan" class="modal hidden">
+  <div class="modal-box">
+    <h3>🆕 新建旅游计划</h3>
+    <label>计划名称<br><input id="newPlanName" placeholder="例如：杭州周末游"></label>
+    <label>目的地<br><input id="newPlanDest" placeholder="例如：杭州"></label>
+    <div class="modal-actions">
+      <button id="newPlanCancel" class="ghost">取消</button>
+      <button id="newPlanOk" class="primary">创建</button>
+    </div>
+  </div>
+</div>
+
+<aside id="mascotPet" class="mascot-pet" aria-label="可拖动的小猪提醒宠物" tabindex="0">
+  <span class="mascot-bubble">
+    <span class="mascot-bubble-copy" role="status"></span>
+    <span class="mascot-bubble-trail" aria-hidden="true"><i></i><i></i><i></i></span>
+  </span>
+  <img src="/static/mascot/sleep.png?v=2" alt="睡着的小猪" draggable="false">
+</aside>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/link_util.js?v=1"></script>
+<script src="/static/map.js?v=4"></script>
+<script src="/static/animal.js?v=4"></script>
+<script src="/static/canvas.js?v=13"></script>
+<script src="/static/inspiration.js?v=14"></script>
+<script src="/static/photo.js?v=16"></script>
+<script src="/static/mascot.js?v=7"></script>
+<script src="/static/controls.js?v=1"></script>
+<script src="/static/reputation.js?v=5"></script>
+<script src="/static/app.js?v=37"></script>
+</body>
+</html>

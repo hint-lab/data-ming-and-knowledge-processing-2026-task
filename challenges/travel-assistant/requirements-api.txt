@@ -1,0 +1,19 @@
+# API 模式（默认）：轻量，不需要本地大模型与 GTK。
+#
+# ⚠ 本清单必须与 pyproject.toml 的 [project.dependencies] 保持一致
+#   （tools/review_static.py 会自动核对，改一处记得改另一处）。
+#
+# 版本一律锁定为「本机实测可用」的精确版本。这不是洁癖，是必需的：
+#   不锁版本时，pip 的新版解析器会在 chromadb 庞大的依赖树上反复回溯，
+#   实测在一台全新机器上跑满 10 分钟、烧掉 620 秒 CPU，却一个包都没装上。
+#   锁定后解析几乎直接命中，首次安装几分钟内完成，且结果可复现。
+fastapi==0.143.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.1
+sqlmodel==0.0.48
+httpx==0.28.1
+python-dotenv==1.2.4
+chromadb==1.5.9
+pillow==12.3.0
+jieba==0.42.1
+numpy==2.4.6

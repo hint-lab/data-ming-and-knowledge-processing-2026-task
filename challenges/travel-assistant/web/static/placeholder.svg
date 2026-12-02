@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="184" viewBox="0 0 460 184">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bfdbfe"/>
+      <stop offset="1" stop-color="#ddd6fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="184" fill="url(#g)"/>
+  <circle cx="380" cy="40" r="26" fill="#fef3c7"/>
+  <path d="M0 130 Q 90 96, 180 128 T 360 118 T 460 128 L 460 184 L 0 184 Z" fill="#a5b4fc" opacity="0.55"/>
+  <path d="M0 150 Q 120 120, 240 150 T 460 144 L 460 184 L 0 184 Z" fill="#818cf8" opacity="0.45"/>
+  <text x="230" y="92" font-size="26" text-anchor="middle" fill="#4c1d95" font-family="sans-serif">📷 图片占位</text>
+  <text x="230" y="116" font-size="12" text-anchor="middle" fill="#6d28d9" font-family="sans-serif">接入真实 API 后显示实际照片</text>
+</svg>
