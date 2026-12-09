@@ -1,0 +1,4 @@
+# Keep only the model used by the app and review tool.
+data/experiments/kmeans/*/models/*.json
+!data/experiments/kmeans/*/models/all_euclidean_k-means++_4_text_71.json
+.streamlit/secrets.toml

@@ -1,0 +1,51 @@
+{
+  "version": "1.0-draft",
+  "unit": "固定基线中的一个 repository_id；主标签最多一个，次标签及领域可多选。",
+  "known_evidence_sources": [
+    "原始 GitHub 描述及项目全名",
+    "归档筛选后 TF-IDF 关键词",
+    "Runtime 扫描状态及归一化包名"
+  ],
+  "context_only": [
+    "五个采集领域弱标签",
+    "正式 K-means 簇归属及簇画像抽查"
+  ],
+  "decision_order": [
+    "从描述识别目标用户和主要交付；名称及关键词用于消歧",
+    "检查 Runtime 包能否支持判断；空列表按 runtime_status 解读",
+    "主用途选直接用户目标；次用途仅收录独立、有证据、面向用户的功能",
+    "分别标注技术领域和交付类型；保留排除其他判断的理由",
+    "信息不足时记录缺口，可补充现有文档位置并复审"
+  ],
+  "cross_domain_rules": {
+    "agent_ml": "训练、编译或评估模型归模型开发；编排和执行多步任务归 Agent；仅交付技能或 MCP 接口归 Agent 扩展。",
+    "analysis_viz": "统计、探索和解释主导选分析；出图和可视交互主导选可视化；两种任务均被支持时加次标签。",
+    "db_tools": "数据库访问、SQL 或存储是用户目标时标数据库用途；后端数据库与资源导出格式不能单独支撑数据库标签。",
+    "web": "提供路由、应用骨架、生命周期或可复用组件时标 Web 开发；按业务用途标终端应用。",
+    "research": "按科研任务或研究过程交付时标科研工作流；通用分析、绘图和处理工具按直接功能标注。"
+  },
+  "csv": {
+    "encoding": "UTF-8 BOM",
+    "array_format": "JSON arrays",
+    "unreviewed_human_fields": "empty cells"
+  },
+  "review_interface": "review.html",
+  "status": {
+    "pending": "尚无人提交",
+    "accepted": "审核人主动采纳 AI 字段",
+    "edited": "审核人提交自己复核的标签",
+    "insufficient": "审核人记录证据缺口，排除监督目标"
+  },
+  "export_key": [
+    "dataset_version",
+    "classification_revision",
+    "candidate_sha256",
+    "repository_id"
+  ],
+  "export_policy": "JSON 保存独立人工字段。导入仅合并同候选版本的无冲突记录。干预分歧时指定复审人员并保留各次导出的文件。",
+  "quality_control": [
+    "优先复核部分支持和少数类；随后审核全部项目",
+    "两位审核人独立复核重点项目；汇总主标签一致率、次标签 Jaccard 和类型一致率，保存分歧理由与裁决记录",
+    "训练前冻结人工裁决快照，并检查 taxonomy 版本、空值、主次冲突、样本标识及去重分组"
+  ]
+}

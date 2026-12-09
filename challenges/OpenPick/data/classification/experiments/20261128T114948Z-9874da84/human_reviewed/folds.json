@@ -1,0 +1,5768 @@
+[
+  {
+    "seed": 71,
+    "fold": 1,
+    "train_ids": [
+      2,
+      7,
+      21,
+      23,
+      32,
+      35,
+      57,
+      87,
+      90,
+      103,
+      132,
+      134,
+      149
+    ],
+    "validation_ids": [
+      9,
+      13,
+      39,
+      42,
+      52,
+      67,
+      77,
+      105,
+      122,
+      124,
+      130,
+      147
+    ],
+    "train_counts": {
+      "data_work": 3,
+      "resources": 1,
+      "ai_work": 5,
+      "software_work": 2,
+      "database_work": 2
+    },
+    "validation_counts": {
+      "ai_work": 4,
+      "data_work": 4,
+      "resources": 1,
+      "software_work": 1,
+      "database_work": 2
+    },
+    "train_runtime_status": {
+      "observed": 8,
+      "unknown": 5
+    },
+    "validation_runtime_status": {
+      "observed": 10,
+      "unknown": 2
+    },
+    "features": {
+      "text": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "apps",
+          "build",
+          "common",
+          "data",
+          "facebook",
+          "framework",
+          "graph",
+          "language",
+          "learning",
+          "machine",
+          "model",
+          "natural",
+          "network",
+          "open",
+          "processing",
+          "python",
+          "source",
+          "tools",
+          "using",
+          "visualization",
+          "web"
+        ]
+      },
+      "runtime": {
+        "runtime": [
+          "click",
+          "docker",
+          "httpx",
+          "ipywidgets",
+          "loguru",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "pandas",
+          "pillow",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "sqlalchemy",
+          "sqlglot",
+          "tiktoken",
+          "typing-extensions",
+          "uvicorn"
+        ]
+      },
+      "text_runtime": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "apps",
+          "build",
+          "common",
+          "data",
+          "facebook",
+          "framework",
+          "graph",
+          "language",
+          "learning",
+          "machine",
+          "model",
+          "natural",
+          "network",
+          "open",
+          "processing",
+          "python",
+          "source",
+          "tools",
+          "using",
+          "visualization",
+          "web"
+        ],
+        "runtime": [
+          "click",
+          "docker",
+          "httpx",
+          "ipywidgets",
+          "loguru",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "pandas",
+          "pillow",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "sqlalchemy",
+          "sqlglot",
+          "tiktoken",
+          "typing-extensions",
+          "uvicorn"
+        ]
+      },
+      "full": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "apps",
+          "build",
+          "common",
+          "data",
+          "facebook",
+          "framework",
+          "graph",
+          "language",
+          "learning",
+          "machine",
+          "model",
+          "natural",
+          "network",
+          "open",
+          "processing",
+          "python",
+          "source",
+          "tools",
+          "using",
+          "visualization",
+          "web"
+        ],
+        "runtime": [
+          "click",
+          "docker",
+          "httpx",
+          "ipywidgets",
+          "loguru",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "pandas",
+          "pillow",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "sqlalchemy",
+          "sqlglot",
+          "tiktoken",
+          "typing-extensions",
+          "uvicorn"
+        ],
+        "metadata": [
+          "stars",
+          "forks",
+          "update_age_days"
+        ]
+      }
+    },
+    "models": {
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            24
+          ],
+          "nonzero_coefficients": 120
+        },
+        "test_metrics": {
+          "accuracy": 0.4166666666666667,
+          "macro_f1": 0.31047619047619046,
+          "weighted_f1": 0.4063492063492063,
+          "balanced_accuracy": 0.3,
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "svm:runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            21
+          ],
+          "nonzero_coefficients": 97
+        },
+        "test_metrics": {
+          "accuracy": 0.5,
+          "macro_f1": 0.40888888888888886,
+          "weighted_f1": 0.4314814814814814,
+          "balanced_accuracy": 0.45,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.7692307692307693,
+          "macro_f1": 0.5538461538461539,
+          "weighted_f1": 0.6804733727810651,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text_runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            45
+          ],
+          "nonzero_coefficients": 223
+        },
+        "test_metrics": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "weighted_f1": 0.4305555555555555,
+          "balanced_accuracy": 0.45,
+          "confusion_matrix": [
+            [
+              2,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "svm:full": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            48
+          ],
+          "nonzero_coefficients": 234
+        },
+        "test_metrics": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3276190476190476,
+          "weighted_f1": 0.44603174603174606,
+          "balanced_accuracy": 0.45,
+          "confusion_matrix": [
+            [
+              2,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.1,
+          "weighted_f1": 0.16666666666666666,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.11111111111111112,
+          "weighted_f1": 0.21367521367521367,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "tree:full": {
+        "parameters": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 71,
+          "splitter": "best"
+        },
+        "complexity": {
+          "trees": 1,
+          "nodes": 5,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.4166666666666667,
+          "macro_f1": 0.2662337662337662,
+          "weighted_f1": 0.3603896103896103,
+          "balanced_accuracy": 0.3,
+          "confusion_matrix": [
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.6923076923076923,
+          "macro_f1": 0.4954545454545455,
+          "weighted_f1": 0.6066433566433567,
+          "balanced_accuracy": 0.5599999999999999,
+          "confusion_matrix": [
+            [
+              4,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "forest:full": {
+        "parameters": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 1,
+          "oob_score": false,
+          "random_state": 71,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "complexity": {
+          "trees": 100,
+          "nodes": 512,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.5833333333333334,
+          "macro_f1": 0.3897435897435897,
+          "weighted_f1": 0.5384615384615384,
+          "balanced_accuracy": 0.4,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9230769230769231,
+          "macro_f1": 0.7818181818181819,
+          "weighted_f1": 0.8881118881118881,
+          "balanced_accuracy": 0.8,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "train_ids": [
+      9,
+      13,
+      39,
+      42,
+      52,
+      67,
+      77,
+      105,
+      122,
+      124,
+      130,
+      147
+    ],
+    "validation_ids": [
+      2,
+      7,
+      21,
+      23,
+      32,
+      35,
+      57,
+      87,
+      90,
+      103,
+      132,
+      134,
+      149
+    ],
+    "train_counts": {
+      "ai_work": 4,
+      "data_work": 4,
+      "resources": 1,
+      "software_work": 1,
+      "database_work": 2
+    },
+    "validation_counts": {
+      "data_work": 3,
+      "resources": 1,
+      "ai_work": 5,
+      "software_work": 2,
+      "database_work": 2
+    },
+    "train_runtime_status": {
+      "observed": 10,
+      "unknown": 2
+    },
+    "validation_runtime_status": {
+      "observed": 8,
+      "unknown": 5
+    },
+    "features": {
+      "text": {
+        "text": [
+          "ai",
+          "analysis",
+          "built",
+          "data",
+          "database",
+          "framework",
+          "language",
+          "learning",
+          "library",
+          "machine",
+          "python",
+          "rag"
+        ]
+      },
+      "runtime": {
+        "runtime": [
+          "aiohttp",
+          "click",
+          "duckdb",
+          "fastapi",
+          "httpx",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "pydantic",
+          "python-dateutil",
+          "pyyaml",
+          "requests",
+          "scikit-learn",
+          "sqlalchemy",
+          "sqlglot",
+          "tabulate",
+          "typing-extensions",
+          "uvicorn"
+        ]
+      },
+      "text_runtime": {
+        "text": [
+          "ai",
+          "analysis",
+          "built",
+          "data",
+          "database",
+          "framework",
+          "language",
+          "learning",
+          "library",
+          "machine",
+          "python",
+          "rag"
+        ],
+        "runtime": [
+          "aiohttp",
+          "click",
+          "duckdb",
+          "fastapi",
+          "httpx",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "pydantic",
+          "python-dateutil",
+          "pyyaml",
+          "requests",
+          "scikit-learn",
+          "sqlalchemy",
+          "sqlglot",
+          "tabulate",
+          "typing-extensions",
+          "uvicorn"
+        ]
+      },
+      "full": {
+        "text": [
+          "ai",
+          "analysis",
+          "built",
+          "data",
+          "database",
+          "framework",
+          "language",
+          "learning",
+          "library",
+          "machine",
+          "python",
+          "rag"
+        ],
+        "runtime": [
+          "aiohttp",
+          "click",
+          "duckdb",
+          "fastapi",
+          "httpx",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "pydantic",
+          "python-dateutil",
+          "pyyaml",
+          "requests",
+          "scikit-learn",
+          "sqlalchemy",
+          "sqlglot",
+          "tabulate",
+          "typing-extensions",
+          "uvicorn"
+        ],
+        "metadata": [
+          "stars",
+          "forks",
+          "update_age_days"
+        ]
+      }
+    },
+    "models": {
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            12
+          ],
+          "nonzero_coefficients": 60
+        },
+        "test_metrics": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.1616161616161616,
+          "weighted_f1": 0.25485625485625485,
+          "balanced_accuracy": 0.21333333333333332,
+          "confusion_matrix": [
+            [
+              2,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.7277777777777777,
+          "weighted_f1": 0.7962962962962963,
+          "balanced_accuracy": 0.75,
+          "confusion_matrix": [
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            21
+          ],
+          "nonzero_coefficients": 99
+        },
+        "test_metrics": {
+          "accuracy": 0.46153846153846156,
+          "macro_f1": 0.2830769230769231,
+          "weighted_f1": 0.421301775147929,
+          "balanced_accuracy": 0.29333333333333333,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9166666666666666,
+          "macro_f1": 0.7777777777777778,
+          "weighted_f1": 0.8796296296296297,
+          "balanced_accuracy": 0.8,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:text_runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            33
+          ],
+          "nonzero_coefficients": 159
+        },
+        "test_metrics": {
+          "accuracy": 0.5384615384615384,
+          "macro_f1": 0.52,
+          "weighted_f1": 0.4846153846153846,
+          "balanced_accuracy": 0.58,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:full": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            36
+          ],
+          "nonzero_coefficients": 174
+        },
+        "test_metrics": {
+          "accuracy": 0.46153846153846156,
+          "macro_f1": 0.45,
+          "weighted_f1": 0.36538461538461536,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.11111111111111112,
+          "weighted_f1": 0.21367521367521367,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.1,
+          "weighted_f1": 0.16666666666666666,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "tree:full": {
+        "parameters": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 71,
+          "splitter": "best"
+        },
+        "complexity": {
+          "trees": 1,
+          "nodes": 7,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.2,
+          "weighted_f1": 0.3230769230769231,
+          "balanced_accuracy": 0.2533333333333333,
+          "confusion_matrix": [
+            [
+              3,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.5555555555555556,
+          "weighted_f1": 0.7592592592592592,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "forest:full": {
+        "parameters": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 1,
+          "oob_score": false,
+          "random_state": 71,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "complexity": {
+          "trees": 100,
+          "nodes": 492,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.46153846153846156,
+          "macro_f1": 0.2290909090909091,
+          "weighted_f1": 0.35664335664335667,
+          "balanced_accuracy": 0.32,
+          "confusion_matrix": [
+            [
+              3,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.5555555555555556,
+          "weighted_f1": 0.7592592592592592,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "train_ids": [
+      2,
+      7,
+      9,
+      21,
+      23,
+      32,
+      39,
+      103,
+      124,
+      132,
+      147,
+      149
+    ],
+    "validation_ids": [
+      13,
+      35,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      105,
+      122,
+      130,
+      134
+    ],
+    "train_counts": {
+      "data_work": 3,
+      "resources": 1,
+      "ai_work": 5,
+      "software_work": 1,
+      "database_work": 2
+    },
+    "validation_counts": {
+      "data_work": 4,
+      "software_work": 2,
+      "resources": 1,
+      "ai_work": 4,
+      "database_work": 2
+    },
+    "train_runtime_status": {
+      "observed": 9,
+      "unknown": 3
+    },
+    "validation_runtime_status": {
+      "observed": 9,
+      "unknown": 4
+    },
+    "features": {
+      "text": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "build",
+          "common",
+          "data",
+          "database",
+          "facebook",
+          "framework",
+          "learning",
+          "library",
+          "machine",
+          "memory",
+          "open",
+          "python",
+          "rag",
+          "self",
+          "source",
+          "using"
+        ]
+      },
+      "runtime": {
+        "runtime": [
+          "aiohttp",
+          "apscheduler",
+          "docker",
+          "fastapi",
+          "httpx",
+          "jinja2",
+          "litellm",
+          "loguru",
+          "markdown-it-py",
+          "matplotlib",
+          "mcp",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "opentelemetry-api",
+          "opentelemetry-exporter-otlp-proto-http",
+          "opentelemetry-sdk",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "python-multipart",
+          "pyyaml",
+          "requests",
+          "scipy",
+          "sqlalchemy",
+          "sqlglot",
+          "typing-extensions",
+          "tzdata",
+          "uvicorn"
+        ]
+      },
+      "text_runtime": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "build",
+          "common",
+          "data",
+          "database",
+          "facebook",
+          "framework",
+          "learning",
+          "library",
+          "machine",
+          "memory",
+          "open",
+          "python",
+          "rag",
+          "self",
+          "source",
+          "using"
+        ],
+        "runtime": [
+          "aiohttp",
+          "apscheduler",
+          "docker",
+          "fastapi",
+          "httpx",
+          "jinja2",
+          "litellm",
+          "loguru",
+          "markdown-it-py",
+          "matplotlib",
+          "mcp",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "opentelemetry-api",
+          "opentelemetry-exporter-otlp-proto-http",
+          "opentelemetry-sdk",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "python-multipart",
+          "pyyaml",
+          "requests",
+          "scipy",
+          "sqlalchemy",
+          "sqlglot",
+          "typing-extensions",
+          "tzdata",
+          "uvicorn"
+        ]
+      },
+      "full": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "build",
+          "common",
+          "data",
+          "database",
+          "facebook",
+          "framework",
+          "learning",
+          "library",
+          "machine",
+          "memory",
+          "open",
+          "python",
+          "rag",
+          "self",
+          "source",
+          "using"
+        ],
+        "runtime": [
+          "aiohttp",
+          "apscheduler",
+          "docker",
+          "fastapi",
+          "httpx",
+          "jinja2",
+          "litellm",
+          "loguru",
+          "markdown-it-py",
+          "matplotlib",
+          "mcp",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "opentelemetry-api",
+          "opentelemetry-exporter-otlp-proto-http",
+          "opentelemetry-sdk",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "python-multipart",
+          "pyyaml",
+          "requests",
+          "scipy",
+          "sqlalchemy",
+          "sqlglot",
+          "typing-extensions",
+          "tzdata",
+          "uvicorn"
+        ],
+        "metadata": [
+          "stars",
+          "forks",
+          "update_age_days"
+        ]
+      }
+    },
+    "models": {
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            19
+          ],
+          "nonzero_coefficients": 95
+        },
+        "test_metrics": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.22564102564102564,
+          "weighted_f1": 0.24457593688362922,
+          "balanced_accuracy": 0.25,
+          "confusion_matrix": [
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            32
+          ],
+          "nonzero_coefficients": 121
+        },
+        "test_metrics": {
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.19230769230769232,
+          "weighted_f1": 0.2958579881656805,
+          "balanced_accuracy": 0.25,
+          "confusion_matrix": [
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.5666666666666667,
+          "weighted_f1": 0.763888888888889,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text_runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            51
+          ],
+          "nonzero_coefficients": 232
+        },
+        "test_metrics": {
+          "accuracy": 0.46153846153846156,
+          "macro_f1": 0.32,
+          "weighted_f1": 0.4153846153846154,
+          "balanced_accuracy": 0.35,
+          "confusion_matrix": [
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:full": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            54
+          ],
+          "nonzero_coefficients": 243
+        },
+        "test_metrics": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.18888888888888888,
+          "weighted_f1": 0.29059829059829057,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.09411764705882353,
+          "weighted_f1": 0.14479638009049772,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.4166666666666667,
+          "macro_f1": 0.11764705882352941,
+          "weighted_f1": 0.2450980392156863,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "tree:full": {
+        "parameters": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 17,
+          "splitter": "best"
+        },
+        "complexity": {
+          "trees": 1,
+          "nodes": 5,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.23076923076923078,
+          "macro_f1": 0.08571428571428572,
+          "weighted_f1": 0.13186813186813187,
+          "balanced_accuracy": 0.15,
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.4871794871794871,
+          "weighted_f1": 0.5427350427350428,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "forest:full": {
+        "parameters": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 1,
+          "oob_score": false,
+          "random_state": 17,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "complexity": {
+          "trees": 100,
+          "nodes": 472,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.09411764705882353,
+          "weighted_f1": 0.14479638009049772,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.5532467532467532,
+          "weighted_f1": 0.7597402597402597,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "train_ids": [
+      13,
+      35,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      105,
+      122,
+      130,
+      134
+    ],
+    "validation_ids": [
+      2,
+      7,
+      9,
+      21,
+      23,
+      32,
+      39,
+      103,
+      124,
+      132,
+      147,
+      149
+    ],
+    "train_counts": {
+      "data_work": 4,
+      "software_work": 2,
+      "resources": 1,
+      "ai_work": 4,
+      "database_work": 2
+    },
+    "validation_counts": {
+      "data_work": 3,
+      "resources": 1,
+      "ai_work": 5,
+      "software_work": 1,
+      "database_work": 2
+    },
+    "train_runtime_status": {
+      "observed": 9,
+      "unknown": 4
+    },
+    "validation_runtime_status": {
+      "observed": 9,
+      "unknown": 3
+    },
+    "features": {
+      "text": {
+        "text": [
+          "ai",
+          "analysis",
+          "built",
+          "data",
+          "framework",
+          "language",
+          "learning",
+          "machine",
+          "model",
+          "natural",
+          "python",
+          "tools",
+          "visualization",
+          "web"
+        ]
+      },
+      "runtime": {
+        "runtime": [
+          "click",
+          "duckdb",
+          "httpx",
+          "ipywidgets",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "pandas",
+          "pillow",
+          "plotly",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "s3fs",
+          "tiktoken"
+        ]
+      },
+      "text_runtime": {
+        "text": [
+          "ai",
+          "analysis",
+          "built",
+          "data",
+          "framework",
+          "language",
+          "learning",
+          "machine",
+          "model",
+          "natural",
+          "python",
+          "tools",
+          "visualization",
+          "web"
+        ],
+        "runtime": [
+          "click",
+          "duckdb",
+          "httpx",
+          "ipywidgets",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "pandas",
+          "pillow",
+          "plotly",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "s3fs",
+          "tiktoken"
+        ]
+      },
+      "full": {
+        "text": [
+          "ai",
+          "analysis",
+          "built",
+          "data",
+          "framework",
+          "language",
+          "learning",
+          "machine",
+          "model",
+          "natural",
+          "python",
+          "tools",
+          "visualization",
+          "web"
+        ],
+        "runtime": [
+          "click",
+          "duckdb",
+          "httpx",
+          "ipywidgets",
+          "matplotlib",
+          "numpy",
+          "openai",
+          "pandas",
+          "pillow",
+          "plotly",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "s3fs",
+          "tiktoken"
+        ],
+        "metadata": [
+          "stars",
+          "forks",
+          "update_age_days"
+        ]
+      }
+    },
+    "models": {
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            14
+          ],
+          "nonzero_coefficients": 70
+        },
+        "test_metrics": {
+          "accuracy": 0.4166666666666667,
+          "macro_f1": 0.3888888888888889,
+          "weighted_f1": 0.3194444444444444,
+          "balanced_accuracy": 0.5333333333333333,
+          "confusion_matrix": [
+            [
+              0,
+              3,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9230769230769231,
+          "macro_f1": 0.9492063492063492,
+          "weighted_f1": 0.9218559218559219,
+          "balanced_accuracy": 0.95,
+          "confusion_matrix": [
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "svm:runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            18
+          ],
+          "nonzero_coefficients": 85
+        },
+        "test_metrics": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.18701298701298702,
+          "weighted_f1": 0.2943722943722944,
+          "balanced_accuracy": 0.21333333333333332,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8461538461538461,
+          "macro_f1": 0.6933333333333332,
+          "weighted_f1": 0.8102564102564103,
+          "balanced_accuracy": 0.7,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:text_runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            32
+          ],
+          "nonzero_coefficients": 158
+        },
+        "test_metrics": {
+          "accuracy": 0.5,
+          "macro_f1": 0.44000000000000006,
+          "weighted_f1": 0.47222222222222227,
+          "balanced_accuracy": 0.5733333333333334,
+          "confusion_matrix": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "svm:full": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            35
+          ],
+          "nonzero_coefficients": 174
+        },
+        "test_metrics": {
+          "accuracy": 0.5,
+          "macro_f1": 0.5,
+          "weighted_f1": 0.375,
+          "balanced_accuracy": 0.7333333333333333,
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.4166666666666667,
+          "macro_f1": 0.11764705882352941,
+          "weighted_f1": 0.2450980392156863,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.09411764705882353,
+          "weighted_f1": 0.14479638009049772,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "tree:full": {
+        "parameters": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 17,
+          "splitter": "best"
+        },
+        "complexity": {
+          "trees": 1,
+          "nodes": 5,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.18095238095238092,
+          "weighted_f1": 0.2817460317460317,
+          "balanced_accuracy": 0.21333333333333332,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.6923076923076923,
+          "macro_f1": 0.5047619047619047,
+          "weighted_f1": 0.6227106227106227,
+          "balanced_accuracy": 0.55,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "forest:full": {
+        "parameters": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 1,
+          "oob_score": false,
+          "random_state": 17,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "complexity": {
+          "trees": 100,
+          "nodes": 496,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.4166666666666667,
+          "macro_f1": 0.20659340659340658,
+          "weighted_f1": 0.33516483516483514,
+          "balanced_accuracy": 0.2533333333333333,
+          "confusion_matrix": [
+            [
+              3,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.6153846153846154,
+          "macro_f1": 0.4311111111111111,
+          "weighted_f1": 0.5606837606837607,
+          "balanced_accuracy": 0.45,
+          "confusion_matrix": [
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "train_ids": [
+      7,
+      9,
+      13,
+      35,
+      57,
+      87,
+      90,
+      103,
+      130,
+      132,
+      134,
+      147
+    ],
+    "validation_ids": [
+      2,
+      21,
+      23,
+      32,
+      39,
+      42,
+      52,
+      67,
+      77,
+      105,
+      122,
+      124,
+      149
+    ],
+    "train_counts": {
+      "resources": 1,
+      "ai_work": 4,
+      "data_work": 3,
+      "software_work": 2,
+      "database_work": 2
+    },
+    "validation_counts": {
+      "data_work": 4,
+      "ai_work": 5,
+      "resources": 1,
+      "software_work": 1,
+      "database_work": 2
+    },
+    "train_runtime_status": {
+      "unknown": 4,
+      "observed": 8
+    },
+    "validation_runtime_status": {
+      "observed": 10,
+      "unknown": 3
+    },
+    "features": {
+      "text": {
+        "text": [
+          "analysis",
+          "data",
+          "framework",
+          "graph",
+          "learning",
+          "library",
+          "machine",
+          "open",
+          "python",
+          "tools",
+          "using",
+          "visualization",
+          "web"
+        ]
+      },
+      "runtime": {
+        "runtime": [
+          "aiohttp",
+          "click",
+          "httpx",
+          "ipywidgets",
+          "joblib",
+          "matplotlib",
+          "numpy",
+          "pandas",
+          "plotly",
+          "psutil",
+          "pydantic",
+          "pyyaml",
+          "requests",
+          "s3fs",
+          "scikit-learn",
+          "sqlalchemy",
+          "sqlglot",
+          "tiktoken",
+          "typing-extensions"
+        ]
+      },
+      "text_runtime": {
+        "text": [
+          "analysis",
+          "data",
+          "framework",
+          "graph",
+          "learning",
+          "library",
+          "machine",
+          "open",
+          "python",
+          "tools",
+          "using",
+          "visualization",
+          "web"
+        ],
+        "runtime": [
+          "aiohttp",
+          "click",
+          "httpx",
+          "ipywidgets",
+          "joblib",
+          "matplotlib",
+          "numpy",
+          "pandas",
+          "plotly",
+          "psutil",
+          "pydantic",
+          "pyyaml",
+          "requests",
+          "s3fs",
+          "scikit-learn",
+          "sqlalchemy",
+          "sqlglot",
+          "tiktoken",
+          "typing-extensions"
+        ]
+      },
+      "full": {
+        "text": [
+          "analysis",
+          "data",
+          "framework",
+          "graph",
+          "learning",
+          "library",
+          "machine",
+          "open",
+          "python",
+          "tools",
+          "using",
+          "visualization",
+          "web"
+        ],
+        "runtime": [
+          "aiohttp",
+          "click",
+          "httpx",
+          "ipywidgets",
+          "joblib",
+          "matplotlib",
+          "numpy",
+          "pandas",
+          "plotly",
+          "psutil",
+          "pydantic",
+          "pyyaml",
+          "requests",
+          "s3fs",
+          "scikit-learn",
+          "sqlalchemy",
+          "sqlglot",
+          "tiktoken",
+          "typing-extensions"
+        ],
+        "metadata": [
+          "stars",
+          "forks",
+          "update_age_days"
+        ]
+      }
+    },
+    "models": {
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            13
+          ],
+          "nonzero_coefficients": 65
+        },
+        "test_metrics": {
+          "accuracy": 0.15384615384615385,
+          "macro_f1": 0.08888888888888888,
+          "weighted_f1": 0.15384615384615385,
+          "balanced_accuracy": 0.09,
+          "confusion_matrix": [
+            [
+              1,
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "svm:runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            19
+          ],
+          "nonzero_coefficients": 92
+        },
+        "test_metrics": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.2866666666666667,
+          "weighted_f1": 0.3025641025641026,
+          "balanced_accuracy": 0.39,
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.7047619047619047,
+          "weighted_f1": 0.8134920634920636,
+          "balanced_accuracy": 0.75,
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "svm:text_runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            32
+          ],
+          "nonzero_coefficients": 158
+        },
+        "test_metrics": {
+          "accuracy": 0.23076923076923078,
+          "macro_f1": 0.17714285714285716,
+          "weighted_f1": 0.22197802197802197,
+          "balanced_accuracy": 0.29,
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "svm:full": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            35
+          ],
+          "nonzero_coefficients": 173
+        },
+        "test_metrics": {
+          "accuracy": 0.07692307692307693,
+          "macro_f1": 0.05714285714285714,
+          "weighted_f1": 0.021978021978021976,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              1,
+              0,
+              3
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.11111111111111112,
+          "weighted_f1": 0.21367521367521367,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.1,
+          "weighted_f1": 0.16666666666666666,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "tree:full": {
+        "parameters": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 103,
+          "splitter": "best"
+        },
+        "complexity": {
+          "trees": 1,
+          "nodes": 5,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.46153846153846156,
+          "macro_f1": 0.21428571428571427,
+          "weighted_f1": 0.3736263736263736,
+          "balanced_accuracy": 0.26,
+          "confusion_matrix": [
+            [
+              4,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.49333333333333335,
+          "weighted_f1": 0.5888888888888889,
+          "balanced_accuracy": 0.5333333333333333,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "forest:full": {
+        "parameters": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 1,
+          "oob_score": false,
+          "random_state": 103,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "complexity": {
+          "trees": 100,
+          "nodes": 488,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.10666666666666666,
+          "weighted_f1": 0.20512820512820512,
+          "balanced_accuracy": 0.16,
+          "confusion_matrix": [
+            [
+              4,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.6933333333333332,
+          "weighted_f1": 0.7944444444444444,
+          "balanced_accuracy": 0.7,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "train_ids": [
+      2,
+      21,
+      23,
+      32,
+      39,
+      42,
+      52,
+      67,
+      77,
+      105,
+      122,
+      124,
+      149
+    ],
+    "validation_ids": [
+      7,
+      9,
+      13,
+      35,
+      57,
+      87,
+      90,
+      103,
+      130,
+      132,
+      134,
+      147
+    ],
+    "train_counts": {
+      "data_work": 4,
+      "ai_work": 5,
+      "resources": 1,
+      "software_work": 1,
+      "database_work": 2
+    },
+    "validation_counts": {
+      "resources": 1,
+      "ai_work": 4,
+      "data_work": 3,
+      "software_work": 2,
+      "database_work": 2
+    },
+    "train_runtime_status": {
+      "observed": 10,
+      "unknown": 3
+    },
+    "validation_runtime_status": {
+      "unknown": 4,
+      "observed": 8
+    },
+    "features": {
+      "text": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "build",
+          "built",
+          "code",
+          "data",
+          "database",
+          "databases",
+          "framework",
+          "language",
+          "learning",
+          "machine",
+          "memory",
+          "model",
+          "natural",
+          "open",
+          "platform",
+          "rag",
+          "self",
+          "server"
+        ]
+      },
+      "runtime": {
+        "runtime": [
+          "django",
+          "duckdb",
+          "fastapi",
+          "httpx",
+          "jinja2",
+          "litellm",
+          "loguru",
+          "markdown-it-py",
+          "matplotlib",
+          "mcp",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "opentelemetry-api",
+          "opentelemetry-exporter-otlp-proto-http",
+          "opentelemetry-sdk",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "seaborn",
+          "sqlalchemy",
+          "typing-extensions",
+          "uvicorn"
+        ]
+      },
+      "text_runtime": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "build",
+          "built",
+          "code",
+          "data",
+          "database",
+          "databases",
+          "framework",
+          "language",
+          "learning",
+          "machine",
+          "memory",
+          "model",
+          "natural",
+          "open",
+          "platform",
+          "rag",
+          "self",
+          "server"
+        ],
+        "runtime": [
+          "django",
+          "duckdb",
+          "fastapi",
+          "httpx",
+          "jinja2",
+          "litellm",
+          "loguru",
+          "markdown-it-py",
+          "matplotlib",
+          "mcp",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "opentelemetry-api",
+          "opentelemetry-exporter-otlp-proto-http",
+          "opentelemetry-sdk",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "seaborn",
+          "sqlalchemy",
+          "typing-extensions",
+          "uvicorn"
+        ]
+      },
+      "full": {
+        "text": [
+          "agents",
+          "ai",
+          "analysis",
+          "build",
+          "built",
+          "code",
+          "data",
+          "database",
+          "databases",
+          "framework",
+          "language",
+          "learning",
+          "machine",
+          "memory",
+          "model",
+          "natural",
+          "open",
+          "platform",
+          "rag",
+          "self",
+          "server"
+        ],
+        "runtime": [
+          "django",
+          "duckdb",
+          "fastapi",
+          "httpx",
+          "jinja2",
+          "litellm",
+          "loguru",
+          "markdown-it-py",
+          "matplotlib",
+          "mcp",
+          "numpy",
+          "openai",
+          "openpyxl",
+          "opentelemetry-api",
+          "opentelemetry-exporter-otlp-proto-http",
+          "opentelemetry-sdk",
+          "pandas",
+          "pillow",
+          "protobuf",
+          "psutil",
+          "pydantic",
+          "python-dotenv",
+          "pyyaml",
+          "requests",
+          "seaborn",
+          "sqlalchemy",
+          "typing-extensions",
+          "uvicorn"
+        ],
+        "metadata": [
+          "stars",
+          "forks",
+          "update_age_days"
+        ]
+      }
+    },
+    "models": {
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            21
+          ],
+          "nonzero_coefficients": 105
+        },
+        "test_metrics": {
+          "accuracy": 0.25,
+          "macro_f1": 0.12380952380952381,
+          "weighted_f1": 0.17857142857142858,
+          "balanced_accuracy": 0.18333333333333332,
+          "confusion_matrix": [
+            [
+              1,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            28
+          ],
+          "nonzero_coefficients": 128
+        },
+        "test_metrics": {
+          "accuracy": 0.25,
+          "macro_f1": 0.12380952380952381,
+          "weighted_f1": 0.18253968253968253,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9230769230769231,
+          "macro_f1": 0.7818181818181819,
+          "weighted_f1": 0.8881118881118881,
+          "balanced_accuracy": 0.8,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:text_runtime": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            49
+          ],
+          "nonzero_coefficients": 239
+        },
+        "test_metrics": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.18,
+          "weighted_f1": 0.25833333333333336,
+          "balanced_accuracy": 0.2333333333333333,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "svm:full": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            5,
+            52
+          ],
+          "nonzero_coefficients": 251
+        },
+        "test_metrics": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.25,
+          "weighted_f1": 0.25,
+          "balanced_accuracy": 0.3833333333333333,
+          "confusion_matrix": [
+            [
+              1,
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.1,
+          "weighted_f1": 0.16666666666666666,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.11111111111111112,
+          "weighted_f1": 0.21367521367521367,
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "tree:full": {
+        "parameters": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 103,
+          "splitter": "best"
+        },
+        "complexity": {
+          "trees": 1,
+          "nodes": 5,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.16666666666666666,
+          "macro_f1": 0.08444444444444445,
+          "weighted_f1": 0.12222222222222223,
+          "balanced_accuracy": 0.11666666666666665,
+          "confusion_matrix": [
+            [
+              1,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8461538461538461,
+          "macro_f1": 0.5666666666666667,
+          "weighted_f1": 0.7820512820512822,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "forest:full": {
+        "parameters": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 2,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 1,
+          "oob_score": false,
+          "random_state": 103,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "complexity": {
+          "trees": 100,
+          "nodes": 492,
+          "max_tree_depth": 2
+        },
+        "test_metrics": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.17272727272727273,
+          "weighted_f1": 0.24621212121212122,
+          "balanced_accuracy": 0.2333333333333333,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.8461538461538461,
+          "macro_f1": 0.5666666666666667,
+          "weighted_f1": 0.7820512820512822,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  }
+]

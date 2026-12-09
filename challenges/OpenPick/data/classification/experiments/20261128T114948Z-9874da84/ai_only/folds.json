@@ -1,0 +1,3000 @@
+[
+  {
+    "seed": 71,
+    "fold": 1,
+    "train_ids": [
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      20,
+      22,
+      26,
+      27,
+      31,
+      36,
+      38,
+      40,
+      41,
+      47,
+      48,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      66,
+      69,
+      70,
+      71,
+      73,
+      74,
+      76,
+      79,
+      80,
+      82,
+      83,
+      85,
+      88,
+      92,
+      93,
+      94,
+      97,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      109,
+      112,
+      117,
+      118,
+      126,
+      127,
+      131,
+      133,
+      135,
+      142,
+      144,
+      145,
+      146,
+      148
+    ],
+    "validation_ids": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      14,
+      18,
+      19,
+      24,
+      25,
+      28,
+      29,
+      30,
+      33,
+      34,
+      37,
+      43,
+      44,
+      45,
+      46,
+      49,
+      50,
+      51,
+      53,
+      54,
+      64,
+      65,
+      68,
+      72,
+      75,
+      78,
+      81,
+      84,
+      86,
+      89,
+      91,
+      95,
+      96,
+      99,
+      101,
+      107,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      119,
+      120,
+      121,
+      123,
+      125,
+      128,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      143,
+      150
+    ],
+    "train_counts": {
+      "data_work": 20,
+      "database_work": 5,
+      "software_work": 20,
+      "research_work": 2,
+      "resources": 11,
+      "ai_work": 4
+    },
+    "validation_counts": {
+      "data_work": 20,
+      "software_work": 19,
+      "research_work": 3,
+      "resources": 11,
+      "ai_work": 5,
+      "database_work": 4
+    },
+    "train_runtime_status": {
+      "observed": 32,
+      "unknown": 28,
+      "no_runtime_declared": 2
+    },
+    "validation_runtime_status": {
+      "observed": 31,
+      "unknown": 30,
+      "no_runtime_declared": 1
+    },
+    "features": {
+      "text": {
+        "text": [
+          "access",
+          "add",
+          "agent",
+          "ai",
+          "analysis",
+          "api",
+          "applications",
+          "async",
+          "audio",
+          "based",
+          "building",
+          "built",
+          "client",
+          "code",
+          "collection",
+          "comprehensive",
+          "curated",
+          "data",
+          "database",
+          "databases",
+          "deep",
+          "designed",
+          "django",
+          "document",
+          "fast",
+          "financial",
+          "framework",
+          "free",
+          "high",
+          "hosted",
+          "http",
+          "images",
+          "javascript",
+          "language",
+          "learning",
+          "library",
+          "lightweight",
+          "low",
+          "machine",
+          "management",
+          "matplotlib",
+          "models",
+          "modern",
+          "mongodb",
+          "multi",
+          "open",
+          "optimized",
+          "platform",
+          "practical",
+          "providing",
+          "python",
+          "quality",
+          "reactive",
+          "real",
+          "report",
+          "rust",
+          "self",
+          "skill",
+          "source",
+          "sql",
+          "support",
+          "terminal",
+          "test",
+          "text",
+          "time",
+          "toolkit",
+          "using",
+          "visualization",
+          "visualizations",
+          "web",
+          "workflows",
+          "world"
+        ]
+      }
+    },
+    "models": {
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            6,
+            72
+          ],
+          "nonzero_coefficients": 426
+        },
+        "test_metrics": {
+          "accuracy": 0.6612903225806451,
+          "macro_f1": 0.44337662337662337,
+          "weighted_f1": 0.6299539170506911,
+          "balanced_accuracy": 0.44944178628389153,
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              18,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              1,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              16
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9193548387096774,
+          "macro_f1": 0.9394882894882896,
+          "weighted_f1": 0.919390824229534,
+          "balanced_accuracy": 0.9446969696969698,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              18
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "train_ids": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      14,
+      18,
+      19,
+      24,
+      25,
+      28,
+      29,
+      30,
+      33,
+      34,
+      37,
+      43,
+      44,
+      45,
+      46,
+      49,
+      50,
+      51,
+      53,
+      54,
+      64,
+      65,
+      68,
+      72,
+      75,
+      78,
+      81,
+      84,
+      86,
+      89,
+      91,
+      95,
+      96,
+      99,
+      101,
+      107,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      119,
+      120,
+      121,
+      123,
+      125,
+      128,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      143,
+      150
+    ],
+    "validation_ids": [
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      20,
+      22,
+      26,
+      27,
+      31,
+      36,
+      38,
+      40,
+      41,
+      47,
+      48,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      66,
+      69,
+      70,
+      71,
+      73,
+      74,
+      76,
+      79,
+      80,
+      82,
+      83,
+      85,
+      88,
+      92,
+      93,
+      94,
+      97,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      109,
+      112,
+      117,
+      118,
+      126,
+      127,
+      131,
+      133,
+      135,
+      142,
+      144,
+      145,
+      146,
+      148
+    ],
+    "train_counts": {
+      "data_work": 20,
+      "software_work": 19,
+      "research_work": 3,
+      "resources": 11,
+      "ai_work": 5,
+      "database_work": 4
+    },
+    "validation_counts": {
+      "data_work": 20,
+      "database_work": 5,
+      "software_work": 20,
+      "research_work": 2,
+      "resources": 11,
+      "ai_work": 4
+    },
+    "train_runtime_status": {
+      "observed": 31,
+      "unknown": 30,
+      "no_runtime_declared": 1
+    },
+    "validation_runtime_status": {
+      "observed": 32,
+      "unknown": 28,
+      "no_runtime_declared": 2
+    },
+    "features": {
+      "text": {
+        "text": [
+          "000",
+          "100",
+          "academic",
+          "agent",
+          "ai",
+          "analysis",
+          "application",
+          "autocompletion",
+          "based",
+          "built",
+          "code",
+          "control",
+          "course",
+          "curated",
+          "data",
+          "database",
+          "databases",
+          "dataframes",
+          "developer",
+          "development",
+          "discovery",
+          "django",
+          "drug",
+          "easy",
+          "engine",
+          "engineering",
+          "evidence",
+          "exploratory",
+          "fast",
+          "feature",
+          "files",
+          "framework",
+          "frameworks",
+          "generator",
+          "high",
+          "highlighting",
+          "including",
+          "interactive",
+          "language",
+          "learning",
+          "library",
+          "like",
+          "local",
+          "machine",
+          "management",
+          "model",
+          "models",
+          "open",
+          "powered",
+          "powerful",
+          "python",
+          "research",
+          "results",
+          "scientific",
+          "search",
+          "simple",
+          "skills",
+          "source",
+          "spark",
+          "sql",
+          "syntax",
+          "tool",
+          "toolkit",
+          "tools",
+          "user",
+          "using",
+          "visualization",
+          "visualize",
+          "web",
+          "workbench",
+          "writing"
+        ]
+      }
+    },
+    "models": {
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 71,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            6,
+            71
+          ],
+          "nonzero_coefficients": 417
+        },
+        "test_metrics": {
+          "accuracy": 0.6129032258064516,
+          "macro_f1": 0.5059259259259259,
+          "weighted_f1": 0.6041218637992832,
+          "balanced_accuracy": 0.47045454545454546,
+          "confusion_matrix": [
+            [
+              1,
+              1,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              17,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              4,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              15
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9354838709677419,
+          "macro_f1": 0.9397456897456897,
+          "weighted_f1": 0.9373337357208327,
+          "balanced_accuracy": 0.9594098883572567,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              18,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              18
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "train_ids": [
+      4,
+      6,
+      8,
+      11,
+      14,
+      15,
+      17,
+      19,
+      20,
+      22,
+      29,
+      30,
+      33,
+      34,
+      36,
+      41,
+      43,
+      44,
+      47,
+      51,
+      53,
+      54,
+      55,
+      61,
+      62,
+      66,
+      69,
+      70,
+      71,
+      72,
+      74,
+      75,
+      76,
+      80,
+      81,
+      85,
+      88,
+      91,
+      94,
+      95,
+      97,
+      99,
+      101,
+      107,
+      108,
+      109,
+      112,
+      113,
+      116,
+      118,
+      120,
+      121,
+      127,
+      128,
+      135,
+      137,
+      138,
+      140,
+      141,
+      144,
+      146,
+      148
+    ],
+    "validation_ids": [
+      1,
+      3,
+      5,
+      10,
+      12,
+      16,
+      18,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31,
+      37,
+      38,
+      40,
+      45,
+      46,
+      48,
+      49,
+      50,
+      56,
+      58,
+      59,
+      60,
+      63,
+      64,
+      65,
+      68,
+      73,
+      78,
+      79,
+      82,
+      83,
+      84,
+      86,
+      89,
+      92,
+      93,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      110,
+      111,
+      114,
+      115,
+      117,
+      119,
+      123,
+      125,
+      126,
+      131,
+      133,
+      136,
+      139,
+      142,
+      143,
+      145,
+      150
+    ],
+    "train_counts": {
+      "data_work": 20,
+      "software_work": 19,
+      "database_work": 5,
+      "research_work": 2,
+      "resources": 11,
+      "ai_work": 5
+    },
+    "validation_counts": {
+      "data_work": 20,
+      "software_work": 20,
+      "resources": 11,
+      "research_work": 3,
+      "ai_work": 4,
+      "database_work": 4
+    },
+    "train_runtime_status": {
+      "observed": 30,
+      "unknown": 30,
+      "no_runtime_declared": 2
+    },
+    "validation_runtime_status": {
+      "observed": 33,
+      "unknown": 28,
+      "no_runtime_declared": 1
+    },
+    "features": {
+      "text": {
+        "text": [
+          "add",
+          "advanced",
+          "agent",
+          "ai",
+          "analysis",
+          "application",
+          "applications",
+          "apps",
+          "automated",
+          "based",
+          "blender",
+          "building",
+          "built",
+          "code",
+          "comprehensive",
+          "course",
+          "curated",
+          "data",
+          "database",
+          "databases",
+          "developer",
+          "development",
+          "django",
+          "document",
+          "easy",
+          "exploratory",
+          "fast",
+          "files",
+          "framework",
+          "guide",
+          "interactive",
+          "jupyter",
+          "language",
+          "learning",
+          "library",
+          "like",
+          "line",
+          "machine",
+          "management",
+          "modern",
+          "multi",
+          "open",
+          "optimized",
+          "platform",
+          "powered",
+          "programming",
+          "providing",
+          "python",
+          "quality",
+          "reactive",
+          "report",
+          "research",
+          "source",
+          "spark",
+          "sql",
+          "support",
+          "time",
+          "toolkit",
+          "unified",
+          "user",
+          "using",
+          "visualization",
+          "visualizations",
+          "web",
+          "workflows",
+          "writing"
+        ]
+      }
+    },
+    "models": {
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            6,
+            66
+          ],
+          "nonzero_coefficients": 389
+        },
+        "test_metrics": {
+          "accuracy": 0.5806451612903226,
+          "macro_f1": 0.48944931773879147,
+          "weighted_f1": 0.5698122995661197,
+          "balanced_accuracy": 0.4747474747474747,
+          "confusion_matrix": [
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              15,
+              1,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              4,
+              5,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              3,
+              2,
+              0,
+              0,
+              15
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9354838709677419,
+          "macro_f1": 0.9224215842636895,
+          "weighted_f1": 0.9350851468848073,
+          "balanced_accuracy": 0.9462121212121213,
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              19,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              8,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              19
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "train_ids": [
+      1,
+      3,
+      5,
+      10,
+      12,
+      16,
+      18,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31,
+      37,
+      38,
+      40,
+      45,
+      46,
+      48,
+      49,
+      50,
+      56,
+      58,
+      59,
+      60,
+      63,
+      64,
+      65,
+      68,
+      73,
+      78,
+      79,
+      82,
+      83,
+      84,
+      86,
+      89,
+      92,
+      93,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      110,
+      111,
+      114,
+      115,
+      117,
+      119,
+      123,
+      125,
+      126,
+      131,
+      133,
+      136,
+      139,
+      142,
+      143,
+      145,
+      150
+    ],
+    "validation_ids": [
+      4,
+      6,
+      8,
+      11,
+      14,
+      15,
+      17,
+      19,
+      20,
+      22,
+      29,
+      30,
+      33,
+      34,
+      36,
+      41,
+      43,
+      44,
+      47,
+      51,
+      53,
+      54,
+      55,
+      61,
+      62,
+      66,
+      69,
+      70,
+      71,
+      72,
+      74,
+      75,
+      76,
+      80,
+      81,
+      85,
+      88,
+      91,
+      94,
+      95,
+      97,
+      99,
+      101,
+      107,
+      108,
+      109,
+      112,
+      113,
+      116,
+      118,
+      120,
+      121,
+      127,
+      128,
+      135,
+      137,
+      138,
+      140,
+      141,
+      144,
+      146,
+      148
+    ],
+    "train_counts": {
+      "data_work": 20,
+      "software_work": 20,
+      "resources": 11,
+      "research_work": 3,
+      "ai_work": 4,
+      "database_work": 4
+    },
+    "validation_counts": {
+      "data_work": 20,
+      "software_work": 19,
+      "database_work": 5,
+      "research_work": 2,
+      "resources": 11,
+      "ai_work": 5
+    },
+    "train_runtime_status": {
+      "observed": 33,
+      "unknown": 28,
+      "no_runtime_declared": 1
+    },
+    "validation_runtime_status": {
+      "observed": 30,
+      "unknown": 30,
+      "no_runtime_declared": 2
+    },
+    "features": {
+      "text": {
+        "text": [
+          "000",
+          "agent",
+          "ai",
+          "analysis",
+          "analyze",
+          "applications",
+          "asynchronous",
+          "asyncio",
+          "audio",
+          "autocompletion",
+          "automate",
+          "based",
+          "built",
+          "charts",
+          "clean",
+          "client",
+          "code",
+          "connect",
+          "containing",
+          "cross",
+          "curated",
+          "data",
+          "database",
+          "databases",
+          "discovery",
+          "django",
+          "drug",
+          "engineering",
+          "examples",
+          "falcon",
+          "fast",
+          "feature",
+          "financial",
+          "flask",
+          "framework",
+          "frameworks",
+          "free",
+          "generator",
+          "github",
+          "high",
+          "highlighting",
+          "http",
+          "images",
+          "including",
+          "interactive",
+          "javascript",
+          "language",
+          "learning",
+          "level",
+          "library",
+          "local",
+          "machine",
+          "management",
+          "markets",
+          "matplotlib",
+          "middleware",
+          "model",
+          "models",
+          "mongodb",
+          "open",
+          "platform",
+          "powered",
+          "practical",
+          "python",
+          "real",
+          "results",
+          "scientific",
+          "search",
+          "skill",
+          "skills",
+          "source",
+          "sql",
+          "standard",
+          "support",
+          "syntax",
+          "terminal",
+          "test",
+          "text",
+          "time",
+          "tool",
+          "toolkit",
+          "tools",
+          "tornado",
+          "use",
+          "using",
+          "visualization",
+          "visualizations",
+          "visualize",
+          "web",
+          "workbench",
+          "world"
+        ]
+      }
+    },
+    "models": {
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 17,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            6,
+            91
+          ],
+          "nonzero_coefficients": 535
+        },
+        "test_metrics": {
+          "accuracy": 0.6451612903225806,
+          "macro_f1": 0.5942760942760942,
+          "weighted_f1": 0.6362007168458781,
+          "balanced_accuracy": 0.5485645933014355,
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              16,
+              0,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              1,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              14
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9838709677419355,
+          "macro_f1": 0.9884801189149015,
+          "weighted_f1": 0.9840148164131334,
+          "balanced_accuracy": 0.9916666666666667,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              20
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "train_ids": [
+      1,
+      6,
+      8,
+      11,
+      12,
+      14,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      33,
+      34,
+      38,
+      43,
+      47,
+      48,
+      49,
+      51,
+      54,
+      55,
+      58,
+      60,
+      61,
+      66,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      76,
+      80,
+      81,
+      82,
+      84,
+      85,
+      89,
+      91,
+      92,
+      94,
+      96,
+      97,
+      98,
+      100,
+      102,
+      106,
+      118,
+      119,
+      120,
+      125,
+      131,
+      133,
+      141,
+      143,
+      146,
+      148
+    ],
+    "validation_ids": [
+      3,
+      4,
+      5,
+      10,
+      15,
+      16,
+      17,
+      27,
+      31,
+      36,
+      37,
+      40,
+      41,
+      44,
+      45,
+      46,
+      50,
+      53,
+      56,
+      59,
+      62,
+      63,
+      64,
+      65,
+      68,
+      75,
+      78,
+      79,
+      83,
+      86,
+      88,
+      93,
+      95,
+      99,
+      101,
+      104,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      121,
+      123,
+      126,
+      127,
+      128,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      142,
+      144,
+      145,
+      150
+    ],
+    "train_counts": {
+      "data_work": 20,
+      "software_work": 19,
+      "database_work": 5,
+      "research_work": 3,
+      "resources": 11,
+      "ai_work": 4
+    },
+    "validation_counts": {
+      "data_work": 20,
+      "research_work": 2,
+      "resources": 11,
+      "ai_work": 5,
+      "software_work": 20,
+      "database_work": 4
+    },
+    "train_runtime_status": {
+      "observed": 29,
+      "unknown": 32,
+      "no_runtime_declared": 1
+    },
+    "validation_runtime_status": {
+      "observed": 34,
+      "unknown": 26,
+      "no_runtime_declared": 2
+    },
+    "features": {
+      "text": {
+        "text": [
+          "academic",
+          "agent",
+          "ai",
+          "analysis",
+          "api",
+          "applications",
+          "async",
+          "asynchronous",
+          "automated",
+          "aws",
+          "based",
+          "built",
+          "charts",
+          "clean",
+          "code",
+          "comprehensive",
+          "curated",
+          "data",
+          "database",
+          "databases",
+          "development",
+          "django",
+          "document",
+          "easy",
+          "end",
+          "environment",
+          "evidence",
+          "fast",
+          "files",
+          "framework",
+          "free",
+          "high",
+          "ide",
+          "including",
+          "interactive",
+          "javascript",
+          "jupyter",
+          "language",
+          "learning",
+          "library",
+          "list",
+          "local",
+          "machine",
+          "modern",
+          "multi",
+          "open",
+          "optimized",
+          "platform",
+          "powered",
+          "python",
+          "quality",
+          "real",
+          "research",
+          "results",
+          "rust",
+          "skill",
+          "skills",
+          "source",
+          "sql",
+          "text",
+          "time",
+          "toolkit",
+          "tools",
+          "user",
+          "using",
+          "visualization",
+          "visualizations",
+          "web",
+          "weight",
+          "workbench",
+          "writing"
+        ]
+      }
+    },
+    "models": {
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            6,
+            71
+          ],
+          "nonzero_coefficients": 420
+        },
+        "test_metrics": {
+          "accuracy": 0.6290322580645161,
+          "macro_f1": 0.579462490217639,
+          "weighted_f1": 0.6269864703835325,
+          "balanced_accuracy": 0.5590909090909091,
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              14,
+              1,
+              0,
+              3,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              1,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              3,
+              1,
+              0,
+              0,
+              16
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.9193548387096774,
+          "macro_f1": 0.9272415272415272,
+          "weighted_f1": 0.9206729771245901,
+          "balanced_accuracy": 0.9177432216905901,
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              18,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              18
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "train_ids": [
+      3,
+      4,
+      5,
+      10,
+      15,
+      16,
+      17,
+      27,
+      31,
+      36,
+      37,
+      40,
+      41,
+      44,
+      45,
+      46,
+      50,
+      53,
+      56,
+      59,
+      62,
+      63,
+      64,
+      65,
+      68,
+      75,
+      78,
+      79,
+      83,
+      86,
+      88,
+      93,
+      95,
+      99,
+      101,
+      104,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      121,
+      123,
+      126,
+      127,
+      128,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      142,
+      144,
+      145,
+      150
+    ],
+    "validation_ids": [
+      1,
+      6,
+      8,
+      11,
+      12,
+      14,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      33,
+      34,
+      38,
+      43,
+      47,
+      48,
+      49,
+      51,
+      54,
+      55,
+      58,
+      60,
+      61,
+      66,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      76,
+      80,
+      81,
+      82,
+      84,
+      85,
+      89,
+      91,
+      92,
+      94,
+      96,
+      97,
+      98,
+      100,
+      102,
+      106,
+      118,
+      119,
+      120,
+      125,
+      131,
+      133,
+      141,
+      143,
+      146,
+      148
+    ],
+    "train_counts": {
+      "data_work": 20,
+      "research_work": 2,
+      "resources": 11,
+      "ai_work": 5,
+      "software_work": 20,
+      "database_work": 4
+    },
+    "validation_counts": {
+      "data_work": 20,
+      "software_work": 19,
+      "database_work": 5,
+      "research_work": 3,
+      "resources": 11,
+      "ai_work": 4
+    },
+    "train_runtime_status": {
+      "observed": 34,
+      "unknown": 26,
+      "no_runtime_declared": 2
+    },
+    "validation_runtime_status": {
+      "observed": 29,
+      "unknown": 32,
+      "no_runtime_declared": 1
+    },
+    "features": {
+      "text": {
+        "text": [
+          "100",
+          "access",
+          "add",
+          "agent",
+          "ai",
+          "analysis",
+          "application",
+          "applications",
+          "assessment",
+          "asyncio",
+          "autocompletion",
+          "automate",
+          "based",
+          "blender",
+          "building",
+          "built",
+          "client",
+          "code",
+          "connect",
+          "course",
+          "dashboard",
+          "data",
+          "database",
+          "databases",
+          "dataframes",
+          "django",
+          "drop",
+          "engineering",
+          "fast",
+          "feature",
+          "framework",
+          "frameworks",
+          "generator",
+          "grade",
+          "highlighting",
+          "including",
+          "interactive",
+          "language",
+          "learning",
+          "lecturers",
+          "level",
+          "library",
+          "like",
+          "line",
+          "machine",
+          "management",
+          "model",
+          "models",
+          "mongodb",
+          "online",
+          "open",
+          "platform",
+          "powered",
+          "providing",
+          "python",
+          "quiz",
+          "read",
+          "report",
+          "result",
+          "scientific",
+          "simple",
+          "source",
+          "sql",
+          "student",
+          "support",
+          "syntax",
+          "terminal",
+          "text",
+          "time",
+          "tool",
+          "toolkit",
+          "using",
+          "visualization",
+          "visualizations",
+          "visualize",
+          "web",
+          "world"
+        ]
+      }
+    },
+    "models": {
+      "majority:text": {
+        "parameters": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "complexity": {
+          "trees": 0,
+          "nodes": 0,
+          "max_tree_depth": 0
+        },
+        "test_metrics": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.3225806451612903,
+          "macro_f1": 0.08130081300813008,
+          "weighted_f1": 0.15735641227380015,
+          "balanced_accuracy": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "svm:text": {
+        "parameters": {
+          "C": 1,
+          "class_weight": null,
+          "dual": "auto",
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "loss": "squared_hinge",
+          "max_iter": 1000,
+          "multi_class": "ovr",
+          "penalty": "l2",
+          "random_state": 103,
+          "tol": 0.0001,
+          "verbose": 0
+        },
+        "complexity": {
+          "coefficient_shape": [
+            6,
+            77
+          ],
+          "nonzero_coefficients": 460
+        },
+        "test_metrics": {
+          "accuracy": 0.6290322580645161,
+          "macro_f1": 0.4479166666666667,
+          "weighted_f1": 0.5984543010752689,
+          "balanced_accuracy": 0.47287347155768206,
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              17,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              0,
+              0,
+              13
+            ]
+          ]
+        },
+        "train_metrics_diagnostic_only": {
+          "accuracy": 0.967741935483871,
+          "macro_f1": 0.9633190883190883,
+          "weighted_f1": 0.967983181692859,
+          "balanced_accuracy": 0.9583333333333334,
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              20
+            ]
+          ]
+        }
+      }
+    }
+  }
+]

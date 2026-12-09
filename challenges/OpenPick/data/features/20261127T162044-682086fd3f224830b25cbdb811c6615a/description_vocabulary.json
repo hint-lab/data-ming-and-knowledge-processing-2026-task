@@ -1,0 +1,1095 @@
+{
+  "available": true,
+  "terms": [
+    {
+      "term": "000",
+      "column": 0,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "100",
+      "column": 1,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "academic",
+      "column": 2,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "access",
+      "column": 3,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "add",
+      "column": 4,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "advanced",
+      "column": 5,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "agent",
+      "column": 6,
+      "idf": 3.813410758972168
+    },
+    {
+      "term": "agentic",
+      "column": 7,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "agents",
+      "column": 8,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "ai",
+      "column": 9,
+      "idf": 3.177422046661377
+    },
+    {
+      "term": "algorithms",
+      "column": 10,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "analysis",
+      "column": 11,
+      "idf": 2.514127731323242
+    },
+    {
+      "term": "analyze",
+      "column": 12,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "annotation",
+      "column": 13,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "answers",
+      "column": 14,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "api",
+      "column": 15,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "application",
+      "column": 16,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "applications",
+      "column": 17,
+      "idf": 4.064724922180176
+    },
+    {
+      "term": "apps",
+      "column": 18,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "architecture",
+      "column": 19,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "assessment",
+      "column": 20,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "assistant",
+      "column": 21,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "async",
+      "column": 22,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "asynchronous",
+      "column": 23,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "asyncio",
+      "column": 24,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "audio",
+      "column": 25,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "auth",
+      "column": 26,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "autocompletion",
+      "column": 27,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "automate",
+      "column": 28,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "automated",
+      "column": 29,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "awesome",
+      "column": 30,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "aws",
+      "column": 31,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "based",
+      "column": 32,
+      "idf": 4.064724922180176
+    },
+    {
+      "term": "blender",
+      "column": 33,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "build",
+      "column": 34,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "building",
+      "column": 35,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "built",
+      "column": 36,
+      "idf": 3.813410758972168
+    },
+    {
+      "term": "centric",
+      "column": 37,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "charts",
+      "column": 38,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "chat",
+      "column": 39,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "chinese",
+      "column": 40,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "clean",
+      "column": 41,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "client",
+      "column": 42,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "cloud",
+      "column": 43,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "code",
+      "column": 44,
+      "idf": 3.6127400398254395
+    },
+    {
+      "term": "collection",
+      "column": 45,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "common",
+      "column": 46,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "comprehensive",
+      "column": 47,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "connect",
+      "column": 48,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "containing",
+      "column": 49,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "control",
+      "column": 50,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "conversational",
+      "column": 51,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "course",
+      "column": 52,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "cross",
+      "column": 53,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "csv",
+      "column": 54,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "curated",
+      "column": 55,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "dashboard",
+      "column": 56,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "dashboards",
+      "column": 57,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "data",
+      "column": 58,
+      "idf": 1.8362480401992798
+    },
+    {
+      "term": "database",
+      "column": 59,
+      "idf": 3.445685863494873
+    },
+    {
+      "term": "databases",
+      "column": 60,
+      "idf": 3.813410758972168
+    },
+    {
+      "term": "dataframes",
+      "column": 61,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "deep",
+      "column": 62,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "designed",
+      "column": 63,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "developer",
+      "column": 64,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "development",
+      "column": 65,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "dialogue",
+      "column": 66,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "directly",
+      "column": 67,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "discovery",
+      "column": 68,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "django",
+      "column": 69,
+      "idf": 3.525728702545166
+    },
+    {
+      "term": "document",
+      "column": 70,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "drop",
+      "column": 71,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "drug",
+      "column": 72,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "easy",
+      "column": 73,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "end",
+      "column": 74,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "engine",
+      "column": 75,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "engineering",
+      "column": 76,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "english",
+      "column": 77,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "environment",
+      "column": 78,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "etfs",
+      "column": 79,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "evidence",
+      "column": 80,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "examples",
+      "column": 81,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "exploratory",
+      "column": 82,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "extension",
+      "column": 83,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "facebook",
+      "column": 84,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "falcon",
+      "column": 85,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "fast",
+      "column": 86,
+      "idf": 3.9311938285827637
+    },
+    {
+      "term": "fastest",
+      "column": 87,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "favorite",
+      "column": 88,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "feature",
+      "column": 89,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "files",
+      "column": 90,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "financial",
+      "column": 91,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "flask",
+      "column": 92,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "flexible",
+      "column": 93,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "framework",
+      "column": 94,
+      "idf": 2.399717330932617
+    },
+    {
+      "term": "frameworks",
+      "column": 95,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "free",
+      "column": 96,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "generation",
+      "column": 97,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "generator",
+      "column": 98,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "geospatial",
+      "column": 99,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "github",
+      "column": 100,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "grade",
+      "column": 101,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "graph",
+      "column": 102,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "guide",
+      "column": 103,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "high",
+      "column": 104,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "highlighting",
+      "column": 105,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "hosted",
+      "column": 106,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "http",
+      "column": 107,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "ide",
+      "column": 108,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "images",
+      "column": 109,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "implementations",
+      "column": 110,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "including",
+      "column": 111,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "interactive",
+      "column": 112,
+      "idf": 4.218875885009766
+    },
+    {
+      "term": "javascript",
+      "column": 113,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "jupyter",
+      "column": 114,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "language",
+      "column": 115,
+      "idf": 3.813410758972168
+    },
+    {
+      "term": "learning",
+      "column": 116,
+      "idf": 2.4271163940429688
+    },
+    {
+      "term": "lecturers",
+      "column": 117,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "level",
+      "column": 118,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "libraries",
+      "column": 119,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "library",
+      "column": 120,
+      "idf": 3.3025851249694824
+    },
+    {
+      "term": "lightweight",
+      "column": 121,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "like",
+      "column": 122,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "line",
+      "column": 123,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "list",
+      "column": 124,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "llm",
+      "column": 125,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "llms",
+      "column": 126,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "local",
+      "column": 127,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "low",
+      "column": 128,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "machine",
+      "column": 129,
+      "idf": 2.4842748641967773
+    },
+    {
+      "term": "make",
+      "column": 130,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "makes",
+      "column": 131,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "management",
+      "column": 132,
+      "idf": 3.9311938285827637
+    },
+    {
+      "term": "markets",
+      "column": 133,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "matplotlib",
+      "column": 134,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "medical",
+      "column": 135,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "memory",
+      "column": 136,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "middleware",
+      "column": 137,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "model",
+      "column": 138,
+      "idf": 3.9311938285827637
+    },
+    {
+      "term": "models",
+      "column": 139,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "modern",
+      "column": 140,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "module",
+      "column": 141,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "mongodb",
+      "column": 142,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "multi",
+      "column": 143,
+      "idf": 4.218875885009766
+    },
+    {
+      "term": "natural",
+      "column": 144,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "network",
+      "column": 145,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "numpy",
+      "column": 146,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "official",
+      "column": 147,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "online",
+      "column": 148,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "open",
+      "column": 149,
+      "idf": 3.1202635765075684
+    },
+    {
+      "term": "optimized",
+      "column": 150,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "platform",
+      "column": 151,
+      "idf": 4.064724922180176
+    },
+    {
+      "term": "postgres",
+      "column": 152,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "powered",
+      "column": 153,
+      "idf": 4.064724922180176
+    },
+    {
+      "term": "powerful",
+      "column": 154,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "practical",
+      "column": 155,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "processing",
+      "column": 156,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "product",
+      "column": 157,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "programming",
+      "column": 158,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "project",
+      "column": 159,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "providing",
+      "column": 160,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "python",
+      "column": 161,
+      "idf": 2.272965669631958
+    },
+    {
+      "term": "quality",
+      "column": 162,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "queries",
+      "column": 163,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "questions",
+      "column": 164,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "quiz",
+      "column": 165,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "rag",
+      "column": 166,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "reactive",
+      "column": 167,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "read",
+      "column": 168,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "ready",
+      "column": 169,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "real",
+      "column": 170,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "report",
+      "column": 171,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "research",
+      "column": 172,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "result",
+      "column": 173,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "results",
+      "column": 174,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "run",
+      "column": 175,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "rust",
+      "column": 176,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "scientific",
+      "column": 177,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "search",
+      "column": 178,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "self",
+      "column": 179,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "series",
+      "column": 180,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "server",
+      "column": 181,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "simple",
+      "column": 182,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "skill",
+      "column": 183,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "skills",
+      "column": 184,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "source",
+      "column": 185,
+      "idf": 3.70805025100708
+    },
+    {
+      "term": "spark",
+      "column": 186,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "sql",
+      "column": 187,
+      "idf": 3.6127400398254395
+    },
+    {
+      "term": "sqlite",
+      "column": 188,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "standard",
+      "column": 189,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "statistical",
+      "column": 190,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "student",
+      "column": 191,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "support",
+      "column": 192,
+      "idf": 4.218875885009766
+    },
+    {
+      "term": "syntax",
+      "column": 193,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "terminal",
+      "column": 194,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "test",
+      "column": 195,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "text",
+      "column": 196,
+      "idf": 4.064724922180176
+    },
+    {
+      "term": "time",
+      "column": 197,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "tool",
+      "column": 198,
+      "idf": 4.40119743347168
+    },
+    {
+      "term": "toolkit",
+      "column": 199,
+      "idf": 4.218875885009766
+    },
+    {
+      "term": "tools",
+      "column": 200,
+      "idf": 4.064724922180176
+    },
+    {
+      "term": "tornado",
+      "column": 201,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "unified",
+      "column": 202,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "use",
+      "column": 203,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "user",
+      "column": 204,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "using",
+      "column": 205,
+      "idf": 3.525728702545166
+    },
+    {
+      "term": "vector",
+      "column": 206,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "visualization",
+      "column": 207,
+      "idf": 2.791759490966797
+    },
+    {
+      "term": "visualizations",
+      "column": 208,
+      "idf": 4.218875885009766
+    },
+    {
+      "term": "visualize",
+      "column": 209,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "web",
+      "column": 210,
+      "idf": 2.4842748641967773
+    },
+    {
+      "term": "weight",
+      "column": 211,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "word",
+      "column": 212,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "workbench",
+      "column": 213,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "workflows",
+      "column": 214,
+      "idf": 4.912023067474365
+    },
+    {
+      "term": "world",
+      "column": 215,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "writing",
+      "column": 216,
+      "idf": 4.624341011047363
+    },
+    {
+      "term": "机器学习",
+      "column": 217,
+      "idf": 4.912023067474365
+    }
+  ]
+}

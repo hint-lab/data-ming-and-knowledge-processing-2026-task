@@ -1,0 +1,128 @@
+{
+  "evaluable_queries": 19,
+  "ranking": {
+    "A": {
+      "Precision@5": 0.23157894736842108,
+      "Recall@5": 0.9035087719298245,
+      "Hit@5": 0.9473684210526315,
+      "MRR": 0.8546365914786967,
+      "NDCG@5": 0.8519810408365646
+    },
+    "B": {
+      "Precision@5": 0.23157894736842108,
+      "Recall@5": 0.9035087719298245,
+      "Hit@5": 0.9473684210526315,
+      "MRR": 0.8546365914786967,
+      "NDCG@5": 0.8519810408365646
+    },
+    "C": {
+      "Precision@5": 0.23157894736842108,
+      "Recall@5": 0.9035087719298245,
+      "Hit@5": 0.9473684210526315,
+      "MRR": 0.8546365914786967,
+      "NDCG@5": 0.8519810408365646
+    },
+    "D": {
+      "Precision@5": 0.23157894736842108,
+      "Recall@5": 0.9035087719298245,
+      "Hit@5": 0.9473684210526315,
+      "MRR": 0.8546365914786967,
+      "NDCG@5": 0.8519810408365646
+    }
+  },
+  "supported_top5": {
+    "A": 18,
+    "B": 18,
+    "C": 18,
+    "D": 18
+  },
+  "evidence": {
+    "candidate_occurrences": 100,
+    "with_direct_analysis": 66,
+    "with_static_conflict": 0,
+    "with_unverified_association": 48
+  },
+  "rejection": {
+    "n": 25,
+    "accepted": 0,
+    "errors": 0,
+    "coverage": 0.0,
+    "rejection": 1.0,
+    "accepted_error": null,
+    "status_counts": {
+      "needs_human_review": 21,
+      "low_confidence": 4
+    },
+    "sensitivity": [
+      {
+        "quantile": 0,
+        "n": 25,
+        "accepted": 3,
+        "errors": 1,
+        "coverage": 0.12,
+        "rejection": 0.88,
+        "accepted_error": 0.3333333333333333,
+        "status_counts": {
+          "needs_human_review": 21,
+          "accepted": 3,
+          "low_confidence": 1
+        }
+      },
+      {
+        "quantile": 0.25,
+        "n": 25,
+        "accepted": 1,
+        "errors": 0,
+        "coverage": 0.04,
+        "rejection": 0.96,
+        "accepted_error": 0.0,
+        "status_counts": {
+          "needs_human_review": 21,
+          "accepted": 1,
+          "low_confidence": 3
+        }
+      },
+      {
+        "quantile": 0.5,
+        "n": 25,
+        "accepted": 1,
+        "errors": 0,
+        "coverage": 0.04,
+        "rejection": 0.96,
+        "accepted_error": 0.0,
+        "status_counts": {
+          "needs_human_review": 21,
+          "accepted": 1,
+          "low_confidence": 3
+        }
+      },
+      {
+        "quantile": 0.75,
+        "n": 25,
+        "accepted": 1,
+        "errors": 0,
+        "coverage": 0.04,
+        "rejection": 0.96,
+        "accepted_error": 0.0,
+        "status_counts": {
+          "needs_human_review": 21,
+          "accepted": 1,
+          "low_confidence": 3
+        }
+      },
+      {
+        "quantile": 0.9,
+        "n": 25,
+        "accepted": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "rejection": 1.0,
+        "accepted_error": null,
+        "status_counts": {
+          "needs_human_review": 21,
+          "low_confidence": 4
+        }
+      }
+    ]
+  }
+}

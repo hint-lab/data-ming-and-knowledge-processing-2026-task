@@ -1,0 +1,598 @@
+[
+  {
+    "query_id": "Q01",
+    "A": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5437713091520254
+    },
+    "B": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5437713091520254
+    },
+    "C": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5437713091520254
+    },
+    "D": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5437713091520254
+    }
+  },
+  {
+    "query_id": "Q02",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 0.5,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 0.6131471927654584
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 0.5,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 0.6131471927654584
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 0.5,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 0.6131471927654584
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 0.5,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 0.6131471927654584
+    }
+  },
+  {
+    "query_id": "Q03",
+    "A": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q04",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q05",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q06",
+    "A": {
+      "Precision@5": 0.0,
+      "Recall@5": 0.0,
+      "Hit@5": 0,
+      "MRR": 0.07142857142857142,
+      "NDCG@5": 0.0
+    },
+    "B": {
+      "Precision@5": 0.0,
+      "Recall@5": 0.0,
+      "Hit@5": 0,
+      "MRR": 0.07142857142857142,
+      "NDCG@5": 0.0
+    },
+    "C": {
+      "Precision@5": 0.0,
+      "Recall@5": 0.0,
+      "Hit@5": 0,
+      "MRR": 0.07142857142857142,
+      "NDCG@5": 0.0
+    },
+    "D": {
+      "Precision@5": 0.0,
+      "Recall@5": 0.0,
+      "Hit@5": 0,
+      "MRR": 0.07142857142857142,
+      "NDCG@5": 0.0
+    }
+  },
+  {
+    "query_id": "Q07",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG@5": 0.5
+    }
+  },
+  {
+    "query_id": "Q08",
+    "A": {
+      "Precision@5": 0.4,
+      "Recall@5": 0.6666666666666666,
+      "Hit@5": 1,
+      "MRR": 0.5,
+      "NDCG@5": 0.5307212739772434
+    },
+    "B": {
+      "Precision@5": 0.4,
+      "Recall@5": 0.6666666666666666,
+      "Hit@5": 1,
+      "MRR": 0.5,
+      "NDCG@5": 0.5307212739772434
+    },
+    "C": {
+      "Precision@5": 0.4,
+      "Recall@5": 0.6666666666666666,
+      "Hit@5": 1,
+      "MRR": 0.5,
+      "NDCG@5": 0.5307212739772434
+    },
+    "D": {
+      "Precision@5": 0.4,
+      "Recall@5": 0.6666666666666666,
+      "Hit@5": 1,
+      "MRR": 0.5,
+      "NDCG@5": 0.5307212739772434
+    }
+  },
+  {
+    "query_id": "Q09",
+    "A": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.4,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q10",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q11",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q12",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q13",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q14",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q15",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q16",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q17",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q18",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q19",
+    "A": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "B": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "C": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    },
+    "D": {
+      "Precision@5": 0.2,
+      "Recall@5": 1.0,
+      "Hit@5": 1,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  {
+    "query_id": "Q20",
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null
+  }
+]

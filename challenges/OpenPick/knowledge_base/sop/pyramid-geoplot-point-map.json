@@ -1,0 +1,316 @@
+{
+  "id": "pyramid-geoplot-point-map",
+  "version": "1.1.0",
+  "title": "用 Pyramid 展示 Geoplot 生成的点位图",
+  "reviewed_on": "2026-11-29",
+  "review_status": "工程实测记录已归档，负责人签收待完成",
+  "knowledge_gap": "本模板尚无经过核实的 Learn 知识点映射。各步骤附有可直接查阅的资料。",
+  "match": {
+    "dataset_version": "openpick-149-v4-relations-20261126",
+    "scenario": "production",
+    "minimum_python": "3.7",
+    "implementation": "cpython",
+    "roles": [
+      {
+        "repository_id": 98,
+        "full_name": "Pylons/pyramid",
+        "features": [
+          "Web 框架",
+          "网站框架",
+          "网页框架",
+          "Web Framework"
+        ],
+        "categories": [
+          "Web Framework",
+          "Web 框架",
+          "网站框架",
+          "网页框架"
+        ],
+        "deployment": "wsgi"
+      },
+      {
+        "repository_id": 68,
+        "full_name": "ResidentMario/geoplot",
+        "features": [
+          "地理数据可视化",
+          "地理空间数据可视化",
+          "geospatial data visualization"
+        ],
+        "categories": [
+          "Data Visualization",
+          "数据可视化",
+          "地理数据可视化",
+          "Geospatial Data Visualization"
+        ],
+        "deployment": "library"
+      }
+    ]
+  },
+  "conditions": [
+    "当前方案匹配条件包括 Production、无可选功能组、CPython 及参考发行物最低 Python 版本 3.7。使用回环地址预览，并接受离线绘图与 PNG 交接时可参考本模板。",
+    "样例实测使用下列具体环境和两份锁定清单。指定其他目标时，请按实际平台、架构、发行物和依赖重新验证。"
+  ],
+  "sources": {
+    "pyramid-release": {
+      "title": "Pyramid 发行记录",
+      "version": "2.0.2",
+      "url": "https://pypi.org/project/pyramid/2.0.2/"
+    },
+    "pyramid-first": {
+      "title": "Pyramid 首个 WSGI 应用",
+      "version": "2.0 分支",
+      "url": "https://docs.pylonsproject.org/projects/pyramid/en/2.0-branch/narr/firstapp.html"
+    },
+    "pyramid-response": {
+      "title": "Pyramid Response API",
+      "version": "2.0 分支",
+      "url": "https://docs.pylonsproject.org/projects/pyramid/en/2.0-branch/api/response.html"
+    },
+    "geoplot-release": {
+      "title": "Geoplot 发行记录",
+      "version": "0.5.1",
+      "url": "https://pypi.org/project/geoplot/0.5.1/"
+    },
+    "geoplot-setup": {
+      "title": "Geoplot 发行源码与依赖声明",
+      "version": "0.5.1",
+      "url": "https://github.com/ResidentMario/geoplot/blob/0.5.1/setup.py"
+    },
+    "geoplot-pointplot": {
+      "title": "Geoplot pointplot 实现",
+      "version": "0.5.1",
+      "url": "https://raw.githubusercontent.com/ResidentMario/geoplot/0.5.1/geoplot/geoplot.py"
+    },
+    "geopandas-read": {
+      "title": "GeoPandas read_file",
+      "version": "0.14.4 API 参考",
+      "url": "https://geopandas.org/en/v0.14.4/docs/reference/api/geopandas.read_file.html"
+    },
+    "matplotlib-save": {
+      "title": "Matplotlib Figure.savefig",
+      "version": "2026-11-29 核对",
+      "url": "https://matplotlib.org/stable/api/_as_gen/matplotlib.figure.Figure.savefig.html"
+    },
+    "geojson": {
+      "title": "GeoJSON 坐标与 FeatureCollection",
+      "version": "RFC 7946",
+      "url": "https://datatracker.ietf.org/doc/html/rfc7946#section-3"
+    },
+    "wsgi": {
+      "title": "Python 本地 WSGI 参考服务器",
+      "version": "Python 3.11 文档",
+      "url": "https://docs.python.org/3.11/library/wsgiref.html"
+    }
+  },
+  "steps": [
+    {
+      "id": "preflight",
+      "title": "核对环境、发行包与依赖",
+      "goal": "为 Web 服务和绘图脚本各自确认可复现的运行环境。",
+      "tools": [
+        "CPython",
+        "Pyramid",
+        "Geoplot",
+        "GeoPandas",
+        "Matplotlib"
+      ],
+      "after": [],
+      "applicability": "所有命中本模板的方案。环境缺字段时以各自实际运行目标补齐。",
+      "operations": [
+        "从「下载样例复验包」解压文件，按 README.md 在独立目录创建 Web 与绘图环境。使用包内两份锁定清单和官方 PyPI 源安装，分别执行 pip check。记录实际系统、架构、Python 和 pip 版本。",
+        "核对仓库 #98 与 #68 对应的 PyPI 发行物。Pyramid 2.0.2 的 Issue Tracker 指向 Pylons/pyramid，Geoplot 0.5.1 的 Homepage 与发布源码链接指向 ResidentMario/geoplot。下载与导入用同一环境的 Python。",
+        "在案例根目录新建 web 与 plot 两个子目录。Web 运行 Pyramid，绘图环境运行 Geoplot、GeoPandas、Fiona 和 Matplotlib。使用包内命令可自动提取页面的四个示例并逐项验收。也可按以下步骤手工执行。"
+      ],
+      "expected": "两套独立环境已安装锁定的发行物，案例目录准备完成。",
+      "acceptance": [
+        "两套环境各自通过 pip check，包版本与锁定清单一致。"
+      ],
+      "notes": [
+        "Pick 继续展示固定快照的静态诊断和身份状态。此案例的 PyPI 发行物核对记录随复验包提供。"
+      ],
+      "sources": [
+        "pyramid-release",
+        "geoplot-release",
+        "geoplot-setup"
+      ]
+    },
+    {
+      "id": "sample",
+      "title": "准备 GeoJSON 测试数据",
+      "goal": "使用两个可辨认的示例点核验坐标顺序和文件读取。",
+      "tools": [
+        "GeoJSON",
+        "文本编辑器"
+      ],
+      "after": [],
+      "applicability": "现有数据可整理成 WGS 84 点要素。本样例使用虚构标记。",
+      "operations": [
+        "将下面的示例保存为 UTF-8 的 plot/points.geojson。",
+        "保留 A、B 名称及示例坐标以复验点位变化。接入真实数据前，另行核查来源、使用权限、几何类型、经纬度顺序和坐标参考系。"
+      ],
+      "example": {
+        "file": "points.geojson",
+        "language": "json",
+        "code": "{\n  \"type\": \"FeatureCollection\",\n  \"features\": [\n    {\"type\": \"Feature\", \"properties\": {\"name\": \"A\"},\n     \"geometry\": {\"type\": \"Point\", \"coordinates\": [116.39, 39.91]}},\n    {\"type\": \"Feature\", \"properties\": {\"name\": \"B\"},\n     \"geometry\": {\"type\": \"Point\", \"coordinates\": [116.42, 39.93]}}\n  ]\n}",
+        "validation": "已在本模板样例环境实测解析两个 WGS 84 Point，并复核修改前后的经纬度。"
+      },
+      "expected": "获得含两个非空点几何的 FeatureCollection。",
+      "acceptance": [
+        "包含 A 和 B 两个名称。两点坐标均采用经度在前、纬度在后的十进制度。"
+      ],
+      "sources": [
+        "geojson"
+      ]
+    },
+    {
+      "id": "web",
+      "title": "启动最小 Pyramid Web 服务",
+      "goal": "先检查服务能否在预定的 Web 环境响应请求。",
+      "tools": [
+        "Pyramid Configurator",
+        "wsgiref"
+      ],
+      "after": [
+        "preflight"
+      ],
+      "applicability": "参考实例使用 Pyramid 2.0.2 和本机回环地址。serve.py 已注册健康检查和 PNG 路由。",
+      "operations": [
+        "将示例保存为 web/serve.py，在案例根目录用 Web 环境的 Python 运行 web/serve.py。保持服务运行，并在另一个终端执行后续操作。",
+        "在浏览器网络面板或使用 curl.exe -i 分别访问 http://127.0.0.1:6543/health 和 http://127.0.0.1:6543/map.png。确保 web 目录此时没有 map.png。"
+      ],
+      "example": {
+        "file": "serve.py",
+        "language": "python",
+        "code": "from pathlib import Path\nfrom wsgiref.simple_server import make_server\nimport sys\n\nfrom pyramid.config import Configurator\nfrom pyramid.response import Response\n\n\ndef health(request):\n    return Response(body=b'ok', content_type='text/plain')\n\n\ndef map_image(request):\n    image = Path(__file__).resolve().with_name('map.png')\n    try:\n        body = image.read_bytes()\n    except FileNotFoundError:\n        return Response(status=404)\n    return Response(body=body, content_type='image/png')\n\n\nif __name__ == '__main__':\n    port = int(sys.argv[1]) if len(sys.argv) > 1 else 6543\n    with Configurator() as config:\n        config.add_route('health', '/health')\n        config.add_view(health, route_name='health', request_method='GET')\n        config.add_route('map_image', '/map.png')\n        config.add_view(map_image, route_name='map_image', request_method='GET')\n        app = config.make_wsgi_app()\n    with make_server('127.0.0.1', port, app) as server:\n        server.serve_forever()",
+        "validation": "Pyramid 注册两个 GET 路由，已在本模板样例环境实测启动及服务响应。"
+      },
+      "expected": "本地 WSGI 服务响应健康检查。",
+      "acceptance": [
+        "GET /health 返回 HTTP 200，正文为 ok。",
+        "交付 PNG 前，GET /map.png 返回 HTTP 404。"
+      ],
+      "notes": [
+        "如 6543 已占用，启动脚本时传入可用端口，并在后续请求中使用同一端口。"
+      ],
+      "sources": [
+        "pyramid-first",
+        "pyramid-response",
+        "wsgi"
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "用 Geoplot 生成静态点位图",
+      "goal": "从本地 GeoJSON 读出点并导出可独立打开的 PNG。",
+      "tools": [
+        "Geoplot pointplot",
+        "GeoPandas",
+        "Matplotlib Agg"
+      ],
+      "after": [
+        "preflight",
+        "sample"
+      ],
+      "applicability": "参考实例使用 Geoplot 0.5.1、GeoPandas 0.14.4、Fiona 1.9.6 和 Matplotlib 3.8.4。输入为本页的两点样例。",
+      "operations": [
+        "将示例保存为 plot/render_map.py，在案例根目录用绘图环境的 Python 运行 plot/render_map.py。",
+        "核对脚本打印的坐标及 CRS。打开 plot/map.png，确认蓝点 A 和红点 B。"
+      ],
+      "example": {
+        "file": "render_map.py",
+        "language": "python",
+        "code": "from pathlib import Path\n\nimport matplotlib\n\nmatplotlib.use('Agg')\nimport geopandas as gpd\nimport geoplot as gplt\nfrom matplotlib import pyplot as plt\n\nroot = Path(__file__).resolve().parent\npoints = gpd.read_file(root / 'points.geojson', engine='fiona')\nif points.crs is None or points.crs.to_epsg() != 4326:\n    raise ValueError('Expected WGS 84 (EPSG:4326)')\nif not points.geom_type.eq('Point').all() or points.geometry.is_empty.any():\n    raise ValueError('Expected non-empty Point features')\n\npoints = points.set_index('name').sort_index()\nif list(points.index) != ['A', 'B']:\n    raise ValueError('Expected the two sample points A and B')\nprint(f'CRS={points.crs}; points={[(name, p.x, p.y) for name, p in points.geometry.items()]}')\n\nextent = (116.35, 39.88, 116.48, 39.96)\nax = gplt.pointplot(points.loc[['A']], extent=extent, figsize=(6, 4), color='#2455ed', s=8)\ngplt.pointplot(points.loc[['B']], extent=extent, ax=ax, color='#dc322f', s=8)\nax.figure.savefig(root / 'map.png', format='png', dpi=120)\nplt.close(ax.figure)",
+        "validation": "已在本模板样例环境实测 GeoPandas/Fiona 读取、Geoplot 绘图及两次 PNG 导出。"
+      },
+      "expected": "生成 map.png，含样例的两个点。",
+      "acceptance": [
+        "读取 EPSG:4326 下的两个点并生成有效 PNG。",
+        "红点 B 位于蓝点 A 的右上方。"
+      ],
+      "notes": [
+        "绘图范围固定为 (116.35, 39.88, 116.48, 39.96)。接入真实数据时需按实际范围和字段调整脚本。"
+      ],
+      "sources": [
+        "geoplot-pointplot",
+        "geopandas-read",
+        "matplotlib-save"
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "把 PNG 交给 Web 服务",
+      "goal": "让浏览器通过固定 URL 读取已生成的图像。",
+      "tools": [
+        "PNG",
+        "PowerShell",
+        "Pyramid Response"
+      ],
+      "after": [
+        "web",
+        "plot"
+      ],
+      "applicability": "从案例根目录执行 PowerShell 文件交接。已运行的 Web 服务从 web/serve.py 同目录读取图像。",
+      "operations": [
+        "将下面的示例保存为案例根目录中的 publish_map.ps1。",
+        "执行 .\\publish_map.ps1 -PlotPng .\\plot\\map.png -WebDirectory .\\web。",
+        "保持服务运行，访问 /map.png，检查状态和响应。"
+      ],
+      "example": {
+        "file": "publish_map.ps1",
+        "language": "powershell",
+        "code": "param(\n    [Parameter(Mandatory)] [string] $PlotPng,\n    [Parameter(Mandatory)] [string] $WebDirectory\n)\n\nCopy-Item -LiteralPath $PlotPng -Destination (Join-Path $WebDirectory 'map.png') -ErrorAction Stop",
+        "validation": "已在本模板样例环境实测两次文件交接及移除前后的 HTTP 行为。"
+      },
+      "expected": "GET /map.png 返回绘图产物。文件尚未交付时返回 HTTP 404。",
+      "acceptance": [
+        "响应为 HTTP 200，Content-Type 为 image/png，且响应体与 web/map.png 逐字节一致。"
+      ],
+      "sources": [
+        "pyramid-first",
+        "pyramid-response"
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "验收数据到浏览器的结果",
+      "goal": "复核 Web 服务、绘图和文件交接的可观察结果。",
+      "tools": [
+        "浏览器开发者工具",
+        "GeoJSON",
+        "PNG"
+      ],
+      "after": [
+        "handoff"
+      ],
+      "applicability": "用于本机静态点位图的结果验收。",
+      "operations": [
+        "保存首轮的 points.geojson 和 PNG。在 plot/points.geojson 中将 B 的经度由 116.42 改为 116.44，保持绘图范围，重新运行绘图脚本。",
+        "打开两张 PNG，确认蓝点 A 位置相同，红点 B 向右移动且高度基本不变。复验包以颜色像素的中心坐标检验位移。",
+        "在原服务运行期间再次执行交接脚本，禁用缓存后检查 /map.png 返回第二张图。将 web/map.png 移出后再次请求，检查得到 HTTP 404。",
+        "保存两份输入与图像、实际请求、响应头和响应体及交付文件的 SHA-256。完成后在 Web 终端按 Ctrl+C 停止服务。"
+      ],
+      "expected": "可从输入点位追溯到浏览器中的渲染结果，服务与绘图的运行记录可复验。",
+      "acceptance": [
+        "两轮输入的唯一坐标变化为 B 的经度，PNG 中 B 向右移动。",
+        "保持服务运行时依次观察到无图 404、首图 200、换图 200、移走后 404。两次 200 的正文各自与对应交付图像一致。"
+      ],
+      "sources": [
+        "geojson",
+        "geoplot-pointplot",
+        "pyramid-response"
+      ]
+    }
+  ],
+  "sample_run": {
+    "environment": "Windows 25H2（构建 26200.9974）· AMD64 64 位 · CPython 3.11.0 · pip 22.3 · 两套独立环境",
+    "releases": "官方 PyPI · Pyramid 2.0.2（#98） · Geoplot 0.5.1（#68）",
+    "result": "两点 WGS 84 GeoJSON、两次 PNG、B 点右移及真实 HTTP 验收均通过。/health 返回 200 和 ok，/map.png 依次返回 404、200、200、404，两次 200 的正文与当次交付文件逐字节一致。",
+    "scope": "实测范围为本模板当前版本的两点样例和锁定环境。用户数据、其他平台与版本组合、共同安装及模型生成的操作各自需要验证。",
+    "examples": [
+      "sample",
+      "web",
+      "plot",
+      "handoff"
+    ]
+  }
+}

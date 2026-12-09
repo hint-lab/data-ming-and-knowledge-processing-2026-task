@@ -1,0 +1,952 @@
+{
+  "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+  "parameters": {
+    "k": 4,
+    "random_state": 71,
+    "n_init": 3,
+    "blocks": [
+      "text"
+    ],
+    "geometry": "euclidean",
+    "init": "k-means++",
+    "scope": "all",
+    "max_iter": 300
+  },
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "feature_manifest_sha256": "a797ecf4bc99041ed26d45042ae2f6adc78b9957d7663b25fa8205d445284881",
+  "mean_seed_ari": 0.5400360091358851,
+  "samples": [
+    {
+      "review_id": "R01",
+      "repository_id": 43,
+      "full_name": "aleju/imgaug",
+      "cluster_id": 0,
+      "cluster_name": "机器学习与模型开发",
+      "cluster_profile": "该簇包含 32 个项目，描述常见词为 learning、machine、open、python、analysis。12 个项目有已观察到的运行时包，常见包为 numpy、pandas、scikit-learn、scipy。",
+      "description": "Image augmentation for machine learning experiments.",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 1、簇关键词权重第 3；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.36618776959123334,
+      "center_margin": 0.6985399378739731,
+      "tfidf": [
+        {
+          "keyword": "machine",
+          "tfidf": 0.7152876257896423
+        },
+        {
+          "keyword": "learning",
+          "tfidf": 0.6988301873207092
+        }
+      ],
+      "stars": 14740,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R02",
+      "repository_id": 34,
+      "full_name": "scikit-learn/scikit-learn",
+      "cluster_id": 0,
+      "cluster_name": "机器学习与模型开发",
+      "cluster_profile": "该簇包含 32 个项目，描述常见词为 learning、machine、open、python、analysis。12 个项目有已观察到的运行时包，常见包为 numpy、pandas、scikit-learn、scipy。",
+      "description": "scikit-learn: machine learning in Python",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 2、簇关键词权重第 1；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.44197996884360413,
+      "center_margin": 0.5840459889232787,
+      "tfidf": [
+        {
+          "keyword": "machine",
+          "tfidf": 0.5985094308853149
+        },
+        {
+          "keyword": "learning",
+          "tfidf": 0.5847389101982117
+        },
+        {
+          "keyword": "python",
+          "tfidf": 0.547601044178009
+        }
+      ],
+      "stars": 68335,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "joblib",
+        "narwhals",
+        "numpy",
+        "scipy",
+        "threadpoolctl"
+      ]
+    },
+    {
+      "review_id": "R03",
+      "repository_id": 55,
+      "full_name": "anbeime/skill",
+      "cluster_id": 0,
+      "cluster_name": "机器学习与模型开发",
+      "cluster_profile": "该簇包含 32 个项目，描述常见词为 learning、machine、open、python、analysis。12 个项目有已观察到的运行时包，常见包为 numpy、pandas、scikit-learn、scipy。",
+      "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.771）。本条优先从 Stars 不高于本簇中位数的项目中筛选。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9401046837552571,
+      "center_margin": 0.04595085803665766,
+      "tfidf": [
+        {
+          "keyword": "automated",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "document",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "programming",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "workflows",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "机器学习",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "comprehensive",
+          "tfidf": 0.3046637177467346
+        },
+        {
+          "keyword": "processing",
+          "tfidf": 0.3046637177467346
+        },
+        {
+          "keyword": "curated",
+          "tfidf": 0.28996244072914124
+        }
+      ],
+      "stars": 9900,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R04",
+      "repository_id": 45,
+      "full_name": "microsoft/nni",
+      "cluster_id": 0,
+      "cluster_name": "机器学习与模型开发",
+      "cluster_profile": "该簇包含 32 个项目，描述常见词为 learning、machine、open、python、analysis。12 个项目有已观察到的运行时包，常见包为 numpy、pandas、scikit-learn、scipy。",
+      "description": "An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.758）。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.8732498489815883,
+      "center_margin": 0.13411409792625784,
+      "tfidf": [
+        {
+          "keyword": "architecture",
+          "tfidf": 0.3421801030635834
+        },
+        {
+          "keyword": "automate",
+          "tfidf": 0.3421801030635834
+        },
+        {
+          "keyword": "feature",
+          "tfidf": 0.3421801030635834
+        },
+        {
+          "keyword": "search",
+          "tfidf": 0.3421801030635834
+        },
+        {
+          "keyword": "engineering",
+          "tfidf": 0.3221396803855896
+        },
+        {
+          "keyword": "including",
+          "tfidf": 0.3065950870513916
+        },
+        {
+          "keyword": "toolkit",
+          "tfidf": 0.2938942611217499
+        },
+        {
+          "keyword": "model",
+          "tfidf": 0.2738538384437561
+        }
+      ],
+      "stars": 14369,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R05",
+      "repository_id": 48,
+      "full_name": "cleanlab/cleanlab",
+      "cluster_id": 0,
+      "cluster_name": "机器学习与模型开发",
+      "cluster_profile": "该簇包含 32 个项目，描述常见词为 learning、machine、open、python、analysis。12 个项目有已观察到的运行时包，常见包为 numpy、pandas、scikit-learn、scipy。",
+      "description": "Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels.",
+      "text_status": "有效文本",
+      "sampling_type": "边界",
+      "sampling_reason": "排除代表后，最近其他簇与所属簇的平方中心距离差最小（0.028）；差值越小，归属越不明确。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.8591829095203387,
+      "center_margin": 0.028164254714832637,
+      "tfidf": [
+        {
+          "keyword": "data",
+          "tfidf": 0.3929171860218048
+        },
+        {
+          "keyword": "centric",
+          "tfidf": 0.3503554165363312
+        },
+        {
+          "keyword": "quality",
+          "tfidf": 0.3298361599445343
+        },
+        {
+          "keyword": "real",
+          "tfidf": 0.3298361599445343
+        },
+        {
+          "keyword": "standard",
+          "tfidf": 0.3298361599445343
+        },
+        {
+          "keyword": "world",
+          "tfidf": 0.3298361599445343
+        },
+        {
+          "keyword": "source",
+          "tfidf": 0.26448073983192444
+        },
+        {
+          "keyword": "library",
+          "tfidf": 0.23556049168109894
+        }
+      ],
+      "stars": 11760,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "numpy",
+        "pandas",
+        "scikit-learn",
+        "termcolor",
+        "tqdm"
+      ]
+    },
+    {
+      "review_id": "R06",
+      "repository_id": 98,
+      "full_name": "Pylons/pyramid",
+      "cluster_id": 1,
+      "cluster_name": "Web框架与应用开发",
+      "cluster_profile": "该簇包含 31 个项目，描述常见词为 web、framework、python、django、management。21 个项目有已观察到的运行时包，常见包为 django、click、pyyaml、jinja2。",
+      "description": "Pyramid - A Python web framework",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 1、簇关键词权重第 2；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.37676713626193065,
+      "center_margin": 0.6558714498776497,
+      "tfidf": [
+        {
+          "keyword": "web",
+          "tfidf": 0.6008198857307434
+        },
+        {
+          "keyword": "framework",
+          "tfidf": 0.5803697109222412
+        },
+        {
+          "keyword": "python",
+          "tfidf": 0.5497149229049683
+        }
+      ],
+      "stars": 4108,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "hupper",
+        "plaster",
+        "plaster-pastedeploy",
+        "translationstring",
+        "venusian",
+        "webob",
+        "zope-deprecation",
+        "zope-interface"
+      ]
+    },
+    {
+      "review_id": "R07",
+      "repository_id": 91,
+      "full_name": "django/django",
+      "cluster_id": 1,
+      "cluster_name": "Web框架与应用开发",
+      "cluster_profile": "该簇包含 31 个项目，描述常见词为 web、framework、python、django、management。21 个项目有已观察到的运行时包，常见包为 django、click、pyyaml、jinja2。",
+      "description": "The Web framework for perfectionists with deadlines.",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 2、簇关键词权重第 5；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.4226192695980044,
+      "center_margin": 0.6501958947389406,
+      "tfidf": [
+        {
+          "keyword": "web",
+          "tfidf": 0.7192412614822388
+        },
+        {
+          "keyword": "framework",
+          "tfidf": 0.6947603821754456
+        }
+      ],
+      "stars": 91912,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "asgiref",
+        "sqlparse",
+        "tzdata"
+      ]
+    },
+    {
+      "review_id": "R08",
+      "repository_id": 117,
+      "full_name": "SkyCascade/SkyLearn",
+      "cluster_id": 1,
+      "cluster_name": "Web框架与应用开发",
+      "cluster_profile": "该簇包含 31 个项目，描述常见词为 web、framework、python、django、management。21 个项目有已观察到的运行时包，常见包为 django、click、pyyaml、jinja2。",
+      "description": "The world’s lightweight learning management system. Using django web framework. Basic staff like course add and drop, grade and assessment result management, online quiz, report generator, student and lecturers management, dashboard, and etc.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.818）。本条优先从 Stars 不高于本簇中位数的项目中筛选。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.8660366277058968,
+      "center_margin": 0.16382063688277015,
+      "tfidf": [
+        {
+          "keyword": "management",
+          "tfidf": 0.623019278049469
+        },
+        {
+          "keyword": "assessment",
+          "tfidf": 0.2594873309135437
+        },
+        {
+          "keyword": "lightweight",
+          "tfidf": 0.2594873309135437
+        },
+        {
+          "keyword": "add",
+          "tfidf": 0.24428996443748474
+        },
+        {
+          "keyword": "course",
+          "tfidf": 0.24428996443748474
+        },
+        {
+          "keyword": "generator",
+          "tfidf": 0.24428996443748474
+        },
+        {
+          "keyword": "like",
+          "tfidf": 0.24428996443748474
+        },
+        {
+          "keyword": "report",
+          "tfidf": 0.24428996443748474
+        }
+      ],
+      "stars": 667,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R09",
+      "repository_id": 104,
+      "full_name": "marshmallow-code/webargs",
+      "cluster_id": 1,
+      "cluster_name": "Web框架与应用开发",
+      "cluster_profile": "该簇包含 31 个项目，描述常见词为 web、framework、python、django、management。21 个项目有已观察到的运行时包，常见包为 django、click、pyyaml、jinja2。",
+      "description": "A friendly library for parsing HTTP request arguments, with built-in support for popular web frameworks, including Flask, Django, Bottle, Tornado, Pyramid, webapp2, Falcon, and aiohttp.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.854）。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9044169603532144,
+      "center_margin": 0.13617840775483647,
+      "tfidf": [
+        {
+          "keyword": "falcon",
+          "tfidf": 0.4026147127151489
+        },
+        {
+          "keyword": "http",
+          "tfidf": 0.4026147127151489
+        },
+        {
+          "keyword": "frameworks",
+          "tfidf": 0.36074480414390564
+        },
+        {
+          "keyword": "including",
+          "tfidf": 0.36074480414390564
+        },
+        {
+          "keyword": "support",
+          "tfidf": 0.34580081701278687
+        },
+        {
+          "keyword": "built",
+          "tfidf": 0.3125667870044708
+        },
+        {
+          "keyword": "django",
+          "tfidf": 0.2889868915081024
+        },
+        {
+          "keyword": "library",
+          "tfidf": 0.27069687843322754
+        }
+      ],
+      "stars": 1410,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "marshmallow",
+        "packaging"
+      ]
+    },
+    {
+      "review_id": "R10",
+      "repository_id": 147,
+      "full_name": "ibis-project/ibis",
+      "cluster_id": 1,
+      "cluster_name": "Web框架与应用开发",
+      "cluster_profile": "该簇包含 31 个项目，描述常见词为 web、framework、python、django、management。21 个项目有已观察到的运行时包，常见包为 django、click、pyyaml、jinja2。",
+      "description": "the portable Python dataframe library",
+      "text_status": "有效文本",
+      "sampling_type": "边界",
+      "sampling_reason": "排除代表后，最近其他簇与所属簇的平方中心距离差最小（0.031）；差值越小，归属越不明确。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9732016100202907,
+      "center_margin": 0.031250899963496837,
+      "tfidf": [
+        {
+          "keyword": "library",
+          "tfidf": 0.8237578868865967
+        },
+        {
+          "keyword": "python",
+          "tfidf": 0.5669417381286621
+        }
+      ],
+      "stars": 6709,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "atpublic",
+        "parsy",
+        "python-dateutil",
+        "sqlglot",
+        "toolz",
+        "typing-extensions",
+        "tzdata"
+      ]
+    },
+    {
+      "review_id": "R11",
+      "repository_id": 85,
+      "full_name": "simonblowsnow/COVID-19-Visualization",
+      "cluster_id": 2,
+      "cluster_name": "数据分析与可视化",
+      "cluster_profile": "该簇包含 47 个项目，描述常见词为 data、visualization、analysis、python、interactive。27 个项目有已观察到的运行时包，常见包为 pandas、numpy、matplotlib、python-dotenv。",
+      "description": "2019新型冠状病毒疫情可视化。COVID-2019(原NCOV)，武汉(WuHan)疫情、全国疫情地图及时间轴变化，各省市地图及疫情曲线。疫情数据分析系统，疫情小区可视化，COVID-2019 Data Visualization Analysis System (前端+后端+数据清洗)",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 2、簇关键词权重第 1；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.5172598066038935,
+      "center_margin": 0.4909204604170144,
+      "tfidf": [
+        {
+          "keyword": "visualization",
+          "tfidf": 0.6676144599914551
+        },
+        {
+          "keyword": "analysis",
+          "tfidf": 0.6012222766876221
+        },
+        {
+          "keyword": "data",
+          "tfidf": 0.43911582231521606
+        }
+      ],
+      "stars": 214,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R12",
+      "repository_id": 87,
+      "full_name": "charlesdedampierre/BunkaTopics",
+      "cluster_id": 2,
+      "cluster_name": "数据分析与可视化",
+      "cluster_profile": "该簇包含 47 个项目，描述常见词为 data、visualization、analysis、python、interactive。27 个项目有已观察到的运行时包，常见包为 pandas、numpy、matplotlib、python-dotenv。",
+      "description": "🗺️ Data Cleaning and Textual Data Visualization  🗺️",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 1、簇关键词权重第 4；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.46971074309977223,
+      "center_margin": 0.5420244582336329,
+      "tfidf": [
+        {
+          "keyword": "data",
+          "tfidf": 0.7960929870605469
+        },
+        {
+          "keyword": "visualization",
+          "tfidf": 0.6051743030548096
+        }
+      ],
+      "stars": 201,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "colorlog",
+        "datasets",
+        "flagembedding",
+        "gensim",
+        "ipython",
+        "ipywidgets",
+        "jsonlines",
+        "langchain",
+        "langchain-openai",
+        "langdetect"
+      ]
+    },
+    {
+      "review_id": "R13",
+      "repository_id": 79,
+      "full_name": "ryanjgallagher/shifterator",
+      "cluster_id": 2,
+      "cluster_name": "数据分析与可视化",
+      "cluster_profile": "该簇包含 47 个项目，描述常见词为 data、visualization、analysis、python、interactive。27 个项目有已观察到的运行时包，常见包为 pandas、numpy、matplotlib、python-dotenv。",
+      "description": "Interpretable data visualizations for understanding how texts differ at the word level",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.825）。本条优先从 Stars 不高于本簇中位数的项目中筛选。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9466210852652215,
+      "center_margin": 0.10928568131006955,
+      "tfidf": [
+        {
+          "keyword": "level",
+          "tfidf": 0.5895182490348816
+        },
+        {
+          "keyword": "word",
+          "tfidf": 0.5895182490348816
+        },
+        {
+          "keyword": "visualizations",
+          "tfidf": 0.5063299536705017
+        },
+        {
+          "keyword": "data",
+          "tfidf": 0.22037798166275024
+        }
+      ],
+      "stars": 291,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R14",
+      "repository_id": 6,
+      "full_name": "donnemartin/dev-setup",
+      "cluster_id": 2,
+      "cluster_name": "数据分析与可视化",
+      "cluster_profile": "该簇包含 47 个项目，描述常见词为 data、visualization、analysis、python、interactive。27 个项目有已观察到的运行时包，常见包为 pandas、numpy、matplotlib、python-dotenv。",
+      "description": "macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-based OS X defaults.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.857）。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9578103256423581,
+      "center_margin": 0.07234966321900649,
+      "tfidf": [
+        {
+          "keyword": "development",
+          "tfidf": 0.6336426734924316
+        },
+        {
+          "keyword": "automated",
+          "tfidf": 0.22435393929481506
+        },
+        {
+          "keyword": "aws",
+          "tfidf": 0.22435393929481506
+        },
+        {
+          "keyword": "developer",
+          "tfidf": 0.22435393929481506
+        },
+        {
+          "keyword": "environment",
+          "tfidf": 0.22435393929481506
+        },
+        {
+          "keyword": "spark",
+          "tfidf": 0.22435393929481506
+        },
+        {
+          "keyword": "common",
+          "tfidf": 0.21121421456336975
+        },
+        {
+          "keyword": "easy",
+          "tfidf": 0.21121421456336975
+        }
+      ],
+      "stars": 6277,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R15",
+      "repository_id": 23,
+      "full_name": "alpacahq/alpaca-mcp-server",
+      "cluster_id": 2,
+      "cluster_name": "数据分析与可视化",
+      "cluster_profile": "该簇包含 47 个项目，描述常见词为 data、visualization、analysis、python、interactive。27 个项目有已观察到的运行时包，常见包为 pandas、numpy、matplotlib、python-dotenv。",
+      "description": "Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs",
+      "text_status": "有效文本",
+      "sampling_type": "边界",
+      "sampling_reason": "排除代表后，最近其他簇与所属簇的平方中心距离差最小（0.011）；差值越小，归属越不明确。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9971842484054866,
+      "center_margin": 0.010640203960084915,
+      "tfidf": [
+        {
+          "keyword": "english",
+          "tfidf": 0.3203323483467102
+        },
+        {
+          "keyword": "etfs",
+          "tfidf": 0.3203323483467102
+        },
+        {
+          "keyword": "favorite",
+          "tfidf": 0.3203323483467102
+        },
+        {
+          "keyword": "llm",
+          "tfidf": 0.3203323483467102
+        },
+        {
+          "keyword": "official",
+          "tfidf": 0.3203323483467102
+        },
+        {
+          "keyword": "run",
+          "tfidf": 0.3203323483467102
+        },
+        {
+          "keyword": "build",
+          "tfidf": 0.30157145857810974
+        },
+        {
+          "keyword": "directly",
+          "tfidf": 0.30157145857810974
+        }
+      ],
+      "stars": 1115,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "certifi",
+        "click",
+        "fastmcp",
+        "httpx",
+        "python-dotenv"
+      ]
+    },
+    {
+      "review_id": "R16",
+      "repository_id": 126,
+      "full_name": "sqlmapproject/sqlmap",
+      "cluster_id": 3,
+      "cluster_name": "数据库与SQL工具",
+      "cluster_profile": "该簇包含 39 个项目，描述常见词为 database、data、sql、ai、databases。21 个项目有已观察到的运行时包，常见包为 httpx、requests、pyyaml、typing-extensions。",
+      "description": "Automatic SQL injection and database takeover tool",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 1、簇关键词权重第 1；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.800189377715505,
+      "center_margin": 0.3600560572746657,
+      "tfidf": [
+        {
+          "keyword": "tool",
+          "tfidf": 0.6612910032272339
+        },
+        {
+          "keyword": "sql",
+          "tfidf": 0.542823314666748
+        },
+        {
+          "keyword": "database",
+          "tfidf": 0.5177229642868042
+        }
+      ],
+      "stars": 39048,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R17",
+      "repository_id": 11,
+      "full_name": "kayak/pypika",
+      "cluster_id": 3,
+      "cluster_name": "数据库与SQL工具",
+      "cluster_profile": "该簇包含 39 个项目，描述常见词为 database、data、sql、ai、databases。21 个项目有已观察到的运行时包，常见包为 httpx、requests、pyyaml、typing-extensions。",
+      "description": "PyPika is a python SQL query builder that exposes the full richness of the SQL language using a syntax that reflects the resulting query. PyPika excels at all sorts of SQL queries but is especially useful for data analysis.",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 2、簇关键词权重第 4；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.801544308100697,
+      "center_margin": 0.21987416890873956,
+      "tfidf": [
+        {
+          "keyword": "sql",
+          "tfidf": 0.7573226094245911
+        },
+        {
+          "keyword": "queries",
+          "tfidf": 0.3432284891605377
+        },
+        {
+          "keyword": "syntax",
+          "tfidf": 0.3231266438961029
+        },
+        {
+          "keyword": "language",
+          "tfidf": 0.2664627432823181
+        },
+        {
+          "keyword": "using",
+          "tfidf": 0.2463609278202057
+        },
+        {
+          "keyword": "analysis",
+          "tfidf": 0.17567512392997742
+        },
+        {
+          "keyword": "python",
+          "tfidf": 0.1588238775730133
+        },
+        {
+          "keyword": "data",
+          "tfidf": 0.12830816209316254
+        }
+      ],
+      "stars": 2925,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R18",
+      "repository_id": 149,
+      "full_name": "baserow/baserow",
+      "cluster_id": 3,
+      "cluster_name": "数据库与SQL工具",
+      "cluster_profile": "该簇包含 39 个项目，描述常见词为 database、data、sql、ai、databases。21 个项目有已观察到的运行时包，常见包为 httpx、requests、pyyaml、typing-extensions。",
+      "description": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（1.000）。本条优先从 Stars 不高于本簇中位数的项目中筛选。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.8689165671309396,
+      "center_margin": 0.2532303545865746,
+      "tfidf": [
+        {
+          "keyword": "cloud",
+          "tfidf": 0.3450060784816742
+        },
+        {
+          "keyword": "build",
+          "tfidf": 0.32480013370513916
+        },
+        {
+          "keyword": "hosted",
+          "tfidf": 0.32480013370513916
+        },
+        {
+          "keyword": "agents",
+          "tfidf": 0.30912718176841736
+        },
+        {
+          "keyword": "apps",
+          "tfidf": 0.30912718176841736
+        },
+        {
+          "keyword": "self",
+          "tfidf": 0.30912718176841736
+        },
+        {
+          "keyword": "platform",
+          "tfidf": 0.2854943573474884
+        },
+        {
+          "keyword": "databases",
+          "tfidf": 0.26784276962280273
+        }
+      ],
+      "stars": 6393,
+      "runtime_status": "observed",
+      "runtime_partial": true,
+      "runtime_dependencies": [
+        "opentelemetry-sdk",
+        "antlr4-python3-runtime",
+        "asgiref",
+        "atlassian-python-api",
+        "boto3",
+        "brotli",
+        "celery",
+        "celery-redbeat",
+        "celery-singleton",
+        "channels"
+      ]
+    },
+    {
+      "review_id": "R19",
+      "repository_id": 24,
+      "full_name": "LeonChaoX/qinyan-academic-skills",
+      "cluster_id": 3,
+      "cluster_name": "数据库与SQL工具",
+      "cluster_profile": "该簇包含 39 个项目，描述常见词为 database、data、sql、ai、databases。21 个项目有已观察到的运行时包，常见包为 httpx、requests、pyyaml、typing-extensions。",
+      "description": "A curated, multilingual library of 182 installable AI agent skills for end-to-end academic research—spanning literature discovery, scientific writing, grant development, bioinformatics, drug discovery, clinical research, machine learning, and data analysis.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.968）。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9271786422866451,
+      "center_margin": 0.13194065361771934,
+      "tfidf": [
+        {
+          "keyword": "discovery",
+          "tfidf": 0.44608747959136963
+        },
+        {
+          "keyword": "end",
+          "tfidf": 0.44608747959136963
+        },
+        {
+          "keyword": "research",
+          "tfidf": 0.41996151208877563
+        },
+        {
+          "keyword": "academic",
+          "tfidf": 0.22304373979568481
+        },
+        {
+          "keyword": "drug",
+          "tfidf": 0.22304373979568481
+        },
+        {
+          "keyword": "development",
+          "tfidf": 0.20998075604438782
+        },
+        {
+          "keyword": "writing",
+          "tfidf": 0.20998075604438782
+        },
+        {
+          "keyword": "curated",
+          "tfidf": 0.19984832406044006
+        }
+      ],
+      "stars": 1069,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    },
+    {
+      "review_id": "R20",
+      "repository_id": 17,
+      "full_name": "zi-yue-1129/DATAGEN",
+      "cluster_id": 3,
+      "cluster_name": "数据库与SQL工具",
+      "cluster_profile": "该簇包含 39 个项目，描述常见词为 database、data、sql、ai、databases。21 个项目有已观察到的运行时包，常见包为 httpx、requests、pyyaml、typing-extensions。",
+      "description": "DATAGEN: AI-driven multi-agent research assistant automating hypothesis generation, data analysis, and report writing. ",
+      "text_status": "有效文本",
+      "sampling_type": "边界",
+      "sampling_reason": "排除代表后，最近其他簇与所属簇的平方中心距离差最小（0.086）；差值越小，归属越不明确。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9166481647169441,
+      "center_margin": 0.08563898473122789,
+      "tfidf": [
+        {
+          "keyword": "assistant",
+          "tfidf": 0.3861684799194336
+        },
+        {
+          "keyword": "generation",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "report",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "research",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "writing",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "multi",
+          "tfidf": 0.33167535066604614
+        },
+        {
+          "keyword": "agent",
+          "tfidf": 0.2997988760471344
+        },
+        {
+          "keyword": "ai",
+          "tfidf": 0.24979937076568604
+        }
+      ],
+      "stars": 1818,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": []
+    }
+  ]
+}

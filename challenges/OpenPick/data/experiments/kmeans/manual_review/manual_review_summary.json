@@ -1,0 +1,66 @@
+{
+  "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+  "cursor": 19,
+  "reviewed": 20,
+  "total": 20,
+  "completed": true,
+  "current_review_id": "R20",
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "name": "机器学习与模型开发",
+      "sampled": 5,
+      "reviewed": 5,
+      "counts": {
+        "A": 3,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "rename_review": true
+    },
+    {
+      "cluster_id": 1,
+      "name": "Web框架与应用开发",
+      "sampled": 5,
+      "reviewed": 5,
+      "counts": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "rename_review": false
+    },
+    {
+      "cluster_id": 2,
+      "name": "数据分析与可视化",
+      "sampled": 5,
+      "reviewed": 5,
+      "counts": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "rename_review": false
+    },
+    {
+      "cluster_id": 3,
+      "name": "数据库与SQL工具",
+      "sampled": 5,
+      "reviewed": 5,
+      "counts": {
+        "A": 3,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "rename_review": true
+    }
+  ]
+}

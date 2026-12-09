@@ -1,0 +1,35 @@
+{
+  "seed": 71,
+  "k": 5,
+  "cluster_multiplier": 1.1,
+  "text_parameters": {
+    "min_df": 2,
+    "max_df": 0.95,
+    "stop_words": "english",
+    "norm": "l2",
+    "smooth_idf": true,
+    "ngram_range": [
+      1,
+      1
+    ]
+  },
+  "rejection_quantiles": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "validation_max_error": 0.25,
+  "validation_min_accepted": 3,
+  "environment": {
+    "target_python_version": "3.11.0",
+    "target_platform": "linux",
+    "platform_machine": "x86_64",
+    "implementation_name": "cpython"
+  },
+  "python": "3.11.0",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2"
+}

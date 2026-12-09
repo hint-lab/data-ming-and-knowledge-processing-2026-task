@@ -1,0 +1,29 @@
+{
+  "baseline_run": "20261128T114948Z-9874da84",
+  "versions": {
+    "dataset_version": "openpick-149-v4-relations-20261126",
+    "label_dataset_version": "classification-labels-1.0-20261128",
+    "feature_version": "final-1"
+  },
+  "random_seeds": [
+    71,
+    17,
+    103
+  ],
+  "n_splits": 2,
+  "n_reviewed": 25,
+  "n_ai_only": 124,
+  "parameters_reference": "C:\\Projects\\OpenPick\\data\\classification\\experiments\\20261128T114948Z-9874da84\\config.json",
+  "input_sha256": {
+    "C:\\Projects\\OpenPick\\data\\classification\\experiments\\20261128T114948Z-9874da84\\manifest.json": "1a0abe9015d693c6b67d763ef6414aa211868cfbae19689d4f9aa851a7f1c69a",
+    "C:\\Projects\\OpenPick\\algorithms\\classification_error_analysis.py": "a2ae531794969706d75356dc327a814d75f7e8f7867ac202df12d080b40c9290"
+  },
+  "output_sha256": {
+    "feature_comparison.png": "cd7e61074d6c79d6708a2b76a9f1dbe27ed86cbac96485a2dd180118135c5025",
+    "feature_scores.csv": "da7f56f2c3157373840f21bd9441a09ed42afd4dca0f09dc2e165adfaea67df8",
+    "paired_deltas.csv": "f80de17f85a1e128ec6476e5c11a2ac22a2aa86862b8e69f8e8fab8ce1dab599",
+    "runtime_coverage.csv": "b726a641a5df71fc2afa8f5ea1fe8ab69759112328b18ed776e469d417bcd506",
+    "runtime_strata.csv": "e3779b7dc2b21212586c0c9e9fb304963fdfe4d396999da486abd64061262d74",
+    "seed_variation.png": "937db38c4debf37fcec09ac25970fd922a71998863b90036e9bd42b594fcc354"
+  }
+}

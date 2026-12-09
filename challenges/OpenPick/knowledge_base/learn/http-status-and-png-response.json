@@ -1,0 +1,117 @@
+{
+  "id": "http-status-and-png-response",
+  "title": "HTTP 状态码与 PNG 响应",
+  "topic": "Web 响应",
+  "difficulty": "基础",
+  "technologies": [
+    "HTTP",
+    "PNG",
+    "Pyramid"
+  ],
+  "keywords": [
+    "GET",
+    "200",
+    "404",
+    "状态码",
+    "响应头",
+    "Content-Type",
+    "image/png",
+    "MIME",
+    "SHA-256",
+    "响应体",
+    "验收"
+  ],
+  "repository_ids": [
+    98,
+    68
+  ],
+  "author_checked_on": "2026-11-29",
+  "owner_signoff": "待负责人签收",
+  "objectives": [
+    "分别核查 HTTP 请求结果、响应媒体类型和图像字节。",
+    "用历史响应记录核对首图、换图和缺图。"
+  ],
+  "concepts": [
+    "HTTP 200 表示请求成功。对于 GET，成功响应通常传输目标资源的表示。404 表示源站找不到目标资源的当前表示，或不愿披露其存在。",
+    "Content-Type 声明表示的媒体类型。PNG 注册为 image/png。PNG 数据流起始处有固定八字节签名，进一步可用解码器核查图像结构，并用字节比较验证是否为指定文件。"
+  ],
+  "applications": [
+    "验收静态图片路由、文件交接及图片替换。分别请求健康检查路径和图像路径。"
+  ],
+  "prerequisites": [
+    "了解 HTTP GET 请求、响应头和响应体，能在浏览器网络面板查看它们。"
+  ],
+  "conditions": "通用语义采用 RFC 9110。案例针对直接 GET 本地回环路由。案例实测范围为模板 1.1.0、Windows AMD64、CPython 3.11.0，使用任务 6 下载包中的 Web 和绘图锁定依赖，在两个独立环境中运行。样例使用两个固定点、静态 PNG 和本地回环服务。",
+  "example": {
+    "description": "从仓库根目录运行以下 Python 代码。读取任务 6 的 HTTP 记录并用归档图像的 SHA-256 复核两次图像响应。",
+    "language": "python",
+    "code": "import hashlib\nimport json\nfrom pathlib import Path\n\nevidence = Path(\"evidence/v8-task6/20261129T043016Z\")\nrows = json.loads((evidence / \"http.json\").read_text(encoding=\"utf-8\"))\nassert [row[\"status\"] for row in rows] == [200, 404, 200, 200, 404]\nassert rows[0][\"body_text\"] == \"ok\"\nfor row, name in zip(rows[2:4], (\"map-before.png\", \"map-after.png\")):\n    data = (evidence / name).read_bytes()\n    assert row[\"headers\"][\"Content-Type\"] == \"image/png\"\n    assert data.startswith(bytes.fromhex(\"89 50 4e 47 0d 0a 1a 0a\"))\n    assert len(data) == row[\"body_bytes\"]\n    assert hashlib.sha256(data).hexdigest() == row[\"response_sha256\"]",
+    "expected": "断言通过。两次图像响应和对应归档图片的摘要一致。"
+  },
+  "case_observation": "同一个 Pyramid 进程中，GET /health 返回 200 和 ok。GET /map.png 在交付前、首图交付、换图、移走图像时依次返回 404、200、200、404。两次成功响应声明 image/png，正文分别为 3,154 与 3,153 字节，任务 6 当时逐字节比对均与交付文件一致。",
+  "exercise": [
+    "在 http.json 中找出首图和换图记录，比较 response_sha256，说明为何两个请求都返回 200 而摘要不同。",
+    "如果一条 GET 返回 200 和 text/html，先查看正文与响应路由，再对照预期的 image/png。"
+  ],
+  "pitfalls": [
+    "健康检查只验证该健康端点有响应，图像交付要另查图像路由。",
+    "文件扩展名和 Content-Type 可提供类型线索。需要确认图像有效且内容正确时，检查解码与指定文件的字节一致性。"
+  ],
+  "sources": [
+    {
+      "title": "RFC 9110 §15.3.1",
+      "url": "https://datatracker.ietf.org/doc/html/rfc9110#section-15.3.1",
+      "version": "RFC 9110（2022-06）",
+      "checked_on": "2026-11-29",
+      "purpose": "200 与 GET 的成功响应语义。"
+    },
+    {
+      "title": "RFC 9110 §15.5.5",
+      "url": "https://datatracker.ietf.org/doc/html/rfc9110#section-15.5.5",
+      "version": "RFC 9110（2022-06）",
+      "checked_on": "2026-11-29",
+      "purpose": "404 的含义。"
+    },
+    {
+      "title": "RFC 9110 §8.3",
+      "url": "https://datatracker.ietf.org/doc/html/rfc9110#section-8.3",
+      "version": "RFC 9110（2022-06）",
+      "checked_on": "2026-11-29",
+      "purpose": "Content-Type 的语义。"
+    },
+    {
+      "title": "IANA 媒体类型 image/png",
+      "url": "https://www.iana.org/assignments/media-types/image/png",
+      "version": "登记记录 2021-12-07",
+      "checked_on": "2026-11-29",
+      "purpose": "PNG 的注册媒体类型。"
+    },
+    {
+      "title": "W3C PNG §5.2",
+      "url": "https://www.w3.org/TR/2025/REC-png-3-20250624/#5PNG-file-signature",
+      "version": "PNG 第三版（2025-06-24）",
+      "checked_on": "2026-11-29",
+      "purpose": "PNG 签名与数据流结构。"
+    }
+  ],
+  "artifacts": [
+    {
+      "title": "五次 HTTP 请求和响应",
+      "path": "evidence/v8-task6/20261129T043016Z/http.json"
+    },
+    {
+      "title": "首图 PNG",
+      "path": "evidence/v8-task6/20261129T043016Z/map-before.png"
+    },
+    {
+      "title": "替换图 PNG",
+      "path": "evidence/v8-task6/20261129T043016Z/map-after.png"
+    }
+  ],
+  "practice": {
+    "template_id": "pyramid-geoplot-point-map",
+    "template_version": "1.1.0",
+    "step_id": "verify",
+    "purpose": "为本地静态点位图的 HTTP 验收解释状态码、媒体类型与字节核对。"
+  }
+}

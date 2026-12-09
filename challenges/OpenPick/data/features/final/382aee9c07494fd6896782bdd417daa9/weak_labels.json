@@ -1,0 +1,1052 @@
+[
+  {
+    "repository_id": 1,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 2,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 2,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 3,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 4,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 5,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 6,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 7,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 8,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 9,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 10,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 11,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 12,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 13,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 14,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 15,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 16,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 17,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 18,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 19,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 20,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 21,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 22,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 23,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 24,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 25,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 26,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 27,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 28,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 29,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 30,
+    "technology_id": 5,
+    "label": "Data Analysis",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 31,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 32,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 33,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 34,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 35,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 36,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 37,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 38,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 39,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 40,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 41,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 42,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 43,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 44,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 45,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 46,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 47,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 48,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 49,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 50,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 51,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 52,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 53,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 54,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 55,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 56,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 57,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 58,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 59,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 60,
+    "technology_id": 280,
+    "label": "Machine Learning",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 61,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 62,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 63,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 64,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 65,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 66,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 67,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 68,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 69,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 70,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 71,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 72,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 73,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 74,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 75,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 76,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 77,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 78,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 79,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 80,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 81,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 82,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 83,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 84,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 85,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 86,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 87,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 88,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 89,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 90,
+    "technology_id": 662,
+    "label": "Data Visualization",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 91,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 92,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 93,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 94,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 95,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 96,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 97,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 98,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 99,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 100,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 101,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 102,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 103,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 104,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 105,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 106,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 107,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 108,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 109,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 110,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 111,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 112,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 113,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 114,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 115,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 116,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 117,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 118,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 119,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 120,
+    "technology_id": 898,
+    "label": "Web Framework",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 121,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 122,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 123,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 124,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 125,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 126,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 127,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 128,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 130,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 131,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 132,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 133,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 134,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 135,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 136,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 137,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 138,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 139,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 140,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 141,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 142,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 143,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 144,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 145,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 146,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 147,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 148,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 149,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  },
+  {
+    "repository_id": 150,
+    "technology_id": 1156,
+    "label": "Database",
+    "source": "repo_technologies → technologies.name",
+    "confidence": "weak_search_domain"
+  }
+]

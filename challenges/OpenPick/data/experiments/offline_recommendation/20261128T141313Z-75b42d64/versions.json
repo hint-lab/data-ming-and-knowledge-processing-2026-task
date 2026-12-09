@@ -1,0 +1,27 @@
+{
+  "dataset": "openpick-149-v4-relations-20261126",
+  "features": "final-1",
+  "labels": "classification-labels-1.0-20261128",
+  "cluster": "data\\experiments\\kmeans\\20261127T170332Z-7af4a431\\models\\all_euclidean_k-means++_4_text_71.json",
+  "apriori_versions": [
+    "sha256:46bd432677a9610ebeaf0c69fca2d04586d490778e27a4ce1e4d80a33c3ae60b"
+  ],
+  "apriori_transaction_counts": [
+    81
+  ],
+  "project_count": 149,
+  "runtime_text_classification_human_count": 25,
+  "declarations": 7996,
+  "input_sha256": {
+    "data\\openpick.db": "9b954794808006192b5fd35ab2ca712b69869caa1f8d32a47fb1eb47066a4999",
+    "data\\features\\final\\382aee9c07494fd6896782bdd417daa9\\feature_manifest.json": "a797ecf4bc99041ed26d45042ae2f6adc78b9957d7663b25fa8205d445284881",
+    "data\\experiments\\kmeans\\20261127T170332Z-7af4a431\\models\\all_euclidean_k-means++_4_text_71.json": "1dc464eda8be9b79c161f90c35d9226b1f56f3801872e1862c98357ac7a4448c",
+    "data\\apriori_v4\\runtime_evidence.jsonl": "96d5d17da87657bb54f1c0ee9793cdcab89f414e186984f7fa2a6208cd904e9f",
+    "data\\experiments\\offline_recommendation\\queries.psv": "da4b5d129e53acf49faa3cba7edf6b55789b6484b1f70bf7b535ac4e400c7844",
+    "data\\classification\\verified_labels.csv": "8ae64f630575b4487145199916ec5205cc33a9e8468ea2de8f65b2da29013897",
+    "data\\classification\\label_taxonomy.json": "2b4ff87a979efe09dfb94b4fab761259e3687e8c409acd5f8a17b2122a0ea7fd",
+    "data\\classification\\dataset_quality_report.json": "acd2528c3b0d8b81fdcb0ea599e670ab5e98dfe3f91cfd68fc1ad66afe33f765",
+    "data\\classification\\classification_experiment_plan.json": "fdb70ada56c7436092065624a0b2ec3cbd4f2b4440debfa69690af9bcc79f6d6",
+    "C:\\Projects\\OpenPick\\examples\\offline_recommendation.py": "d143ee6b566b021911d187e72b9521b0bc1e3c7a2bcc076127f4fd3cdc9ecd2b"
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "denominator": 25,
+  "across_seeds": {
+    "forest:full": [
+      {
+        "seeds": [
+          71,
+          17
+        ],
+        "count": 16
+      },
+      {
+        "seeds": [
+          71,
+          103
+        ],
+        "count": 18
+      },
+      {
+        "seeds": [
+          17,
+          103
+        ],
+        "count": 17
+      }
+    ],
+    "majority:text": [
+      {
+        "seeds": [
+          71,
+          17
+        ],
+        "count": 25
+      },
+      {
+        "seeds": [
+          71,
+          103
+        ],
+        "count": 25
+      },
+      {
+        "seeds": [
+          17,
+          103
+        ],
+        "count": 25
+      }
+    ],
+    "svm:full": [
+      {
+        "seeds": [
+          71,
+          17
+        ],
+        "count": 15
+      },
+      {
+        "seeds": [
+          71,
+          103
+        ],
+        "count": 12
+      },
+      {
+        "seeds": [
+          17,
+          103
+        ],
+        "count": 8
+      }
+    ],
+    "svm:runtime": [
+      {
+        "seeds": [
+          71,
+          17
+        ],
+        "count": 18
+      },
+      {
+        "seeds": [
+          71,
+          103
+        ],
+        "count": 13
+      },
+      {
+        "seeds": [
+          17,
+          103
+        ],
+        "count": 13
+      }
+    ],
+    "svm:text": [
+      {
+        "seeds": [
+          71,
+          17
+        ],
+        "count": 11
+      },
+      {
+        "seeds": [
+          71,
+          103
+        ],
+        "count": 17
+      },
+      {
+        "seeds": [
+          17,
+          103
+        ],
+        "count": 13
+      }
+    ],
+    "svm:text_runtime": [
+      {
+        "seeds": [
+          71,
+          17
+        ],
+        "count": 13
+      },
+      {
+        "seeds": [
+          71,
+          103
+        ],
+        "count": 13
+      },
+      {
+        "seeds": [
+          17,
+          103
+        ],
+        "count": 11
+      }
+    ],
+    "tree:full": [
+      {
+        "seeds": [
+          71,
+          17
+        ],
+        "count": 13
+      },
+      {
+        "seeds": [
+          71,
+          103
+        ],
+        "count": 17
+      },
+      {
+        "seeds": [
+          17,
+          103
+        ],
+        "count": 16
+      }
+    ]
+  },
+  "across_models": [
+    {
+      "seed": 71,
+      "models": [
+        "forest:full",
+        "majority:text"
+      ],
+      "different": 11
+    },
+    {
+      "seed": 71,
+      "models": [
+        "forest:full",
+        "svm:full"
+      ],
+      "different": 15
+    },
+    {
+      "seed": 71,
+      "models": [
+        "forest:full",
+        "svm:runtime"
+      ],
+      "different": 13
+    },
+    {
+      "seed": 71,
+      "models": [
+        "forest:full",
+        "svm:text"
+      ],
+      "different": 7
+    },
+    {
+      "seed": 71,
+      "models": [
+        "forest:full",
+        "svm:text_runtime"
+      ],
+      "different": 11
+    },
+    {
+      "seed": 71,
+      "models": [
+        "forest:full",
+        "tree:full"
+      ],
+      "different": 4
+    },
+    {
+      "seed": 71,
+      "models": [
+        "majority:text",
+        "svm:full"
+      ],
+      "different": 21
+    },
+    {
+      "seed": 71,
+      "models": [
+        "majority:text",
+        "svm:runtime"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 71,
+      "models": [
+        "majority:text",
+        "svm:text"
+      ],
+      "different": 15
+    },
+    {
+      "seed": 71,
+      "models": [
+        "majority:text",
+        "svm:text_runtime"
+      ],
+      "different": 18
+    },
+    {
+      "seed": 71,
+      "models": [
+        "majority:text",
+        "tree:full"
+      ],
+      "different": 13
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:full",
+        "svm:runtime"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:full",
+        "svm:text"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:full",
+        "svm:text_runtime"
+      ],
+      "different": 5
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:full",
+        "tree:full"
+      ],
+      "different": 16
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:runtime",
+        "svm:text"
+      ],
+      "different": 15
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:runtime",
+        "svm:text_runtime"
+      ],
+      "different": 10
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:runtime",
+        "tree:full"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:text",
+        "svm:text_runtime"
+      ],
+      "different": 9
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:text",
+        "tree:full"
+      ],
+      "different": 6
+    },
+    {
+      "seed": 71,
+      "models": [
+        "svm:text_runtime",
+        "tree:full"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 17,
+      "models": [
+        "forest:full",
+        "majority:text"
+      ],
+      "different": 4
+    },
+    {
+      "seed": 17,
+      "models": [
+        "forest:full",
+        "svm:full"
+      ],
+      "different": 17
+    },
+    {
+      "seed": 17,
+      "models": [
+        "forest:full",
+        "svm:runtime"
+      ],
+      "different": 7
+    },
+    {
+      "seed": 17,
+      "models": [
+        "forest:full",
+        "svm:text"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 17,
+      "models": [
+        "forest:full",
+        "svm:text_runtime"
+      ],
+      "different": 15
+    },
+    {
+      "seed": 17,
+      "models": [
+        "forest:full",
+        "tree:full"
+      ],
+      "different": 5
+    },
+    {
+      "seed": 17,
+      "models": [
+        "majority:text",
+        "svm:full"
+      ],
+      "different": 20
+    },
+    {
+      "seed": 17,
+      "models": [
+        "majority:text",
+        "svm:runtime"
+      ],
+      "different": 10
+    },
+    {
+      "seed": 17,
+      "models": [
+        "majority:text",
+        "svm:text"
+      ],
+      "different": 16
+    },
+    {
+      "seed": 17,
+      "models": [
+        "majority:text",
+        "svm:text_runtime"
+      ],
+      "different": 18
+    },
+    {
+      "seed": 17,
+      "models": [
+        "majority:text",
+        "tree:full"
+      ],
+      "different": 8
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:full",
+        "svm:runtime"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:full",
+        "svm:text"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:full",
+        "svm:text_runtime"
+      ],
+      "different": 7
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:full",
+        "tree:full"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:runtime",
+        "svm:text"
+      ],
+      "different": 16
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:runtime",
+        "svm:text_runtime"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:runtime",
+        "tree:full"
+      ],
+      "different": 6
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:text",
+        "svm:text_runtime"
+      ],
+      "different": 11
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:text",
+        "tree:full"
+      ],
+      "different": 16
+    },
+    {
+      "seed": 17,
+      "models": [
+        "svm:text_runtime",
+        "tree:full"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 103,
+      "models": [
+        "forest:full",
+        "majority:text"
+      ],
+      "different": 8
+    },
+    {
+      "seed": 103,
+      "models": [
+        "forest:full",
+        "svm:full"
+      ],
+      "different": 10
+    },
+    {
+      "seed": 103,
+      "models": [
+        "forest:full",
+        "svm:runtime"
+      ],
+      "different": 11
+    },
+    {
+      "seed": 103,
+      "models": [
+        "forest:full",
+        "svm:text"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 103,
+      "models": [
+        "forest:full",
+        "svm:text_runtime"
+      ],
+      "different": 11
+    },
+    {
+      "seed": 103,
+      "models": [
+        "forest:full",
+        "tree:full"
+      ],
+      "different": 6
+    },
+    {
+      "seed": 103,
+      "models": [
+        "majority:text",
+        "svm:full"
+      ],
+      "different": 16
+    },
+    {
+      "seed": 103,
+      "models": [
+        "majority:text",
+        "svm:runtime"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 103,
+      "models": [
+        "majority:text",
+        "svm:text"
+      ],
+      "different": 18
+    },
+    {
+      "seed": 103,
+      "models": [
+        "majority:text",
+        "svm:text_runtime"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 103,
+      "models": [
+        "majority:text",
+        "tree:full"
+      ],
+      "different": 10
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:full",
+        "svm:runtime"
+      ],
+      "different": 10
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:full",
+        "svm:text"
+      ],
+      "different": 12
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:full",
+        "svm:text_runtime"
+      ],
+      "different": 9
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:full",
+        "tree:full"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:runtime",
+        "svm:text"
+      ],
+      "different": 13
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:runtime",
+        "svm:text_runtime"
+      ],
+      "different": 3
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:runtime",
+        "tree:full"
+      ],
+      "different": 14
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:text",
+        "svm:text_runtime"
+      ],
+      "different": 13
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:text",
+        "tree:full"
+      ],
+      "different": 9
+    },
+    {
+      "seed": 103,
+      "models": [
+        "svm:text_runtime",
+        "tree:full"
+      ],
+      "different": 14
+    }
+  ]
+}

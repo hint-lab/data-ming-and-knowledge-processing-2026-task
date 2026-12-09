@@ -1,0 +1,7442 @@
+[
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 1,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 3,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 4,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 5,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 6,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 8,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 14,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 18,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 19,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 24,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 25,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 28,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 29,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 30,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 33,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 34,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 37,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 43,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 44,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 45,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 46,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 49,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 50,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 51,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 53,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 54,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 64,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 65,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 68,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 72,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 75,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 78,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 81,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 84,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 86,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 89,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 91,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 95,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 96,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 99,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 101,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 107,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 110,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 111,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 113,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 114,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 115,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 116,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 119,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 120,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 121,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 123,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 125,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 128,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 136,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 137,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 138,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 139,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 140,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 141,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 143,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 150,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 1,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 3,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 4,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 5,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 6,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 8,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 14,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 18,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 19,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 24,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 25,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 28,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 29,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 30,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 33,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 34,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 37,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 43,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 44,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 45,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 46,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 49,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 50,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 51,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 53,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 54,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 64,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 65,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 68,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 72,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 75,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 78,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 81,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 84,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 86,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 89,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 91,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 95,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 96,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 99,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 101,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 107,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 110,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 111,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 113,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 114,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 115,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 116,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 119,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 120,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 121,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 123,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "ai_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 125,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 128,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 136,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 137,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 138,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 139,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "database_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 140,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 141,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 143,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 150,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 10,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 11,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 12,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 15,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 16,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 17,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 20,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 22,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 26,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 27,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 31,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 36,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 38,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 40,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 41,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 47,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 48,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 55,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 56,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 58,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 59,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 60,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 61,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 62,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 63,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 66,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 69,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 70,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 71,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 73,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 74,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 76,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 79,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 80,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 82,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 83,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 85,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 88,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 92,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 93,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 94,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 97,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 98,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 100,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 102,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 104,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 106,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 108,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 109,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 112,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 117,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 118,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 126,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 127,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 131,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 133,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 135,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 142,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 144,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 145,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 146,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 148,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 10,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 11,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 12,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 15,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 16,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 17,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 20,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 22,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 26,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 27,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 31,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 36,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 38,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 40,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 41,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 47,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "ai_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 48,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 55,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 56,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 58,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 59,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 60,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 61,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 62,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 63,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 66,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 69,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 70,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 71,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 73,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 74,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 76,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 79,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 80,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 82,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 83,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 85,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 88,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 92,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 93,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 94,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 97,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 98,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 100,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 102,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 104,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 106,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 108,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 109,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 112,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 117,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 118,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 126,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 127,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 131,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 133,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "database_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 135,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 142,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 144,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 145,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 146,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 71,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 148,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 1,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 3,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 5,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 10,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 12,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 16,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 18,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 24,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 25,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 26,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 27,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 28,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 31,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 37,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 38,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 40,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 45,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 46,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 48,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 49,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 50,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 56,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 58,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 59,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 60,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 63,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 64,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 65,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 68,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 73,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 78,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 79,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 82,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 83,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 84,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 86,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 89,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 92,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 93,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 96,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 98,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 100,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 102,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 104,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 106,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 110,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 111,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 114,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 115,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 117,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 119,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 123,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 125,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 126,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 131,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 133,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 136,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 139,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 142,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 143,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 145,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 150,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 1,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 3,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 5,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 10,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 12,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 16,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 18,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 24,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 25,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 26,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 27,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 28,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 31,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 37,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 38,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 40,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 45,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 46,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 48,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 49,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 50,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 56,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 58,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 59,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 60,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 63,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 64,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 65,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 68,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 73,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 78,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 79,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 82,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 83,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 84,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 86,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 89,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 92,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 93,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 96,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 98,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 100,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 102,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 104,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 106,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 110,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 111,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 114,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 115,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 117,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 119,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 123,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 125,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 126,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 131,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 133,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "database_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 136,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 139,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 142,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 143,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 145,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 150,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 4,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 6,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 8,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 11,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 14,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 15,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 17,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 19,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 20,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 22,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 29,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 30,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 33,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 34,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 36,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 41,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 43,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 44,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 47,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 51,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 53,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 54,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 55,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 61,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 62,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 66,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 69,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 70,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 71,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 72,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 74,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 75,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 76,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 80,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 81,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 85,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 88,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 91,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 94,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 95,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 97,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 99,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 101,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 107,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 108,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 109,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 112,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 113,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 116,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 118,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 120,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 121,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 127,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 128,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 135,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 137,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 138,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 140,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 141,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 144,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 146,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 148,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 4,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 6,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 8,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 11,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 14,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 15,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 17,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 19,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 20,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 22,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 29,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 30,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 33,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 34,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 36,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 41,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 43,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 44,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 47,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "ai_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 51,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 53,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 54,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 55,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 61,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 62,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 66,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 69,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 70,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 71,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 72,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 74,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 75,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 76,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 80,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 81,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 85,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 88,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 91,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 94,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 95,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 97,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 99,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 101,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 107,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 108,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 109,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 112,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 113,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 116,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 118,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 120,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 121,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 127,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 128,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 135,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 137,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 138,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 140,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 141,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 144,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 146,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "software_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 148,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "database_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 3,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 4,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 5,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 10,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 15,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 16,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 17,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 27,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 31,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 36,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 37,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 40,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 41,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 44,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 45,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 46,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 50,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 53,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 56,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 59,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 62,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 63,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 64,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 65,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 68,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 75,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 78,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 79,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 83,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 86,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 88,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 93,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 95,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 99,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 101,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 104,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 107,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 108,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 109,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 110,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 111,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 112,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 113,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 114,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 115,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 116,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 117,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 121,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 123,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 126,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 127,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 128,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 135,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 136,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 137,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 138,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 139,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 140,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 142,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 144,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 145,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "majority:text",
+    "repository_id": 150,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 3,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 4,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 5,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 10,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 15,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 16,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 17,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 27,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 31,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 36,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 37,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 40,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "ai_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 41,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 44,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 45,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 46,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 50,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 53,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 56,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 59,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 62,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 63,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 64,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 65,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 68,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 75,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 78,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 79,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 83,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 86,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 88,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 93,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 95,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 99,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 101,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 104,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 107,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 108,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 109,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 110,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 111,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 112,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 113,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 114,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 115,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 116,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 117,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 121,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 123,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 126,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 127,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 128,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 135,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 136,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 137,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 138,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 139,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 140,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 142,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "database_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 144,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 145,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 1,
+    "model": "svm:text",
+    "repository_id": 150,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 1,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 6,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 8,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 11,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 12,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 14,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 18,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 19,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 20,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 22,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 24,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 25,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 26,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 28,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 29,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 30,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 33,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 34,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 38,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 43,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 47,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 48,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 49,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 51,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 54,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 55,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 58,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 60,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 61,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 66,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 69,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 70,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 71,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 72,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 73,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 74,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 76,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 80,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 81,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 82,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 84,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 85,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 89,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 91,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 92,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 94,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 96,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 97,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 98,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 100,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 102,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 106,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 118,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 119,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 120,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 125,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 131,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 133,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 141,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 143,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 146,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "majority:text",
+    "repository_id": 148,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 1,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 6,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 8,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 11,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 12,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 14,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 18,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 19,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 20,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 22,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 24,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "research_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 25,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 26,
+    "label_source": "ai_only",
+    "actual": "research_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 28,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 29,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 30,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 33,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "ai_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 34,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 38,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 43,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 47,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 48,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 49,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 51,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 54,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 55,
+    "label_source": "ai_only",
+    "actual": "ai_work",
+    "prediction": "research_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 58,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 60,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 61,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 66,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 69,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 70,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 71,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 72,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 73,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 74,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 76,
+    "label_source": "ai_only",
+    "actual": "resources",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 80,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 81,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 82,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 84,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 85,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 89,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "data_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 91,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 92,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 94,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 96,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 97,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 98,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 100,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 102,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 106,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 118,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 119,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 120,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 125,
+    "label_source": "ai_only",
+    "actual": "software_work",
+    "prediction": "software_work",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 131,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 133,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 141,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "unknown"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 143,
+    "label_source": "ai_only",
+    "actual": "data_work",
+    "prediction": "data_work",
+    "runtime_status": "observed"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 146,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "data_work",
+    "runtime_status": "no_runtime_declared"
+  },
+  {
+    "seed": 103,
+    "fold": 2,
+    "model": "svm:text",
+    "repository_id": 148,
+    "label_source": "ai_only",
+    "actual": "database_work",
+    "prediction": "resources",
+    "runtime_status": "observed"
+  }
+]

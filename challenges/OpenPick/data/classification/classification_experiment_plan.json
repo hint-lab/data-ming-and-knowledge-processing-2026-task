@@ -1,0 +1,32 @@
+{
+  "status": "planned_not_run",
+  "label_dataset_version": "classification-labels-1.0-20261128",
+  "feature_version": "final-1",
+  "random_seed": 71,
+  "partitions": {"human_reviewed": 25, "ai_only": 124},
+  "supervised_truth": {"source": "human_reviewed", "statuses": ["accepted", "edited"], "require_nonempty_target": true},
+  "excluded_features_and_targets": ["weak_search_domains", "kmeans_cluster", "cluster_distance", "repository_identifiers", "review_metadata", "AI_label_fields_as_features"],
+  "validation": {
+    "scheme": "2-fold grouped stratification when feasible",
+    "grouping": ["fork_lineage", "related_repository_family", "near_duplicate_content"],
+    "minimum_independent_positive_groups_per_scored_label": 2,
+    "minimum_independent_negative_groups_per_scored_multilabel_label": 2,
+    "require_scored_label_present_in_each_train_and_validation_fold": true,
+    "fallback": "Report predeclared eligible categories and coverage, or omit model scores when no valid grouped split exists.",
+    "preprocessing": "Rebuild vocabulary, IDF, selectors and transforms within each training fold.",
+    "tuning": "Fixed configurations; no tuning on validation folds."
+  },
+  "experiments": [
+    {"id": "human_primary", "target": "primary_purpose_parent", "models": ["training_fold_majority", "linear_svm_C_1", "decision_tree_depth_2_min_leaf_2", "random_forest_100_trees_depth_2_min_leaf_2"], "evaluation_labels": "human_only"},
+    {"id": "feature_blocks", "target": "primary_purpose_parent", "model": "linear_svm_C_1", "blocks": [["text"], ["runtime"], ["metadata"], ["text", "runtime"], ["text", "runtime", "metadata"]], "reuse_fixed_folds": true},
+    {"id": "human_multilabel", "targets_separately": ["secondary_purpose", "technical_domain"], "models": ["training_fold_prevalence_at_least_0.5", "one_vs_rest_linear_svm_C_1_decision_threshold_0"], "evaluation_labels": "human_only"},
+    {"id": "ai_weak_supervision", "target": "primary_purpose_parent", "model": "linear_svm_C_1_text_only", "conditions": ["human_only", "ai_only_train", "human_plus_ai_only_train"], "mixed_sample_weights": {"human": 1, "ai_only": 0.25}, "remove_ai_only_groups_overlapping_human_validation": true, "evaluation_labels": "same_human_folds_only"}
+  ],
+  "metrics": {
+    "single_label": ["support", "precision", "recall", "macro_f1", "balanced_accuracy", "confusion_matrix"],
+    "multi_label": ["label_support", "micro_f1", "macro_f1", "sample_jaccard"],
+    "report": ["fold_membership", "fold_out_predictions", "label_coverage", "errors", "runtime_observation_status", "training_counts_by_source"]
+  },
+  "generalization_claim": "Exploratory performance restricted to the selected reviewed subset. External evaluation requires an independent human-labeled dataset version.",
+  "training_started": false
+}

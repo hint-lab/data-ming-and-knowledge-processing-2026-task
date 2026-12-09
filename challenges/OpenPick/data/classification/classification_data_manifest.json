@@ -1,0 +1,162 @@
+{
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "classification_revision": "1.0-draft",
+  "project_count": 149,
+  "feature_version": "final-1",
+  "cluster_group": "all_euclidean_k-means++_4_text",
+  "cluster_seed": 71,
+  "cluster_parameters": {
+    "k": 4,
+    "random_state": 71,
+    "n_init": 3,
+    "blocks": [
+      "text"
+    ],
+    "geometry": "euclidean",
+    "init": "k-means++",
+    "scope": "all",
+    "max_iter": 300
+  },
+  "input_sha256": {
+    "data/features/final/382aee9c07494fd6896782bdd417daa9/project_index.csv": "524e2428f3c661bc7201db807724c576cade325205c7b28e9c16a25cf79e4ce9",
+    "data/features/final/382aee9c07494fd6896782bdd417daa9/feature_manifest.json": "a797ecf4bc99041ed26d45042ae2f6adc78b9957d7663b25fa8205d445284881",
+    "data/features/final/382aee9c07494fd6896782bdd417daa9/weak_labels.json": "80f3be6a4893cd5c492c2035fe68704199bada457b3e4fc385ae1e05abb1c6cf",
+    "data/features/final/382aee9c07494fd6896782bdd417daa9/coverage.json": "aba1bef5ba39700eec20aac0c3f407649f500831417604187856988a7098e79f",
+    "data/features/final/382aee9c07494fd6896782bdd417daa9/runtime_provenance.json": "76451958748b26712b638b6bb87dcc04d3a9b3e2b56516a36dfe59a3a7e082b2",
+    "data/features/final/382aee9c07494fd6896782bdd417daa9/columns.json": "0a78b71824efb40634fc001aff6e7e0d59ac55106c2eac1a8affd7e94cadf437",
+    "data/features/final/382aee9c07494fd6896782bdd417daa9/screened_text.npz": "3e291cb56f873daf7a3ef58c7bafb80605f7d7ebecc580a11d4ffc729b643a91",
+    "data/experiments/kmeans/20261127T170332Z-7af4a431/cluster_assignments.csv": "27481c46ca25e78cec6e04aec529c4fe2542d0be663554f174513461ff7efb74",
+    "data/experiments/kmeans/20261127T170332Z-7af4a431/experiment_manifest.json": "03c291dd2f00ade0d23fcdbd6c6b3a435e3d93de61f6c57335644ff9d535c4bb",
+    "data/experiments/kmeans/20261127T170332Z-7af4a431/models/all_euclidean_k-means++_4_text_71.json": "1dc464eda8be9b79c161f90c35d9226b1f56f3801872e1862c98357ac7a4448c",
+    "data/experiments/kmeans/manual_review/manual_review_results.json": "20b71d1299d49d4a88d77ff7bae19b859a317dc15fb625d7a2be0a307b0a64b7"
+  },
+  "join": "repository_id; full_name checked; feature rows aligned by row_index",
+  "filters": {
+    "projects": "all fixed feature index rows",
+    "text": "up to 8 nonzero screened TF-IDF terms, descending weight, lexical tie-break",
+    "runtime": "all observed normalized packages from final-1 runtime_provenance; no inference from missing scans",
+    "weak": "archived search domain labels only"
+  },
+  "counts": {
+    "primary": {
+      "analysis": 14,
+      "quality": 4,
+      "viz": 23,
+      "dev": 1,
+      "education": 24,
+      "ml": 9,
+      "recovery": 1,
+      "sql": 9,
+      "monitoring": 4,
+      "research": 5,
+      "agent_support": 2,
+      "enduser": 8,
+      "nlp": 3,
+      "webdev": 26,
+      "dialogue": 2,
+      "security": 3,
+      "rag": 1,
+      "storage": 4,
+      "pipelines": 1,
+      "agent_run": 1,
+      "dataset": 4
+    },
+    "secondary": {
+      "rag": 3,
+      "sql": 6,
+      "viz": 11,
+      "analysis": 22,
+      "ml": 22,
+      "agent_support": 5,
+      "agent_run": 1,
+      "quality": 3,
+      "webdev": 2,
+      "pipelines": 1
+    },
+    "domains": {
+      "data": 37,
+      "rag": 4,
+      "db": 19,
+      "viz": 34,
+      "eng": 11,
+      "ops": 5,
+      "ml": 31,
+      "research": 11,
+      "agent": 9,
+      "nlp": 6,
+      "web": 29,
+      "security": 4
+    },
+    "types": {
+      "L": 34,
+      "A": 22,
+      "R": 27,
+      "T": 19,
+      "F": 29,
+      "S": 5,
+      "G": 1,
+      "M": 1,
+      "P": 7,
+      "D": 4
+    },
+    "evidence": {
+      "confirmed": 124,
+      "partially_supported": 25,
+      "unconfirmed": 0
+    },
+    "runtime_status": {
+      "observed": 81,
+      "unknown": 65,
+      "no_runtime_declared": 3
+    },
+    "weak_domains": {
+      "Data Analysis": 30,
+      "Database": 30,
+      "Machine Learning": 30,
+      "Data Visualization": 30,
+      "Web Framework": 30
+    },
+    "clusters": {
+      "2": 47,
+      "3": 39,
+      "0": 32,
+      "1": 31
+    },
+    "review": {
+      "pending": 149
+    }
+  },
+  "low_confidence_ids": [
+    2,
+    7,
+    9,
+    13,
+    21,
+    23,
+    32,
+    35,
+    39,
+    42,
+    52,
+    57,
+    67,
+    77,
+    87,
+    90,
+    103,
+    105,
+    122,
+    124,
+    130,
+    132,
+    134,
+    147,
+    149
+  ],
+  "artifact_sha256": {
+    "label_taxonomy.json": "2b4ff87a979efe09dfb94b4fab761259e3687e8c409acd5f8a17b2122a0ea7fd",
+    "labeling_candidates.csv": "95f2633b91d9af25bdb256509f7f0371ad9c074c5704f8a87ecca4195dea9154",
+    "labeling_guidelines.json": "7c90684f09038a77e1af5592ac9e2afefd2fa612f3f62c753296a100a8a77eb2",
+    "review.html": "1340ac68cd6276cbabfcc01dbcd195df4d66cb4fbf00a4043207abf6f5f7d080"
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "classification_revision": "1.0-draft",
+  "candidate_sha256": "95f2633b91d9af25bdb256509f7f0371ad9c074c5704f8a87ecca4195dea9154",
+  "reviews": [
+    {
+      "repository_id": 2,
+      "full_name": "sinaptik-ai/pandas-ai",
+      "human_review_status": "accepted",
+      "human_primary_label": "analysis",
+      "human_secondary_labels": [
+        "rag",
+        "sql"
+      ],
+      "human_technical_domains": [
+        "data",
+        "rag",
+        "db"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:11.012Z"
+    },
+    {
+      "repository_id": 7,
+      "full_name": "ujjwalkarn/DataSciencePython",
+      "human_review_status": "accepted",
+      "human_primary_label": "education",
+      "human_secondary_labels": [
+        "analysis",
+        "ml"
+      ],
+      "human_technical_domains": [
+        "data",
+        "ml"
+      ],
+      "human_project_type": "R",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:12.700Z"
+    },
+    {
+      "repository_id": 9,
+      "full_name": "rasbt/mlxtend",
+      "human_review_status": "accepted",
+      "human_primary_label": "ml",
+      "human_secondary_labels": [
+        "analysis"
+      ],
+      "human_technical_domains": [
+        "ml",
+        "data"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:25:51.992Z"
+    },
+    {
+      "repository_id": 13,
+      "full_name": "secretflow/secretflow",
+      "human_review_status": "accepted",
+      "human_primary_label": "analysis",
+      "human_secondary_labels": [
+        "ml"
+      ],
+      "human_technical_domains": [
+        "data",
+        "ml"
+      ],
+      "human_project_type": "F",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:04.879Z"
+    },
+    {
+      "repository_id": 21,
+      "full_name": "nfstream/nfstream",
+      "human_review_status": "accepted",
+      "human_primary_label": "analysis",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "data"
+      ],
+      "human_project_type": "F",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:11.201Z"
+    },
+    {
+      "repository_id": 23,
+      "full_name": "alpacahq/alpaca-mcp-server",
+      "human_review_status": "accepted",
+      "human_primary_label": "agent_support",
+      "human_secondary_labels": [
+        "analysis"
+      ],
+      "human_technical_domains": [
+        "agent",
+        "data"
+      ],
+      "human_project_type": "T",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:06.543Z"
+    },
+    {
+      "repository_id": 32,
+      "full_name": "fighting41love/funNLP",
+      "human_review_status": "accepted",
+      "human_primary_label": "nlp",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "nlp"
+      ],
+      "human_project_type": "R",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:11.373Z"
+    },
+    {
+      "repository_id": 35,
+      "full_name": "gradio-app/gradio",
+      "human_review_status": "accepted",
+      "human_primary_label": "webdev",
+      "human_secondary_labels": [
+        "ml"
+      ],
+      "human_technical_domains": [
+        "web",
+        "ml"
+      ],
+      "human_project_type": "F",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:11.545Z"
+    },
+    {
+      "repository_id": 39,
+      "full_name": "onnx/onnx",
+      "human_review_status": "accepted",
+      "human_primary_label": "ml",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "ml"
+      ],
+      "human_project_type": "R",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:11.695Z"
+    },
+    {
+      "repository_id": 42,
+      "full_name": "ddbourgin/numpy-ml",
+      "human_review_status": "accepted",
+      "human_primary_label": "education",
+      "human_secondary_labels": [
+        "ml"
+      ],
+      "human_technical_domains": [
+        "ml"
+      ],
+      "human_project_type": "R",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:12.843Z"
+    },
+    {
+      "repository_id": 52,
+      "full_name": "databrickslabs/dolly",
+      "human_review_status": "accepted",
+      "human_primary_label": "ml",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "ml"
+      ],
+      "human_project_type": "M",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:11.853Z"
+    },
+    {
+      "repository_id": 57,
+      "full_name": "clips/pattern",
+      "human_review_status": "accepted",
+      "human_primary_label": "nlp",
+      "human_secondary_labels": [
+        "analysis",
+        "ml",
+        "viz"
+      ],
+      "human_technical_domains": [
+        "nlp",
+        "data",
+        "ml",
+        "viz"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:06.978Z"
+    },
+    {
+      "repository_id": 67,
+      "full_name": "holoviz/holoviews",
+      "human_review_status": "accepted",
+      "human_primary_label": "viz",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "viz"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:32.081Z"
+    },
+    {
+      "repository_id": 77,
+      "full_name": "PlotSenseAICommunity/PlotSense",
+      "human_review_status": "accepted",
+      "human_primary_label": "viz",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "viz"
+      ],
+      "human_project_type": "A",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:12.017Z"
+    },
+    {
+      "repository_id": 87,
+      "full_name": "charlesdedampierre/BunkaTopics",
+      "human_review_status": "accepted",
+      "human_primary_label": "nlp",
+      "human_secondary_labels": [
+        "quality",
+        "viz"
+      ],
+      "human_technical_domains": [
+        "nlp",
+        "eng",
+        "viz"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:07.811Z"
+    },
+    {
+      "repository_id": 90,
+      "full_name": "spacetelescope/jdaviz",
+      "human_review_status": "accepted",
+      "human_primary_label": "viz",
+      "human_secondary_labels": [
+        "analysis"
+      ],
+      "human_technical_domains": [
+        "viz",
+        "data",
+        "research"
+      ],
+      "human_project_type": "T",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:09.018Z"
+    },
+    {
+      "repository_id": 103,
+      "full_name": "tschellenbach/Django-facebook",
+      "human_review_status": "accepted",
+      "human_primary_label": "webdev",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "web"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:12.176Z"
+    },
+    {
+      "repository_id": 105,
+      "full_name": "arrobalytics/django-ledger",
+      "human_review_status": "accepted",
+      "human_primary_label": "enduser",
+      "human_secondary_labels": [
+        "analysis"
+      ],
+      "human_technical_domains": [
+        "data"
+      ],
+      "human_project_type": "A",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:12.313Z"
+    },
+    {
+      "repository_id": 122,
+      "full_name": "pathwaycom/serviette",
+      "human_review_status": "accepted",
+      "human_primary_label": "rag",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "rag"
+      ],
+      "human_project_type": "A",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:12.452Z"
+    },
+    {
+      "repository_id": 124,
+      "full_name": "volcengine/OpenViking",
+      "human_review_status": "accepted",
+      "human_primary_label": "storage",
+      "human_secondary_labels": [
+        "rag",
+        "agent_support"
+      ],
+      "human_technical_domains": [
+        "db",
+        "rag",
+        "agent"
+      ],
+      "human_project_type": "P",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:10.225Z"
+    },
+    {
+      "repository_id": 130,
+      "full_name": "vanna-ai/vanna",
+      "human_review_status": "accepted",
+      "human_primary_label": "sql",
+      "human_secondary_labels": [
+        "rag"
+      ],
+      "human_technical_domains": [
+        "db",
+        "rag"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:10.383Z"
+    },
+    {
+      "repository_id": 132,
+      "full_name": "eosphoros-ai/DB-GPT",
+      "human_review_status": "accepted",
+      "human_primary_label": "agent_run",
+      "human_secondary_labels": [
+        "sql"
+      ],
+      "human_technical_domains": [
+        "agent",
+        "db"
+      ],
+      "human_project_type": "P",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:10.532Z"
+    },
+    {
+      "repository_id": 134,
+      "full_name": "geldata/gel",
+      "human_review_status": "accepted",
+      "human_primary_label": "storage",
+      "human_secondary_labels": [
+        "sql"
+      ],
+      "human_technical_domains": [
+        "db"
+      ],
+      "human_project_type": "P",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:12.580Z"
+    },
+    {
+      "repository_id": 147,
+      "full_name": "ibis-project/ibis",
+      "human_review_status": "accepted",
+      "human_primary_label": "analysis",
+      "human_secondary_labels": [],
+      "human_technical_domains": [
+        "data",
+        "db"
+      ],
+      "human_project_type": "L",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:10.689Z"
+    },
+    {
+      "repository_id": 149,
+      "full_name": "baserow/baserow",
+      "human_review_status": "accepted",
+      "human_primary_label": "storage",
+      "human_secondary_labels": [
+        "pipelines",
+        "webdev"
+      ],
+      "human_technical_domains": [
+        "db",
+        "eng",
+        "web"
+      ],
+      "human_project_type": "P",
+      "human_evidence_level": "partially_supported",
+      "human_comment": "",
+      "human_reviewer": "alina",
+      "human_reviewed_at": "2026-11-28T11:26:10.855Z"
+    }
+  ]
+}

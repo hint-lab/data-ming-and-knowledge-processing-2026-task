@@ -1,0 +1,414 @@
+{
+  "version": "1.0-draft",
+  "purpose_tree": {
+    "data_work": [
+      "analysis",
+      "viz",
+      "quality",
+      "pipelines",
+      "recovery",
+      "dataset"
+    ],
+    "ai_work": [
+      "ml",
+      "nlp",
+      "dialogue",
+      "rag",
+      "agent_run",
+      "agent_support"
+    ],
+    "research_work": [
+      "research"
+    ],
+    "database_work": [
+      "storage",
+      "sql"
+    ],
+    "software_work": [
+      "webdev",
+      "enduser",
+      "monitoring",
+      "dev",
+      "security"
+    ],
+    "resources": [
+      "education"
+    ]
+  },
+  "purpose_labels": [
+    {
+      "id": "analysis",
+      "name": "数据分析",
+      "definition": "探索、统计、聚合或解释数据",
+      "boundary": "图形交付为主用 viz",
+      "positive": "pandas",
+      "negative": "seaborn"
+    },
+    {
+      "id": "viz",
+      "name": "数据可视化",
+      "definition": "生成或交互展示图表、地图及科学图像",
+      "boundary": "业务监控主用途用 monitoring",
+      "positive": "seaborn",
+      "negative": "pandas"
+    },
+    {
+      "id": "quality",
+      "name": "数据质量与准备",
+      "definition": "画像、标注、增强、清洗或标签纠错",
+      "boundary": "通用跨系统搬运用 pipelines",
+      "positive": "cleanlab",
+      "negative": "airbyte"
+    },
+    {
+      "id": "pipelines",
+      "name": "数据集成与自动化",
+      "definition": "跨数据源搬运、同步或配置数据流程",
+      "boundary": "查询客户端用 sql",
+      "positive": "airbyte",
+      "negative": "pgcli"
+    },
+    {
+      "id": "recovery",
+      "name": "数据恢复与导出",
+      "definition": "解密恢复应用数据或导出应用档案",
+      "boundary": "通用跨系统同步用 pipelines",
+      "positive": "WeChatDataAnalysis",
+      "negative": "airbyte"
+    },
+    {
+      "id": "dataset",
+      "name": "数据资源发布",
+      "definition": "提供可下载数据、字典或基准集",
+      "boundary": "可执行数据库引擎用 storage",
+      "positive": "Fashion-MNIST",
+      "negative": "TinyDB"
+    },
+    {
+      "id": "ml",
+      "name": "模型开发与工程",
+      "definition": "实现、训练、调优、编译或转换模型及模型标准",
+      "boundary": "模型仅作为应用技术时按用户目标编码",
+      "positive": "scikit-learn",
+      "negative": "LifeReloaded"
+    },
+    {
+      "id": "nlp",
+      "name": "文本处理",
+      "definition": "抽取、清理或分析自然语言文本",
+      "boundary": "对话系统的交付用 dialogue",
+      "positive": "funNLP",
+      "negative": "ChatterBot"
+    },
+    {
+      "id": "dialogue",
+      "name": "对话系统开发",
+      "definition": "开发或构建对话机器人与语音助手",
+      "boundary": "多步任务执行有证据时可加 agent_run",
+      "positive": "Rasa",
+      "negative": "vanna 的查库核心功能"
+    },
+    {
+      "id": "rag",
+      "name": "知识检索与问答",
+      "definition": "基于资料检索、检索增强回答或向量检索",
+      "boundary": "普通数据库客户端用 sql",
+      "positive": "serviette",
+      "negative": "pgcli"
+    },
+    {
+      "id": "agent_run",
+      "name": "Agent 任务执行",
+      "definition": "编排代理或运行可分解的多步任务",
+      "boundary": "技能包、MCP 服务用 agent_support",
+      "positive": "DATAGEN",
+      "negative": "anbeime/skill"
+    },
+    {
+      "id": "agent_support",
+      "name": "Agent 能力扩展",
+      "definition": "提供技能、工具端点或可安装能力",
+      "boundary": "执行端到端任务的代理用 agent_run",
+      "positive": "alpaca-mcp-server",
+      "negative": "scikit-learn"
+    },
+    {
+      "id": "research",
+      "name": "科研工作流",
+      "definition": "支持研究问题、研究设计、证据综合、定性编码或研究报告等科研任务",
+      "boundary": "科学图表库在图形交付为主时用 viz",
+      "positive": "scientific-agent-skills",
+      "negative": "seaborn"
+    },
+    {
+      "id": "storage",
+      "name": "数据存储与管理",
+      "definition": "提供数据库引擎、可管理数据记录的平台或上下文存储",
+      "boundary": "发布静态数据用 dataset",
+      "positive": "TinyDB",
+      "negative": "ECDICT"
+    },
+    {
+      "id": "sql",
+      "name": "数据库访问与查询",
+      "definition": "提供查询、SQL 生成、ORM、数据库驱动或交互客户端",
+      "boundary": "数据库只是后端时按应用用途编码",
+      "positive": "SQLAlchemy",
+      "negative": "Mealie"
+    },
+    {
+      "id": "webdev",
+      "name": "Web 开发",
+      "definition": "构建 Web 界面、服务、API 或可复用 Web 组件",
+      "boundary": "使用 Web 界面的成品按业务用途标注",
+      "positive": "Django",
+      "negative": "django-lms"
+    },
+    {
+      "id": "enduser",
+      "name": "专用终端应用",
+      "definition": "交付具体业务或个人任务如记账、课程管理、搜索、游戏、媒体整理",
+      "boundary": "有更具体的分析、监控等用途时优先使用该用途",
+      "positive": "Mealie",
+      "negative": "Django"
+    },
+    {
+      "id": "monitoring",
+      "name": "监控与告警",
+      "definition": "持续观察运行状态、用量或事件并可汇报和告警",
+      "boundary": "静态可视化用 viz",
+      "positive": "Nutify",
+      "negative": "seaborn"
+    },
+    {
+      "id": "dev",
+      "name": "通用开发辅助",
+      "definition": "搭建通用开发环境或辅助不限于 Web 的开发活动",
+      "boundary": "Web 专项工具用 webdev",
+      "positive": "dev-setup",
+      "negative": "Django"
+    },
+    {
+      "id": "security",
+      "name": "安全工具",
+      "definition": "执行安全检测、访问管控或安全测试",
+      "boundary": "服务带认证仅属实现特征",
+      "positive": "JumpServer",
+      "negative": "Gel"
+    },
+    {
+      "id": "education",
+      "name": "学习与参考",
+      "definition": "提供课程、示例、指南、书籍或资源索引",
+      "boundary": "以生产能力交付的软件按功能编码",
+      "positive": "mlcourse.ai",
+      "negative": "scikit-learn"
+    }
+  ],
+  "technical_domains": [
+    {
+      "id": "ml",
+      "name": "机器学习",
+      "definition": "模型、训练、评估或机器学习专用工作",
+      "boundary": "仅调用模型不自动赋予",
+      "positive": "scikit-learn",
+      "negative": "LifeReloaded"
+    },
+    {
+      "id": "data",
+      "name": "数据分析",
+      "definition": "统计、探索、画像或解释数据",
+      "boundary": "只显示图表不自动赋予",
+      "positive": "pandas",
+      "negative": "mplfinance"
+    },
+    {
+      "id": "viz",
+      "name": "数据可视化",
+      "definition": "可视表达、绘图和交互呈现",
+      "boundary": "普通网页展示排除",
+      "positive": "seaborn",
+      "negative": "Django"
+    },
+    {
+      "id": "db",
+      "name": "数据库与 SQL",
+      "definition": "存储系统、查询、数据访问或数据库建模",
+      "boundary": "保存文件或使用数据库后端排除",
+      "positive": "pgcli",
+      "negative": "Mealie"
+    },
+    {
+      "id": "web",
+      "name": "Web 开发",
+      "definition": "开发 Web 服务、组件、界面及 API",
+      "boundary": "以网页形式交付不自动赋予",
+      "positive": "Django",
+      "negative": "Nutify"
+    },
+    {
+      "id": "agent",
+      "name": "AI Agent",
+      "definition": "代理多步执行、工具协议、记忆或技能生态",
+      "boundary": "AI 助手措辞不足以单独判定",
+      "positive": "DATAGEN",
+      "negative": "Dolly"
+    },
+    {
+      "id": "nlp",
+      "name": "自然语言处理",
+      "definition": "加工或理解文本与对话",
+      "boundary": "输入文字但核心非语言处理时排除",
+      "positive": "funNLP",
+      "negative": "pandas"
+    },
+    {
+      "id": "rag",
+      "name": "知识检索与 RAG",
+      "definition": "检索、索引或检索增强生成",
+      "boundary": "普通数据查询排除",
+      "positive": "serviette",
+      "negative": "pgcli"
+    },
+    {
+      "id": "research",
+      "name": "科研",
+      "definition": "研究过程或特定科学研究场景",
+      "boundary": "通用统计函数排除",
+      "positive": "QualCoder",
+      "negative": "pandas"
+    },
+    {
+      "id": "eng",
+      "name": "数据工程",
+      "definition": "数据准备、质量保障、治理与搬运",
+      "boundary": "静态数据集不自动赋予",
+      "positive": "Airbyte",
+      "negative": "Fashion-MNIST"
+    },
+    {
+      "id": "security",
+      "name": "安全",
+      "definition": "安全检测、访问治理等",
+      "boundary": "普通应用认证排除",
+      "positive": "JumpServer",
+      "negative": "Mealie"
+    },
+    {
+      "id": "ops",
+      "name": "开发与运维",
+      "definition": "开发环境、运行监测及运维工具链",
+      "boundary": "有 GUI 不构成运维",
+      "positive": "Nutify",
+      "negative": "seaborn"
+    }
+  ],
+  "project_types": [
+    {
+      "id": "F",
+      "name": "Framework",
+      "definition": "提供应用结构、生命周期或扩展点",
+      "boundary": "可独立调用的局部能力用 L",
+      "positive": "Django",
+      "negative": "webargs"
+    },
+    {
+      "id": "L",
+      "name": "Library",
+      "definition": "供其他代码导入的可复用 API",
+      "boundary": "主要作为独立操作实用程序时用 T",
+      "positive": "pandas",
+      "negative": "pgcli"
+    },
+    {
+      "id": "T",
+      "name": "Tool",
+      "definition": "执行聚焦任务的 CLI、插件或服务端点",
+      "boundary": "完整终端工作流用 A",
+      "positive": "pgcli",
+      "negative": "Mealie"
+    },
+    {
+      "id": "A",
+      "name": "Application",
+      "definition": "面向终端使用者的完整应用",
+      "boundary": "可构建或治理多种工作流的环境用 P",
+      "positive": "Mealie",
+      "negative": "Django"
+    },
+    {
+      "id": "P",
+      "name": "Platform",
+      "definition": "集成管理、运行或组合多种能力的环境",
+      "boundary": "单项客户端用 T",
+      "positive": "Baserow",
+      "negative": "pgcli"
+    },
+    {
+      "id": "G",
+      "name": "Agent",
+      "definition": "运行时作为多步任务代理或代理团队",
+      "boundary": "提供技能或代理基础设施时用 S 或 P",
+      "positive": "DATAGEN",
+      "negative": "anbeime/skill"
+    },
+    {
+      "id": "S",
+      "name": "Skill package",
+      "definition": "可安装的 Agent 技能或技能集合",
+      "boundary": "外部协议工具端点用 T",
+      "positive": "scientific-agent-skills",
+      "negative": "alpaca-mcp-server"
+    },
+    {
+      "id": "R",
+      "name": "Reference",
+      "definition": "课程、文档、标准、示例或索引",
+      "boundary": "可作为数据输入的发布物用 D",
+      "positive": "DDIA",
+      "negative": "Fashion-MNIST"
+    },
+    {
+      "id": "D",
+      "name": "Dataset",
+      "definition": "主要交付结构化数据或基准集",
+      "boundary": "提供存储执行能力用 L 或 P",
+      "positive": "Fashion-MNIST",
+      "negative": "TinyDB"
+    },
+    {
+      "id": "M",
+      "name": "Model",
+      "definition": "主要交付可使用的模型",
+      "boundary": "建模框架用 F",
+      "positive": "Dolly",
+      "negative": "Transformers"
+    }
+  ],
+  "evidence_levels": [
+    {
+      "id": "confirmed",
+      "name": "证据明确",
+      "definition": "本地证据明确支持所提用途及主要字段",
+      "boundary": "只描述一项功能而其他字段仍有显著歧义时降级",
+      "positive": "pandas",
+      "negative": "DB-GPT 的简短介绍"
+    },
+    {
+      "id": "partially_supported",
+      "name": "部分支持",
+      "definition": "用途或交付形态有线索但存在可定位的歧义",
+      "boundary": "描述和现有上下文都不足以提出特定用途时用 unconfirmed",
+      "positive": "vanna 的交付形态",
+      "negative": "pandas 的分析用途"
+    },
+    {
+      "id": "unconfirmed",
+      "name": "信息不足",
+      "definition": "无法给出有依据的具体判断",
+      "boundary": "已有可定位的用途线索时可用 partially_supported",
+      "positive": "仅写 My project 且名称和其他证据无信息的假设项目",
+      "negative": "明确写明 SQL IDE 的 Harlequin"
+    }
+  ]
+}

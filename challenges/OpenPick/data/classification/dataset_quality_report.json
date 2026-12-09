@@ -1,0 +1,339 @@
+{
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "label_dataset_version": "classification-labels-1.0-20261128",
+  "parent_revision": "1.0-draft",
+  "counts": {
+    "total": 149,
+    "human_reviewed": 25,
+    "ai_only": 124
+  },
+  "hashes": {
+    "verified_labels.csv": "8ae64f630575b4487145199916ec5205cc33a9e8468ea2de8f65b2da29013897",
+    "labeling_candidates.csv": "95f2633b91d9af25bdb256509f7f0371ad9c074c5704f8a87ecca4195dea9154",
+    "label_taxonomy.json": "2b4ff87a979efe09dfb94b4fab761259e3687e8c409acd5f8a17b2122a0ea7fd",
+    "labeling_guidelines.json": "7c90684f09038a77e1af5592ac9e2afefd2fa612f3f62c753296a100a8a77eb2",
+    "OPENPICK_V4_CLASSIFICATION_LABEL_DESIGN.md": "6cfb2bff16956cbd66d229cceb738f443fd8708db91de3ef576659404f224d7a",
+    "data/classification/archive/classification-labels-1.0-20261128/classification_human_reviews.json": "11ebdfa3604ae4919d634f921d3aea60fd23ebf8f9cca556082d1cb31858ce0f"
+  },
+  "human_review_ids": [
+    2,
+    7,
+    9,
+    13,
+    21,
+    23,
+    32,
+    35,
+    39,
+    42,
+    52,
+    57,
+    67,
+    77,
+    87,
+    90,
+    103,
+    105,
+    122,
+    124,
+    130,
+    132,
+    134,
+    147,
+    149
+  ],
+  "status_counts": {
+    "accepted": 25
+  },
+  "human_distributions": {
+    "human_primary_label": {
+      "analysis": 4,
+      "viz": 3,
+      "quality": 0,
+      "pipelines": 0,
+      "recovery": 0,
+      "dataset": 0,
+      "ml": 3,
+      "nlp": 3,
+      "dialogue": 0,
+      "rag": 1,
+      "agent_run": 1,
+      "agent_support": 1,
+      "research": 0,
+      "storage": 3,
+      "sql": 1,
+      "webdev": 2,
+      "enduser": 1,
+      "monitoring": 0,
+      "dev": 0,
+      "security": 0,
+      "education": 2
+    },
+    "human_secondary_labels": {
+      "analysis": 6,
+      "viz": 2,
+      "quality": 1,
+      "pipelines": 1,
+      "recovery": 0,
+      "dataset": 0,
+      "ml": 5,
+      "nlp": 0,
+      "dialogue": 0,
+      "rag": 3,
+      "agent_run": 0,
+      "agent_support": 1,
+      "research": 0,
+      "storage": 0,
+      "sql": 3,
+      "webdev": 1,
+      "enduser": 0,
+      "monitoring": 0,
+      "dev": 0,
+      "security": 0,
+      "education": 0
+    },
+    "human_technical_domains": {
+      "ml": 8,
+      "data": 10,
+      "viz": 5,
+      "db": 7,
+      "web": 3,
+      "agent": 3,
+      "nlp": 3,
+      "rag": 4,
+      "research": 1,
+      "eng": 2,
+      "security": 0,
+      "ops": 0
+    },
+    "human_project_type": {
+      "F": 3,
+      "L": 8,
+      "T": 2,
+      "A": 3,
+      "P": 4,
+      "G": 0,
+      "S": 0,
+      "R": 4,
+      "D": 0,
+      "M": 1
+    },
+    "human_evidence_level": {
+      "confirmed": 0,
+      "partially_supported": 25,
+      "unconfirmed": 0
+    }
+  },
+  "parent_primary_counts": {
+    "data_work": 7,
+    "resources": 2,
+    "ai_work": 9,
+    "software_work": 3,
+    "database_work": 4
+  },
+  "singleton_primary": [
+    "rag",
+    "agent_run",
+    "agent_support",
+    "sql",
+    "enduser"
+  ],
+  "two_sample_primary": [
+    "webdev",
+    "education"
+  ],
+  "absent_primary": [
+    "quality",
+    "pipelines",
+    "recovery",
+    "dataset",
+    "dialogue",
+    "research",
+    "monitoring",
+    "dev",
+    "security"
+  ],
+  "multi_label_cardinality": {
+    "human_secondary_labels": {
+      "2": 5,
+      "1": 10,
+      "0": 9,
+      "3": 1
+    },
+    "human_technical_domains": {
+      "3": 5,
+      "2": 8,
+      "1": 11,
+      "4": 1
+    }
+  },
+  "primary_secondary_shared": [
+    "agent_support",
+    "analysis",
+    "ml",
+    "rag",
+    "sql",
+    "viz",
+    "webdev"
+  ],
+  "primary_secondary_pairs": [
+    {
+      "primary": "education",
+      "secondary": "ml",
+      "count": 2
+    },
+    {
+      "primary": "nlp",
+      "secondary": "viz",
+      "count": 2
+    },
+    {
+      "primary": "analysis",
+      "secondary": "rag",
+      "count": 1
+    },
+    {
+      "primary": "analysis",
+      "secondary": "sql",
+      "count": 1
+    },
+    {
+      "primary": "education",
+      "secondary": "analysis",
+      "count": 1
+    },
+    {
+      "primary": "ml",
+      "secondary": "analysis",
+      "count": 1
+    },
+    {
+      "primary": "analysis",
+      "secondary": "ml",
+      "count": 1
+    },
+    {
+      "primary": "agent_support",
+      "secondary": "analysis",
+      "count": 1
+    },
+    {
+      "primary": "webdev",
+      "secondary": "ml",
+      "count": 1
+    },
+    {
+      "primary": "nlp",
+      "secondary": "analysis",
+      "count": 1
+    },
+    {
+      "primary": "nlp",
+      "secondary": "ml",
+      "count": 1
+    },
+    {
+      "primary": "nlp",
+      "secondary": "quality",
+      "count": 1
+    },
+    {
+      "primary": "viz",
+      "secondary": "analysis",
+      "count": 1
+    },
+    {
+      "primary": "enduser",
+      "secondary": "analysis",
+      "count": 1
+    },
+    {
+      "primary": "storage",
+      "secondary": "rag",
+      "count": 1
+    },
+    {
+      "primary": "storage",
+      "secondary": "agent_support",
+      "count": 1
+    },
+    {
+      "primary": "sql",
+      "secondary": "rag",
+      "count": 1
+    },
+    {
+      "primary": "agent_run",
+      "secondary": "sql",
+      "count": 1
+    },
+    {
+      "primary": "storage",
+      "secondary": "sql",
+      "count": 1
+    },
+    {
+      "primary": "storage",
+      "secondary": "pipelines",
+      "count": 1
+    },
+    {
+      "primary": "storage",
+      "secondary": "webdev",
+      "count": 1
+    }
+  ],
+  "secondary_pairs": [
+    {
+      "labels": [
+        "analysis",
+        "ml"
+      ],
+      "count": 2
+    },
+    {
+      "labels": [
+        "rag",
+        "sql"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "analysis",
+        "viz"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "ml",
+        "viz"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "quality",
+        "viz"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "agent_support",
+        "rag"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "pipelines",
+        "webdev"
+      ],
+      "count": 1
+    }
+  ],
+  "sampling": "25 priority cases selected for ambiguity; agreement through acceptance does not measure AI accuracy",
+  "training_started": false
+}

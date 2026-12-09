@@ -1,0 +1,3523 @@
+[
+  {
+    "train_ids": [
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      2
+    ],
+    "threshold": null,
+    "grid": [
+      0.042780102325090774,
+      0.09081698281840564,
+      0.16132779018408772,
+      0.3705250509296335,
+      0.7910381166221327
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.3705250509296335,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5309273138329299,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04566125783582009,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.3705250509296335,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.042780102325090774,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.2867259413851301,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.045678815805488326,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.042780102325090774,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 77,
+        "prediction": "ai_work",
+        "margin": 1.0713801604171322,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.6758025096095328,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.006354284040590075,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            1.0713801604171322,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.16132779018408772,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.28400662814559763,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.37794763684939453,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.16132779018408772,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.09081698281840564,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.43748728209177173,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.488301855123681,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.09081698281840564,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      7
+    ],
+    "threshold": null,
+    "grid": [
+      0.0344661037278115,
+      0.08677380128564074,
+      0.19575611402951926,
+      0.3234741303498013,
+      0.3885830153220253
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.43198893863684124,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5074224955021034,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04662442497793132,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.43198893863684124,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.10420970047158382,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.2912600449665243,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04662428461215329,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.10420970047158382,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.2873025275874547,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.1124714935487588,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.6726164233340529,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.2873025275874547,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.0344661037278115,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.4889087095002066,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.4825379053871713,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.0344661037278115,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      9
+    ],
+    "threshold": 0.03663426714002979,
+    "grid": [
+      0.03663426714002979,
+      0.16131620636059424,
+      0.2146978173332915,
+      0.2451748080174664,
+      0.27875565503046495
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 21,
+        "prediction": "data_work",
+        "margin": 0.30114288637246395,
+        "modalities": {
+          "text": [
+            "data_work",
+            1.376888005321136,
+            true
+          ],
+          "runtime": [
+            "data_work",
+            0.06833532555699706,
+            true
+          ],
+          "text_runtime": [
+            "data_work",
+            0.30114288637246395,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.2265187818991339,
+        "modalities": {
+          "text": [
+            "data_work",
+            0.34480545113964484,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.036348949230218086,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.2265187818991339,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.03663426714002979,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.27271446221192924,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.03635606822243681,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.03663426714002979,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.20287685276744907,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.049140363449163504,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3679921458674824,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.20287685276744907,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      13
+    ],
+    "threshold": null,
+    "grid": [
+      0.021573879441977,
+      0.05224953131629219,
+      0.09120265404785648,
+      0.1772691590668656,
+      0.28047863830885544
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.3492849578035153,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5469546355972329,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.034426331944537314,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.3492849578035153,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.021573879441977,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.28398604917216713,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.03442948940669571,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.021573879441977,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.11993055948798237,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.289982345520627,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3665710096118393,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.11993055948798237,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.062474748607730585,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3498230957918804,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.4491332752618232,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.062474748607730585,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      21
+    ],
+    "threshold": null,
+    "grid": [
+      0.034640451250425225,
+      0.08438434419910619,
+      0.23484863419610008,
+      0.3403687574674112,
+      0.5356325064684699
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.36651617028605954,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5922430966688672,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.049451975656425395,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.36651617028605954,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 39,
+        "prediction": "resources",
+        "margin": 0.26192651901146613,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.0663283349460751,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.12652119673931528,
+            true
+          ],
+          "text_runtime": [
+            "resources",
+            0.26192651901146613,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.034640451250425225,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.29746069287216803,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04945186346911645,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.034640451250425225,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 67,
+        "prediction": "ai_work",
+        "margin": 0.7047488426508803,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5716202068603113,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.8834864372289515,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.7047488426508803,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.207770749380734,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.24879807734161674,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3812032044634122,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.207770749380734,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.04325554247189692,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.4160936622761914,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.39468840506488767,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.04325554247189692,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      23
+    ],
+    "threshold": null,
+    "grid": [
+      0.08004668476142723,
+      0.08630971032291881,
+      0.1338698318201868,
+      0.2217925386203986,
+      0.2982030075025925
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.3491433200907217,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5848398048513733,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.011395232967927271,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.3491433200907217,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.08004668476142723,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.31287727837882073,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.011395584555649096,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.08004668476142723,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.1793422781302909,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.18598995815332953,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3462540284060313,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.1793422781302909,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.08839738551008267,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5397957714446517,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.4317684430566552,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.08839738551008267,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      32
+    ],
+    "threshold": null,
+    "grid": [
+      0.07708006000382503,
+      0.16050968018596262,
+      0.2439393003681002,
+      0.3129517257322558,
+      0.3543591809507492
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 52,
+        "prediction": "resources",
+        "margin": 0.2439393003681002,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.09778897808732834,
+            true
+          ],
+          "runtime": [
+            "software_work",
+            0.07114528180499577,
+            false
+          ],
+          "text_runtime": [
+            "resources",
+            0.2439393003681002,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.07708006000382503,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.264127907801479,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.11778535183127095,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.07708006000382503,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.38196415109641146,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.14533227907707813,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.2080640302590662,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.38196415109641146,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      35
+    ],
+    "threshold": null,
+    "grid": [
+      0.012497157205592913,
+      0.21199481386174307,
+      0.3642997470748931,
+      0.5209810998699225,
+      0.6485572491109952
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.2784940327471265,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5242652252025717,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.11778535183127095,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.2784940327471265,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.012497157205592913,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3179386103927407,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.11776419564044227,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.012497157205592913,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.4501054614026598,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.13200961455294136,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.42947294973456707,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.4501054614026598,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.7336080152717104,
+        "modalities": {
+          "text": [
+            "ai_work",
+            1.135103956809174,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.486037733129844,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.7336080152717104,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      39
+    ],
+    "threshold": null,
+    "grid": [
+      0.026798664517304283,
+      0.09643166503094014,
+      0.10315316476046765,
+      0.10983492965744016,
+      0.26041160305307154
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 21,
+        "prediction": "data_work",
+        "margin": 0.09643166503094014,
+        "modalities": {
+          "text": [
+            "data_work",
+            1.3490225339336568,
+            true
+          ],
+          "runtime": [
+            "data_work",
+            0.09167003692235887,
+            true
+          ],
+          "text_runtime": [
+            "data_work",
+            0.09643166503094014,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.36079605198349235,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5531222563978766,
+            true
+          ],
+          "runtime": [
+            "software_work",
+            0.005039456267374287,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.36079605198349235,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "resources",
+        "margin": 0.10315316476046765,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.027740465944504744,
+            true
+          ],
+          "runtime": [
+            "software_work",
+            0.005039456267374287,
+            false
+          ],
+          "text_runtime": [
+            "resources",
+            0.10315316476046765,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "software_work",
+        "margin": 0.026798664517304283,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.297013953486263,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3317955842765401,
+            false
+          ],
+          "text_runtime": [
+            "software_work",
+            0.026798664517304283,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.10983492965744016,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.524221157574084,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3583228686998976,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.10983492965744016,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      42
+    ],
+    "threshold": null,
+    "grid": [
+      0.09896471261916567,
+      0.10506561713571437,
+      0.24321907941745277,
+      0.458235927995732,
+      0.6002505660394347
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.3793389068603416,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.4986138370577171,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04662442497793132,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.3793389068603416,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.6949269914019032,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.7221475672703934,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04662428461215329,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.6949269914019032,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.09896471261916567,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.21630545923772904,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.6726164233340529,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.09896471261916567,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.10709925197456394,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.241915160956386,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.4825379053871713,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.10709925197456394,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      52
+    ],
+    "threshold": null,
+    "grid": [
+      0.0352629705838679,
+      0.06102985147991068,
+      0.08679673237595345,
+      0.11687067937026212,
+      0.13491504756684733
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "resources",
+        "margin": 0.08679673237595345,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.14240839024472207,
+            true
+          ],
+          "runtime": [
+            "software_work",
+            0.07114528180499577,
+            false
+          ],
+          "text_runtime": [
+            "resources",
+            0.08679673237595345,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.14694462636457079,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.17774788325733976,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.11776419564044227,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.14694462636457079,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.0352629705838679,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.42268664567726866,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.20808581216017638,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.0352629705838679,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      57
+    ],
+    "threshold": null,
+    "grid": [
+      0.03532592312732169,
+      0.12890046585038412,
+      0.2072852749000404,
+      0.26345854896495974,
+      0.27962251162627066
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "resources",
+        "margin": 0.1600919800914049,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.1883550042503812,
+            true
+          ],
+          "runtime": [
+            "software_work",
+            0.07114528180499577,
+            false
+          ],
+          "text_runtime": [
+            "resources",
+            0.1600919800914049,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "resources",
+        "margin": 0.29039848673381125,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.04191656620173356,
+            true
+          ],
+          "runtime": [
+            "software_work",
+            0.0711576083624913,
+            false
+          ],
+          "text_runtime": [
+            "resources",
+            0.29039848673381125,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.03532592312732169,
+        "modalities": {
+          "text": [
+            "data_work",
+            0.4057401010079671,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.11776419564044227,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.03532592312732169,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.2544785697086759,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.255895477508554,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.20808581216017638,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.2544785697086759,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      67
+    ],
+    "threshold": null,
+    "grid": [
+      0.03154517319408037,
+      0.04673501690748014,
+      0.10567527009463663,
+      0.20290022962384416,
+      0.2809266072675759
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.332944192363397,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5573206356619712,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04041509181154662,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.332944192363397,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.05179829814528006,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.238993316006449,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.040423490838166654,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.05179829814528006,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.1595522420439932,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.23889953369772543,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3718393067307518,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.1595522420439932,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.03154517319408037,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.4111047994339564,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.4644365899624226,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.03154517319408037,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      77
+    ],
+    "threshold": null,
+    "grid": [
+      0.09366851385554673,
+      0.12014872722379863,
+      0.14888761442659393,
+      0.1948643587254429,
+      0.24178062951929066
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.2730581433818558,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5995990385643226,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04150511917954386,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.2730581433818558,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.16879976383997192,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5022696714665733,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.041504565829397266,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.16879976383997192,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.12897546501321594,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.2463874220061929,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3706279636758481,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.12897546501321594,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.09366851385554673,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3928203489239901,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3876768354975869,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.09366851385554673,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      87
+    ],
+    "threshold": 0.1249655735528753,
+    "grid": [
+      0.04844663788468154,
+      0.1249655735528753,
+      0.2256142646245406,
+      0.312784415481763,
+      0.4573338538727929
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 21,
+        "prediction": "data_work",
+        "margin": 0.2256142646245406,
+        "modalities": {
+          "text": [
+            "data_work",
+            1.3600047942630618,
+            true
+          ],
+          "runtime": [
+            "data_work",
+            0.028159892996482916,
+            true
+          ],
+          "text_runtime": [
+            "data_work",
+            0.2256142646245406,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.35803791017177866,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.6576871383471019,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04002069195308783,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.35803791017177866,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.09231885901143055,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.410423539647337,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04002871767513122,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.09231885901143055,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 67,
+        "prediction": "data_work",
+        "margin": 0.6062777694243141,
+        "modalities": {
+          "text": [
+            "data_work",
+            0.8816287361438391,
+            true
+          ],
+          "runtime": [
+            "data_work",
+            0.3364589158877077,
+            true
+          ],
+          "text_runtime": [
+            "data_work",
+            0.6062777694243141,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 77,
+        "prediction": "data_work",
+        "margin": 0.26753092079174734,
+        "modalities": {
+          "text": [
+            "data_work",
+            0.2691930028954159,
+            true
+          ],
+          "runtime": [
+            "data_work",
+            1.140069718893677,
+            true
+          ],
+          "text_runtime": [
+            "data_work",
+            0.26753092079174734,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.15761228809432004,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.24578471659165924,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3704565905856384,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.15761228809432004,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.04844663788468154,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.40343687130870914,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.4251437410915633,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.04844663788468154,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      90
+    ],
+    "threshold": null,
+    "grid": [
+      0.014338259419430205,
+      0.03525635785236112,
+      0.11676078537016965,
+      0.22257390469519955,
+      0.27888040900795663
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.31641807854979465,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3328660118775596,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.051027698957097134,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.31641807854979465,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.04222905733000476,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.19619498078387998,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.051027959255039446,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.04222905733000476,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.19129251341033454,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.16416173231682746,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.38533594546736477,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.19129251341033454,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.014338259419430205,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.40394767384056585,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.41057490943747077,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.014338259419430205,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      103
+    ],
+    "threshold": null,
+    "grid": [
+      0.022711114400611798,
+      0.18290935405228703,
+      0.34310759370396227,
+      0.3956143079191274,
+      0.42711833644822644
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.34310759370396227,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5461576319470434,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.11778535183127095,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.34310759370396227,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.022711114400611798,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.24681905503929386,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.11776419564044227,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.022711114400611798,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.4481210221342925,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.7936251469120821,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.486037733129844,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.4481210221342925,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      105
+    ],
+    "threshold": null,
+    "grid": [
+      0.024805991832117097,
+      0.03580742018246357,
+      0.11218611660449845,
+      0.22040599026079527,
+      0.28432096629267467
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.3269309503139276,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5207929031928449,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.1006825466613197,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.3269309503139276,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.039474562965912396,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3168372856068748,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.10068553416694792,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.039474562965912396,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.1848976702430845,
+        "modalities": {
+          "text": [
+            "data_work",
+            0.6440726492750538,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3784155841478271,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.1848976702430845,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.024805991832117097,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3527182482030104,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.4183496166919649,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.024805991832117097,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      124,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      122
+    ],
+    "threshold": null,
+    "grid": [
+      0.019710401594752014,
+      0.03306925721384299,
+      0.06389575867975472,
+      0.15150796517944634,
+      0.26173754761170476
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.335223935899877,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5152655450976104,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.040314414363246176,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.335223935899877,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.037522209086873315,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.22577125651030633,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.040301319493569354,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.037522209086873315,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.09026930827263613,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.4206483508216776,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3722454923577909,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.09026930827263613,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.019710401594752014,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.2293518214928042,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.45159128193022036,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.019710401594752014,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      130,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      124
+    ],
+    "threshold": null,
+    "grid": [
+      0.015188782725579997,
+      0.08428357078014226,
+      0.12634197746093567,
+      0.19092433711496415,
+      0.2729243252995246
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.32759098408923154,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5665764667222566,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.031143643842059143,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.32759098408923154,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.015188782725579997,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3304548373294302,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.03115849212940347,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.015188782725579997,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.1453687881235417,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.23803174269117866,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3645771983743514,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.1453687881235417,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.10731516679832967,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.454288228893826,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.42246296474592493,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.10731516679832967,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      132,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      130
+    ],
+    "threshold": null,
+    "grid": [
+      0.1621328732784476,
+      0.16823491102633142,
+      0.2076074121303186,
+      0.273371689417112,
+      0.3245381091948934
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.3586490557134143,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5623181792128835,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04267347635629065,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.3586490557134143,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.24494590065167787,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.46840145841188324,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04267260565854564,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.24494590065167787,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.17026892360895934,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.11250106910124924,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.37500416807482123,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.17026892360895934,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "ai_work",
+        "margin": 0.1621328732784476,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5475940725973045,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.40867581865323377,
+            true
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.1621328732784476,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      134,
+      147,
+      149
+    ],
+    "test_ids": [
+      132
+    ],
+    "threshold": null,
+    "grid": [
+      0.026544285116326838,
+      0.12599244282468128,
+      0.17846778918291345,
+      0.23297511394023188,
+      0.2963015696835998
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.338519206845845,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.5073264024877908,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.037800579362042785,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.338519206845845,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.026544285116326838,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.26531471008276253,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.037796675440371685,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.026544285116326838,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.19779374963836083,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.183162761590695,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.36974518950986335,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.19779374963836083,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.1591418287274661,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.35958155987346196,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.17181110442478031,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.1591418287274661,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      147,
+      149
+    ],
+    "test_ids": [
+      134
+    ],
+    "threshold": null,
+    "grid": [
+      0.0038481527185056097,
+      0.10729104942644285,
+      0.14234724678445965,
+      0.15753318072633338,
+      0.18383244460203818
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.14292247857316404,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.3474812855695116,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04591306340254159,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.14292247857316404,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "resources",
+        "margin": 0.14177201499575526,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.12380285346511571,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.04591765278787385,
+            false
+          ],
+          "text_runtime": [
+            "resources",
+            0.14177201499575526,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.20136528718584137,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.22093970624824627,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3790755921893306,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.20136528718584137,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.0038481527185056097,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.39777144837102313,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.45026646310588625,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.0038481527185056097,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      149
+    ],
+    "test_ids": [
+      147
+    ],
+    "threshold": 0.03129156286070689,
+    "grid": [
+      0.03129156286070689,
+      0.15323148796224548,
+      0.28724006453369955,
+      0.4353121448528663,
+      0.5337904066596721
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 21,
+        "prediction": "data_work",
+        "margin": 0.5994425811975427,
+        "modalities": {
+          "text": [
+            "data_work",
+            1.2769876116504515,
+            true
+          ],
+          "runtime": [
+            "data_work",
+            0.754123485576122,
+            true
+          ],
+          "text_runtime": [
+            "data_work",
+            0.5994425811975427,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      },
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.3806019994046408,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.9389127704796846,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.037453589583013924,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.3806019994046408,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.03129156286070689,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.2610134052665193,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.03747730032268248,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.03129156286070689,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.19387812966275833,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.03621732720871168,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.3691782645354204,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.19387812966275833,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      }
+    ]
+  },
+  {
+    "train_ids": [
+      2,
+      7,
+      9,
+      13,
+      21,
+      23,
+      32,
+      35,
+      39,
+      42,
+      52,
+      57,
+      67,
+      77,
+      87,
+      90,
+      103,
+      105,
+      122,
+      124,
+      130,
+      132,
+      134,
+      147
+    ],
+    "test_ids": [
+      149
+    ],
+    "threshold": null,
+    "grid": [
+      0.03284792702802039,
+      0.051162123691240395,
+      0.14573801569919467,
+      0.29427462320220477,
+      0.4023924290912373
+    ],
+    "eligible_internal": [
+      {
+        "repository_id": 32,
+        "prediction": "ai_work",
+        "margin": 0.4744709663505922,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.46405749011444536,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.00825469276517854,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.4744709663505922,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 52,
+        "prediction": "ai_work",
+        "margin": 0.05726685591231373,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.25573108093568087,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.008243638991717095,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.05726685591231373,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "ai_work"
+      },
+      {
+        "repository_id": 103,
+        "prediction": "ai_work",
+        "margin": 0.03284792702802039,
+        "modalities": {
+          "text": [
+            "software_work",
+            0.22338748460837887,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.36694797818806557,
+            false
+          ],
+          "text_runtime": [
+            "ai_work",
+            0.03284792702802039,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "software_work"
+      },
+      {
+        "repository_id": 147,
+        "prediction": "software_work",
+        "margin": 0.23420917548607562,
+        "modalities": {
+          "text": [
+            "ai_work",
+            0.12786435314945438,
+            true
+          ],
+          "runtime": [
+            "ai_work",
+            0.38159506968359375,
+            true
+          ],
+          "text_runtime": [
+            "software_work",
+            0.23420917548607562,
+            true
+          ]
+        },
+        "gate": "accepted",
+        "truth": "data_work"
+      }
+    ]
+  }
+]

@@ -1,0 +1,629 @@
+[
+  {
+    "query_id": "Q01",
+    "domain": "数据分析网站",
+    "original": "运营同事不写代码，想在浏览器上传数据，自己选字段探索异常。",
+    "goal": "自助数据探索",
+    "required_search_description": "interactive data exploration analysis platform web",
+    "optional": "交互图表",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "运营同事不写代码，想在浏览器上传数据，自己选字段探索异常。"
+    },
+    "intended_purposes": [
+      "data_work"
+    ],
+    "clusters": [
+      2
+    ],
+    "references": [
+      {
+        "repository_id": 3,
+        "full_name": "microsoft/data-formulator",
+        "description": "🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data.",
+        "basis": "描述明确交互式探索"
+      },
+      {
+        "repository_id": 61,
+        "full_name": "apache/superset",
+        "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+        "basis": "可视化和探索平台"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q02",
+    "domain": "数据分析网站",
+    "original": "团队维护 SQL 和 CSV，想做自然语言分析入口，分析过程最好能回看。",
+    "goal": "对话式分析工作台",
+    "required_search_description": "conversational data analysis SQL CSV workbench reproducibility",
+    "optional": "运行过程回看",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "团队维护 SQL 和 CSV，想做自然语言分析入口，分析过程最好能回看。"
+    },
+    "intended_purposes": [
+      "data_work"
+    ],
+    "clusters": [
+      2,
+      3
+    ],
+    "references": [
+      {
+        "repository_id": 2,
+        "full_name": "sinaptik-ai/pandas-ai",
+        "description": "Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG.",
+        "basis": "描述列出 SQL CSV 对话式分析"
+      },
+      {
+        "repository_id": 25,
+        "full_name": "pgalko/BambooAI",
+        "description": "AI-powered data analysis workbench built for transparency, reproducibility and user control. Inspect the code and evidence behind results, verify calculations through replay, and choose from a wide range of models, including local open-weight models.",
+        "basis": "描述强调透明及复现"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q03",
+    "domain": "数据可视化平台",
+    "original": "想给业务做低代码图表站，同事能组装图表和探索数据。",
+    "goal": "低代码可视化",
+    "required_search_description": "low code data visualization apps platform exploration",
+    "optional": "探索界面",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "想给业务做低代码图表站，同事能组装图表和探索数据。"
+    },
+    "intended_purposes": [
+      "data_work"
+    ],
+    "clusters": [
+      2
+    ],
+    "references": [
+      {
+        "repository_id": 66,
+        "full_name": "mckinsey/vizro",
+        "description": "Vizro is a low-code toolkit for building high-quality data visualization apps.",
+        "basis": "低代码可视化应用工具"
+      },
+      {
+        "repository_id": 61,
+        "full_name": "apache/superset",
+        "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+        "basis": "可视化探索平台"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q04",
+    "domain": "数据可视化平台",
+    "original": "空间数据研究组需要在 Jupyter 交互浏览地图，关注渲染速度。",
+    "goal": "地图交互",
+    "required_search_description": "fast interactive geospatial data visualization Jupyter",
+    "optional": "高级地理绘图",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "空间数据研究组需要在 Jupyter 交互浏览地图，关注渲染速度。"
+    },
+    "intended_purposes": [
+      "data_work"
+    ],
+    "clusters": [
+      2
+    ],
+    "references": [
+      {
+        "repository_id": 69,
+        "full_name": "developmentseed/lonboard",
+        "description": "Fast, interactive geospatial data visualization in Jupyter.",
+        "basis": "Jupyter 快速交互地理可视化"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q05",
+    "domain": "机器学习模型开发",
+    "original": "我要给需求预测搭建 Python 时间序列建模框架，先建立可扩展基线。",
+    "goal": "时间序列建模",
+    "required_search_description": "unified framework machine learning time series forecasting Python",
+    "optional": "模型对比",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "我要给需求预测搭建 Python 时间序列建模框架，先建立可扩展基线。"
+    },
+    "intended_purposes": [
+      "ai_work"
+    ],
+    "clusters": [
+      0
+    ],
+    "references": [
+      {
+        "repository_id": 54,
+        "full_name": "sktime/sktime",
+        "description": "A unified framework for machine learning with time series",
+        "basis": "时间序列机器学习统一框架"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q06",
+    "domain": "机器学习模型开发",
+    "original": "已有多种训练框架，希望模型能跨框架交付，也想保留后续编译优化空间。",
+    "goal": "模型互操作",
+    "required_search_description": "machine learning interoperability convert framework model compiler",
+    "optional": "编译优化",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "已有多种训练框架，希望模型能跨框架交付，也想保留后续编译优化空间。"
+    },
+    "intended_purposes": [
+      "ai_work"
+    ],
+    "clusters": [
+      0
+    ],
+    "references": [
+      {
+        "repository_id": 39,
+        "full_name": "onnx/onnx",
+        "description": "Open standard for machine learning interoperability",
+        "basis": "机器学习互操作标准"
+      },
+      {
+        "repository_id": 46,
+        "full_name": "djl11/ivy",
+        "description": "Convert Machine Learning Code Between Frameworks",
+        "basis": "跨框架转换"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q07",
+    "domain": "Web 应用开发",
+    "original": "要做先定义 API 契约再实现的 Python 服务，团队会并行写前后端。",
+    "goal": "契约优先 API",
+    "required_search_description": "spec first API first Python web framework",
+    "optional": "请求参数解析",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "要做先定义 API 契约再实现的 Python 服务，团队会并行写前后端。"
+    },
+    "intended_purposes": [
+      "software_work"
+    ],
+    "clusters": [
+      1
+    ],
+    "references": [
+      {
+        "repository_id": 97,
+        "full_name": "spec-first/connexion",
+        "description": "Connexion is a modern Python web framework that makes spec-first and api-first development easy.",
+        "basis": "描述明确 spec-first 和 API-first"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q08",
+    "domain": "Web 应用开发",
+    "original": "要用 Python 做并发服务，最好能够适配 ASGI 并处理异步请求。",
+    "goal": "异步 Web 服务",
+    "required_search_description": "fast asynchronous ASGI Python web framework networking",
+    "optional": "性能优化",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "要用 Python 做并发服务，最好能够适配 ASGI 并处理异步请求。"
+    },
+    "intended_purposes": [
+      "software_work"
+    ],
+    "clusters": [
+      1
+    ],
+    "references": [
+      {
+        "repository_id": 100,
+        "full_name": "Neoteroi/BlackSheep",
+        "description": "Fast ASGI web framework for Python",
+        "basis": "ASGI 框架"
+      },
+      {
+        "repository_id": 92,
+        "full_name": "tornadoweb/tornado",
+        "description": "Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.",
+        "basis": "异步网络框架参考"
+      },
+      {
+        "repository_id": 94,
+        "full_name": "sparckles/Robyn",
+        "description": "Robyn is a Super Fast Async Python Web Framework with a Rust runtime.",
+        "basis": "异步 Python Web 框架参考"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q09",
+    "domain": "数据库管理工具",
+    "original": "常在终端维护 PostgreSQL 和 MySQL，想找支持补全和高亮的客户端参考。",
+    "goal": "数据库终端交互",
+    "required_search_description": "Postgres MySQL terminal CLI auto completion syntax highlighting",
+    "optional": "统一界面",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "常在终端维护 PostgreSQL 和 MySQL，想找支持补全和高亮的客户端参考。"
+    },
+    "intended_purposes": [
+      "database_work"
+    ],
+    "clusters": [
+      3
+    ],
+    "references": [
+      {
+        "repository_id": 136,
+        "full_name": "dbcli/pgcli",
+        "description": "Postgres CLI with autocompletion and syntax highlighting",
+        "basis": "Postgres 补全和高亮"
+      },
+      {
+        "repository_id": 139,
+        "full_name": "dbcli/mycli",
+        "description": "Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes",
+        "basis": "MySQL 补全和高亮"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q10",
+    "domain": "数据库管理工具",
+    "original": "分析员想直接用 SQL 查分隔文本和多个 SQLite 文件，不想先灌仓库。",
+    "goal": "文件即席查询",
+    "required_search_description": "run SQL directly delimited files multi file SQLite databases",
+    "optional": "终端编辑",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "分析员想直接用 SQL 查分隔文本和多个 SQLite 文件，不想先灌仓库。"
+    },
+    "intended_purposes": [
+      "database_work"
+    ],
+    "clusters": [
+      3
+    ],
+    "references": [
+      {
+        "repository_id": 141,
+        "full_name": "harelba/q",
+        "description": "q - Run SQL directly on delimited files and multi-file sqlite databases",
+        "basis": "描述明确直接查询分隔文件及多个 SQLite 文件"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q11",
+    "domain": "AI Agent 应用",
+    "original": "文档改动频繁，希望问答服务自动更新知识，能够对接向量库。",
+    "goal": "文档检索问答",
+    "required_search_description": "RAG server answers sync documents vector databases",
+    "optional": "低代码维护",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "文档改动频繁，希望问答服务自动更新知识，能够对接向量库。"
+    },
+    "intended_purposes": [
+      "ai_work"
+    ],
+    "clusters": [
+      0,
+      3
+    ],
+    "references": [
+      {
+        "repository_id": 122,
+        "full_name": "pathwaycom/serviette",
+        "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
+        "basis": "描述明确文档同步与多向量库"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q12",
+    "domain": "AI Agent 应用",
+    "original": "多个代理共用记忆，还须按上下文检索知识和技能。",
+    "goal": "代理上下文存储",
+    "required_search_description": "context database AI agents memory knowledge RAG skills",
+    "optional": "自动改进上下文",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "多个代理共用记忆，还须按上下文检索知识和技能。"
+    },
+    "intended_purposes": [
+      "ai_work",
+      "database_work"
+    ],
+    "clusters": [
+      0,
+      3
+    ],
+    "references": [
+      {
+        "repository_id": 124,
+        "full_name": "volcengine/OpenViking",
+        "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+        "basis": "描述明确统一代理记忆、知识和技能"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "needs_human_review"
+  },
+  {
+    "query_id": "Q13",
+    "domain": "科研辅助工具",
+    "original": "天文小组希望交互检查观测数据，边看可视化边做分析。",
+    "goal": "天文分析",
+    "required_search_description": "interactive data visualization analysis tools astronomical observations",
+    "optional": "跨文件联动",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "天文小组希望交互检查观测数据，边看可视化边做分析。"
+    },
+    "intended_purposes": [
+      "research_work"
+    ],
+    "clusters": [
+      2
+    ],
+    "references": [
+      {
+        "repository_id": 90,
+        "full_name": "spacetelescope/jdaviz",
+        "description": "Interactive data visualization and analysis tools for astronomical observations",
+        "basis": "描述明确天文观测交互分析"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "out_of_scope"
+  },
+  {
+    "query_id": "Q14",
+    "domain": "科研辅助工具",
+    "original": "做访谈研究，需要跨平台给文字、图像和音视频做定性分析。",
+    "goal": "质性研究",
+    "required_search_description": "qualitative data analysis text images audio video cross platform",
+    "optional": "导出审计",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "做访谈研究，需要跨平台给文字、图像和音视频做定性分析。"
+    },
+    "intended_purposes": [
+      "research_work"
+    ],
+    "clusters": [
+      2
+    ],
+    "references": [
+      {
+        "repository_id": 26,
+        "full_name": "ccbogel/QualCoder",
+        "description": "Qualitative data analysis for text, images, audio, video. Cross platform. ",
+        "basis": "描述覆盖四类媒体与跨平台"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "out_of_scope"
+  },
+  {
+    "query_id": "Q15",
+    "domain": "数据处理与自动化",
+    "original": "需要定时把 API、数据库和文件搬到数仓，不同来源要分开管理。",
+    "goal": "多源数据搬运",
+    "required_search_description": "open source data movement ELT pipelines APIs databases files warehouses",
+    "optional": "调度监控",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "需要定时把 API、数据库和文件搬到数仓，不同来源要分开管理。"
+    },
+    "intended_purposes": [
+      "data_work"
+    ],
+    "clusters": [
+      2,
+      3
+    ],
+    "references": [
+      {
+        "repository_id": 131,
+        "full_name": "airbytehq/airbyte",
+        "description": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
+        "basis": "描述覆盖所需来源和 ELT 搬运"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q16",
+    "domain": "数据处理与自动化",
+    "original": "交付前自动给 Pandas 和 Spark 表做数据质量画像，额外标注缺失值。",
+    "goal": "数据质量画像",
+    "required_search_description": "data quality profiling exploratory data analysis Pandas Spark DataFrames missing",
+    "optional": "缺失值图表",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "交付前自动给 Pandas 和 Spark 表做数据质量画像，额外标注缺失值。"
+    },
+    "intended_purposes": [
+      "data_work"
+    ],
+    "clusters": [
+      2
+    ],
+    "references": [
+      {
+        "repository_id": 4,
+        "full_name": "Data-Centric-AI-Community/fg-data-profiling",
+        "description": "1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames. ",
+        "basis": "描述明确 Pandas Spark 画像及探索"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q17",
+    "domain": "软件开发工具",
+    "original": "要给新同事自动配置 macOS 开发环境，同时保留能读懂的步骤。",
+    "goal": "开发环境配置",
+    "required_search_description": "macOS development environment setup automated scripts instructions",
+    "optional": "可重跑",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "要给新同事自动配置 macOS 开发环境，同时保留能读懂的步骤。"
+    },
+    "intended_purposes": [
+      "software_work"
+    ],
+    "clusters": [
+      1
+    ],
+    "references": [
+      {
+        "repository_id": 6,
+        "full_name": "donnemartin/dev-setup",
+        "description": "macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-based OS X defaults.",
+        "basis": "描述明确 macOS 指南及自动脚本"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q18",
+    "domain": "软件开发工具",
+    "original": "内部 Django 应用需要追踪模型记录的历史版本，便于排查误修改。",
+    "goal": "应用数据版本管理",
+    "required_search_description": "Django web framework version control model instances",
+    "optional": "回滚界面",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "内部 Django 应用需要追踪模型记录的历史版本，便于排查误修改。"
+    },
+    "intended_purposes": [
+      "software_work"
+    ],
+    "clusters": [
+      1
+    ],
+    "references": [
+      {
+        "repository_id": 99,
+        "full_name": "etianen/django-reversion",
+        "description": "django-reversion is an extension to the Django web framework that provides version control for model instances.",
+        "basis": "描述明确 Django 模型实例版本控制"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "eligible_for_auxiliary"
+  },
+  {
+    "query_id": "Q19",
+    "domain": "跨领域综合项目",
+    "original": "希望同一个低代码系统把数据库、自动化、应用和代理串起来，先验证是否有原型。",
+    "goal": "低代码综合原型",
+    "required_search_description": "no code databases automations apps agents open source platform",
+    "optional": "自行托管",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "希望同一个低代码系统把数据库、自动化、应用和代理串起来，先验证是否有原型。"
+    },
+    "intended_purposes": [
+      "software_work",
+      "ai_work",
+      "database_work"
+    ],
+    "clusters": [
+      1,
+      3
+    ],
+    "references": [
+      {
+        "repository_id": 149,
+        "full_name": "baserow/baserow",
+        "description": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
+        "basis": "描述明确支持数据库、自动化、应用和代理"
+      }
+    ],
+    "evaluable": true,
+    "purpose_gate": "needs_human_review"
+  },
+  {
+    "query_id": "Q20",
+    "domain": "跨领域综合项目",
+    "original": "需要离线车间方案，保证断网语音代理、现场设备控制和 SQLite 双主无冲突合并，且有安全认证。",
+    "goal": "离线工业集成",
+    "required_search_description": "offline voice agent device control SQLite replication certification",
+    "optional": "审计界面",
+    "technical_constraints": {
+      "candidate_role": "参考实现或组件",
+      "audit_environment": "CPython 3.11.0 / Linux x86_64",
+      "functional_constraints": "需要离线车间方案，保证断网语音代理、现场设备控制和 SQLite 双主无冲突合并，且有安全认证。"
+    },
+    "intended_purposes": [
+      "ai_work",
+      "software_work",
+      "database_work"
+    ],
+    "clusters": [
+      0,
+      1,
+      3
+    ],
+    "references": [],
+    "evaluable": false,
+    "purpose_gate": "needs_human_review"
+  }
+]

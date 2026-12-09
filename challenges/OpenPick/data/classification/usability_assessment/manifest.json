@@ -1,0 +1,24 @@
+{
+  "baseline_run": "20261128T114948Z-9874da84",
+  "versions": {
+    "dataset_version": "openpick-149-v4-relations-20261126",
+    "label_dataset_version": "classification-labels-1.0-20261128",
+    "feature_version": "final-1"
+  },
+  "random_seeds": [
+    71,
+    17,
+    103
+  ],
+  "n_splits": 2,
+  "n_reviewed": 25,
+  "n_ai_only": 124,
+  "parameters_reference": "C:\\Projects\\OpenPick\\data\\classification\\experiments\\20261128T114948Z-9874da84\\config.json",
+  "input_sha256": {
+    "C:\\Projects\\OpenPick\\data\\classification\\experiments\\20261128T114948Z-9874da84\\manifest.json": "1a0abe9015d693c6b67d763ef6414aa211868cfbae19689d4f9aa851a7f1c69a",
+    "C:\\Projects\\OpenPick\\algorithms\\classification_error_analysis.py": "a2ae531794969706d75356dc327a814d75f7e8f7867ac202df12d080b40c9290"
+  },
+  "output_sha256": {
+    "assessment.json": "d5d427b1e0ecb98f99db614fb69d6fcb01587a27a5c95ffe40e4679a9510285b"
+  }
+}

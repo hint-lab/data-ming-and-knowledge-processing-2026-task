@@ -1,0 +1,103 @@
+{
+  "id": "geojson-point-coordinate-order",
+  "title": "GeoJSON Point 的坐标顺序",
+  "topic": "地理数据",
+  "difficulty": "入门",
+  "technologies": [
+    "GeoJSON",
+    "Geoplot",
+    "GeoPandas",
+    "Fiona"
+  ],
+  "keywords": [
+    "经度",
+    "纬度",
+    "经纬度",
+    "坐标顺序",
+    "WGS 84",
+    "CRS84",
+    "longitude",
+    "latitude",
+    "Point"
+  ],
+  "repository_ids": [
+    98,
+    68
+  ],
+  "author_checked_on": "2026-11-29",
+  "owner_signoff": "待负责人签收",
+  "objectives": [
+    "识别 Point 位置中的经度和纬度。",
+    "结合原始输入及固定绘图范围，核查单一坐标变化。"
+  ],
+  "concepts": [
+    "GeoJSON 的 Point 以一个位置数组表示。RFC 7946 的地理坐标按 [经度, 纬度] 排列，以十进制度为单位。可选第三项表示相对于 WGS 84 参考椭球的高度，单位为米。",
+    "RFC 7946 使用 WGS 84 地理坐标，顺序与 OGC CRS84 一致。任务 6 的 Fiona 读数显示 EPSG:4326；解析 GeoJSON 时仍需遵守 GeoJSON 的位置数组顺序。"
+  ],
+  "applications": [
+    "读写 GeoJSON 点数据以及从坐标表生成 Point。输入采用其他坐标参考系时，先确认原始 CRS 并转换到 GeoJSON 所要求的坐标。"
+  ],
+  "prerequisites": [
+    "能阅读 JSON 对象与数组，并理解经度、纬度。"
+  ],
+  "conditions": "通用原理适用于符合 RFC 7946 的 GeoJSON。案例实测范围为模板 1.1.0、Windows AMD64、CPython 3.11.0，使用任务 6 下载包中的 Web 和绘图锁定依赖，在两个独立环境中运行。样例使用两个固定点、静态 PNG 和本地回环服务。",
+  "example": {
+    "description": "从仓库根目录运行以下 Python 代码。读入任务 6 留档中的修改前、后 GeoJSON，并用键名 A、B 对照。",
+    "language": "python",
+    "code": "import json\nfrom pathlib import Path\n\nevidence = Path(\"evidence/v8-task6/20261129T043016Z\")\ndef points(name):\n    data = json.loads((evidence / name).read_text(encoding=\"utf-8\"))\n    return {feature[\"properties\"][\"name\"]: feature[\"geometry\"][\"coordinates\"]\n            for feature in data[\"features\"]}\n\nbefore = points(\"points-before.geojson\")\nafter = points(\"points-after.geojson\")\nassert before[\"A\"] == after[\"A\"] == [116.39, 39.91]\nassert before[\"B\"] == [116.42, 39.93] and after[\"B\"] == [116.44, 39.93]",
+    "expected": "断言通过。B 的经度从 116.42 改为 116.44，纬度保持 39.93；A 的两个值均未变。"
+  },
+  "case_observation": "任务 6 的两轮出图都使用相同范围和 720 × 480 图幅。蓝色 A 的像素中心均为 (262, 285)，红色 B 从 (390, 199) 到 (476, 199)，向右移动 86 像素，高度一致。像素坐标以左上角为原点。",
+  "exercise": [
+    "在纸上交换 A 的两个值，按 RFC 7946 读回经纬度。此时纬度为 116.39°，超过 90°，应回查原字段顺序。",
+    "若交换后两个值都落在各自常用范围内，额外对照已知位置或原始字段定义。"
+  ],
+  "pitfalls": [
+    "其他 API 可能使用纬度在前的接口约定，写入 GeoJSON 时按规范重新排列。",
+    "86 像素是该样例、图幅和绘图范围下的结果。经度差转成像素的结果受投影、范围和尺寸影响。"
+  ],
+  "sources": [
+    {
+      "title": "RFC 7946 §3.1.1、§3.1.2",
+      "url": "https://datatracker.ietf.org/doc/html/rfc7946#section-3.1.1",
+      "version": "RFC 7946（2016-08）",
+      "checked_on": "2026-11-29",
+      "purpose": "位置数组顺序及 Point 结构。"
+    },
+    {
+      "title": "RFC 7946 §4",
+      "url": "https://datatracker.ietf.org/doc/html/rfc7946#section-4",
+      "version": "RFC 7946（2016-08）",
+      "checked_on": "2026-11-29",
+      "purpose": "WGS 84、CRS84 及坐标单位。"
+    }
+  ],
+  "artifacts": [
+    {
+      "title": "修改前 GeoJSON",
+      "path": "evidence/v8-task6/20261129T043016Z/points-before.geojson"
+    },
+    {
+      "title": "修改后 GeoJSON",
+      "path": "evidence/v8-task6/20261129T043016Z/points-after.geojson"
+    },
+    {
+      "title": "出图与像素复核",
+      "path": "evidence/v8-task6/20261129T043016Z/plot.json"
+    },
+    {
+      "title": "修改前 PNG",
+      "path": "evidence/v8-task6/20261129T043016Z/map-before.png"
+    },
+    {
+      "title": "修改后 PNG",
+      "path": "evidence/v8-task6/20261129T043016Z/map-after.png"
+    }
+  ],
+  "practice": {
+    "template_id": "pyramid-geoplot-point-map",
+    "template_version": "1.1.0",
+    "step_id": "sample",
+    "purpose": "为样例准备步骤解释 Point 位置数组，并用任务 6 的出图对照复核经度改动。"
+  }
+}

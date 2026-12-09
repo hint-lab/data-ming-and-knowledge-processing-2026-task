@@ -1,0 +1,12 @@
+# Windows AMD64, CPython 3.11.0. pip 22.3 and setuptools 65.5.0 are seeded by venv.
+# Wheel hashes from https://pypi.org/simple. Use --require-hashes --only-binary=:all:.
+hupper==1.12.1 --hash=sha256:e872b959f09d90be5fb615bd2e62de89a0b57efc037bdf9637fb09cdf8552b19
+PasteDeploy==3.1.0 --hash=sha256:76388ad53a661448d436df28c798063108f70e994ddc749540d733cdbd1b38cf
+plaster==1.1.2 --hash=sha256:42992ab1f4865f1278e2ad740e8ad145683bb4022e03534265528f0c23c0df2d
+plaster-pastedeploy==1.0.1 --hash=sha256:ad3550cc744648969ed3b810f33c9344f515ee8d8a8cec18e8f2c4a643c2181f
+pyramid==2.0.2 --hash=sha256:2e6585ac55c147f0a51bc00dadf72075b3bdd9a871b332ff9e5e04117ccd76fa
+translationstring==1.4 --hash=sha256:5f4dc4d939573db851c8d840551e1a0fb27b946afe3b95aafc22577eed2d6262
+venusian==3.1.1 --hash=sha256:0845808a985976acbceaa1fbb871c7fac4fb28ae75453232970e9c2c2866dbf4
+WebOb==1.8.11 --hash=sha256:4addd1d38d6a7fbe0eda22d45f25a40d74c8b290f3a99c0ac3d4023cf21f2da2
+zope.deprecation==6.1 --hash=sha256:c58e544628802751fea7e8e71bcefde867f3754dea2a0d38a3327709815cd95e
+zope.interface==8.7 --hash=sha256:0d0fbadd5a8a6fb3924514a5fc28da627a141a08d50beb8c1153b75a6046cdab

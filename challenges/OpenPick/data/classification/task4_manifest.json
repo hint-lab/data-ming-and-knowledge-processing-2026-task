@@ -1,0 +1,43 @@
+{
+  "baseline_run": "20261128T114948Z-9874da84",
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "label_dataset_version": "classification-labels-1.0-20261128",
+  "feature_version": "final-1",
+  "seeds": [
+    71,
+    17,
+    103
+  ],
+  "n_splits": 2,
+  "baseline_config": "data/classification/experiments/20261128T114948Z-9874da84/config.json",
+  "automated_tests": {
+    "passed": 80,
+    "failed": 0
+  },
+  "outputs_sha256": {
+    "algorithms/classification_error_analysis.py": "a2ae531794969706d75356dc327a814d75f7e8f7867ac202df12d080b40c9290",
+    "data/classification/error_analysis/agreement.json": "ef648e4d469be442347dabde21fc0fb44c47a284fec3eaff7251ecb0ddbde062",
+    "data/classification/error_analysis/case_analysis.png": "73128428fa2278adc18db763261baea12fdb3c9ab2ec0718201d5b1be8753e1b",
+    "data/classification/error_analysis/cases.json": "91e0c033d132867b3638bcf902424b6e0d831d9b6e3cb0d9201cb42963d96565",
+    "data/classification/error_analysis/class_support.png": "9bb061dd06f2edb96822b48216c8c6542ddbf5f39e81df9d6ba49d8f5b8f68c7",
+    "data/classification/error_analysis/confusion.json": "32a95f22edc627a93b25bde62a99d50a00da5e19277d962f8ea651b8fb5acefc",
+    "data/classification/error_analysis/confusion_matrices.png": "9a08066ecd42dc9b2e0fccb4c34e6f05cf6dc9916f5924436830a7a91d708957",
+    "data/classification/error_analysis/manifest.json": "2f3539c9a0b6e6dab2b1f36b427960497c70763cc21d3b877adaddbaa6239d58",
+    "data/classification/error_analysis/model_comparison.png": "adbb7d0f52cdc2efc09e1ad5c562006ce2cf72f3eca47b7fcc09c6718b4b13f4",
+    "data/classification/error_analysis/project_errors.csv": "afdf2718c380720472c2f02385844f7f732d59ac4e7890fdf84fc200be681d30",
+    "data/classification/error_analysis/reproduction.json": "51f0fb646677f459038bfcc11b70f6cb69f71b75acaf8d808e7612261abef907",
+    "data/classification/error_analysis/similarity.json": "75eabbb6f66a0984975b08ba761ac8d79b191a5dd5989a4edae62448e28e196f",
+    "data/classification/feature_contribution/feature_comparison.png": "cd7e61074d6c79d6708a2b76a9f1dbe27ed86cbac96485a2dd180118135c5025",
+    "data/classification/feature_contribution/feature_scores.csv": "da7f56f2c3157373840f21bd9441a09ed42afd4dca0f09dc2e165adfaea67df8",
+    "data/classification/feature_contribution/manifest.json": "6018a8527ed1a854460dfffa84c4e0f604036d6f3094e6ee81593c1fda0e578f",
+    "data/classification/feature_contribution/paired_deltas.csv": "f80de17f85a1e128ec6476e5c11a2ac22a2aa86862b8e69f8e8fab8ce1dab599",
+    "data/classification/feature_contribution/runtime_coverage.csv": "b726a641a5df71fc2afa8f5ea1fe8ab69759112328b18ed776e469d417bcd506",
+    "data/classification/feature_contribution/runtime_strata.csv": "e3779b7dc2b21212586c0c9e9fb304963fdfe4d396999da486abd64061262d74",
+    "data/classification/feature_contribution/seed_variation.png": "937db38c4debf37fcec09ac25970fd922a71998863b90036e9bd42b594fcc354",
+    "data/classification/usability_assessment/assessment.json": "d5d427b1e0ecb98f99db614fb69d6fcb01587a27a5c95ffe40e4679a9510285b",
+    "data/classification/usability_assessment/manifest.json": "f72aa41d9461600457602be51457de1045f185d31f65c79d69e1d6f456217943",
+    "OPENPICK_V4_CLASSIFICATION_ERROR_ANALYSIS.md": "83e8dc161a4f46f5fda11687d927366674c050d3d2d044835646e7d318814bba",
+    "OPENPICK_V4_CLASSIFICATION_TASK4_FINAL_REPORT.md": "cccbe1d308f4df32e9a5d148ac8f093b4f3c6d6dbf5c55ce8805c5934e99ac76",
+    "OPENPICK_V4_CLASSIFICATION_USABILITY_REPORT.md": "8adc50d3dccd54a1fa8cbca7b40cd3709667bb1cb68da2a9b031e6c1dcea0693"
+  }
+}

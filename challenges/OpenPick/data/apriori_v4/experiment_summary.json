@@ -1,0 +1,262 @@
+{
+  "parameters": {
+    "min_support": 0.05,
+    "min_confidence": 0.5,
+    "min_lift": 1.0,
+    "max_len": 3
+  },
+  "datasets": [
+    {
+      "dataset_mode": "runtime",
+      "domain": null,
+      "exploratory": false,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": true,
+      "valid_transactions": 81,
+      "rule_count": 785,
+      "dataset_version": "sha256:46bd432677a9610ebeaf0c69fca2d04586d490778e27a4ce1e4d80a33c3ae60b",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 835,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime",
+      "domain": "Data Analysis",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": false,
+      "valid_transactions": 13,
+      "rule_count": 0,
+      "dataset_version": "sha256:a11d15ef96bc5b51d4dcb66dc8ca31c4d1d0e46aa6e23dce2b411c45c0516b1a",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 135,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime",
+      "domain": "Data Visualization",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": false,
+      "valid_transactions": 19,
+      "rule_count": 0,
+      "dataset_version": "sha256:74d8777c4981ad64174e3b59fd914bd8720e59b668d00bca8afe5ee9a22680ab",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 232,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime",
+      "domain": "Database",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": true,
+      "valid_transactions": 20,
+      "rule_count": 78,
+      "dataset_version": "sha256:ee68aaa3a854a8fb822bc65e2e0f880baa0c837fedc112340b547a665599eded",
+      "parameters": {
+        "min_support": 0.25,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 439,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime",
+      "domain": "Machine Learning",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": false,
+      "valid_transactions": 10,
+      "rule_count": 0,
+      "dataset_version": "sha256:648eaff76a6f9aa7c402a6eaf21c2cb27e28901a058ac2b510f5f7d8df50e4df",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 162,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime",
+      "domain": "Web Framework",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": true,
+      "valid_transactions": 20,
+      "rule_count": 0,
+      "dataset_version": "sha256:d6efc0df09b198e8eb7c0ad0d4aa343832c8a420d55f5f38f75370d6994b6125",
+      "parameters": {
+        "min_support": 0.25,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 199,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime+unknown",
+      "domain": null,
+      "exploratory": false,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": true,
+      "valid_transactions": 116,
+      "rule_count": 2030,
+      "dataset_version": "sha256:cfbf722950c85ac17270bb6ba53e10e0443ccab54c81bc834d4cbcf4c464a059",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 1305,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime+unknown",
+      "domain": "Data Analysis",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": false,
+      "valid_transactions": 20,
+      "rule_count": 0,
+      "dataset_version": "sha256:9f914748abeb05ec31ef06097ee1dc1fea44e98d09423de1097be36fef4d60a3",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 369,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime+unknown",
+      "domain": "Data Visualization",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": false,
+      "valid_transactions": 23,
+      "rule_count": 0,
+      "dataset_version": "sha256:9e43ccfb0a968b34dfa93c0ea19deba59b6b506f78b7966eaeb94d2263585a7a",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 298,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime+unknown",
+      "domain": "Database",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": true,
+      "valid_transactions": 26,
+      "rule_count": 79,
+      "dataset_version": "sha256:57646da70fbf7036468fd7aa10e92ed73a0df51dac98fe23274f70a5c47af7dd",
+      "parameters": {
+        "min_support": 0.19230769230769232,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 500,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime+unknown",
+      "domain": "Machine Learning",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": false,
+      "valid_transactions": 20,
+      "rule_count": 0,
+      "dataset_version": "sha256:119ddaa81447deac10d80b24ba07f01332e602eb25a01b20c8c1fda6d5364a80",
+      "parameters": {
+        "min_support": 0.05,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 460,
+        "ambiguous": 0
+      }
+    },
+    {
+      "dataset_mode": "runtime+unknown",
+      "domain": "Web Framework",
+      "exploratory": true,
+      "recommendation_scope": "global_runtime",
+      "mining_enabled": true,
+      "valid_transactions": 28,
+      "rule_count": 2,
+      "dataset_version": "sha256:4690543734f2a38e65356ed9c938458315fd8a642a6da05877e882402c7fc72d",
+      "parameters": {
+        "min_support": 0.17857142857142858,
+        "min_confidence": 0.5,
+        "min_lift": 1.0,
+        "max_len": 3
+      },
+      "identity_counts": {
+        "matched": 0,
+        "unmatched": 382,
+        "ambiguous": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "reviewed": 20,
+  "review_counts": {
+    "A": 16,
+    "B": 4,
+    "C": 0,
+    "D": 0
+  },
+  "accepted": 20,
+  "sampling_scope": "20 个定向抽查样本",
+  "basic_fit_cases": [
+    {
+      "review_id": "R01",
+      "repository_id": 43,
+      "full_name": "aleju/imgaug",
+      "cluster_id": 0,
+      "cluster_name": "机器学习与模型开发",
+      "cluster_profile": "该簇包含 32 个项目，描述常见词为 learning、machine、open、python、analysis。12 个项目有已观察到的运行时包，常见包为 numpy、pandas、scikit-learn、scipy。",
+      "description": "Image augmentation for machine learning experiments.",
+      "text_status": "有效文本",
+      "sampling_type": "代表",
+      "sampling_reason": "有效文本中中心距离第 1、簇关键词权重第 3；按 70% / 30% 的排名加权选取。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.36618776959123334,
+      "center_margin": 0.6985399378739731,
+      "tfidf": [
+        {
+          "keyword": "machine",
+          "tfidf": 0.7152876257896423
+        },
+        {
+          "keyword": "learning",
+          "tfidf": 0.6988301873207092
+        }
+      ],
+      "stars": 14740,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": [],
+      "review_result": "B",
+      "supplementary_comment": "",
+      "profile_difference": "图像增强属于训练数据准备和实验支撑。machine、learning 符合机器学习主题，具体的增强用途来自描述。原名称对实验支撑工具覆盖不够显式。"
+    },
+    {
+      "review_id": "R03",
+      "repository_id": 55,
+      "full_name": "anbeime/skill",
+      "cluster_id": 0,
+      "cluster_name": "机器学习与模型开发",
+      "cluster_profile": "该簇包含 32 个项目，描述常见词为 learning、machine、open、python、analysis。12 个项目有已观察到的运行时包，常见包为 numpy、pandas、scikit-learn、scipy。",
+      "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.771）。本条优先从 Stars 不高于本簇中位数的项目中筛选。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9401046837552571,
+      "center_margin": 0.04595085803665766,
+      "tfidf": [
+        {
+          "keyword": "automated",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "document",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "programming",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "workflows",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "机器学习",
+          "tfidf": 0.32361695170402527
+        },
+        {
+          "keyword": "comprehensive",
+          "tfidf": 0.3046637177467346
+        },
+        {
+          "keyword": "processing",
+          "tfidf": 0.3046637177467346
+        },
+        {
+          "keyword": "curated",
+          "tfidf": 0.28996244072914124
+        }
+      ],
+      "stars": 9900,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": [],
+      "review_result": "B",
+      "supplementary_comment": "",
+      "profile_difference": "主要用途是多领域 AI Agent 技能发现和分发。机器学习只是众多覆盖方向之一，自动化、文档和编程词同样突出。与最近其他簇的平方距离差约 0.046。"
+    },
+    {
+      "review_id": "R19",
+      "repository_id": 24,
+      "full_name": "LeonChaoX/qinyan-academic-skills",
+      "cluster_id": 3,
+      "cluster_name": "数据库与SQL工具",
+      "cluster_profile": "该簇包含 39 个项目，描述常见词为 database、data、sql、ai、databases。21 个项目有已观察到的运行时包，常见包为 httpx、requests、pyyaml、typing-extensions。",
+      "description": "A curated, multilingual library of 182 installable AI agent skills for end-to-end academic research—spanning literature discovery, scientific writing, grant development, bioinformatics, drug discovery, clinical research, machine learning, and data analysis.",
+      "text_status": "有效文本",
+      "sampling_type": "簇内差异",
+      "sampling_reason": "与已选代表和差异样本的最小文本余弦距离最大（0.968）。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9271786422866451,
+      "center_margin": 0.13194065361771934,
+      "tfidf": [
+        {
+          "keyword": "discovery",
+          "tfidf": 0.44608747959136963
+        },
+        {
+          "keyword": "end",
+          "tfidf": 0.44608747959136963
+        },
+        {
+          "keyword": "research",
+          "tfidf": 0.41996151208877563
+        },
+        {
+          "keyword": "academic",
+          "tfidf": 0.22304373979568481
+        },
+        {
+          "keyword": "drug",
+          "tfidf": 0.22304373979568481
+        },
+        {
+          "keyword": "development",
+          "tfidf": 0.20998075604438782
+        },
+        {
+          "keyword": "writing",
+          "tfidf": 0.20998075604438782
+        },
+        {
+          "keyword": "curated",
+          "tfidf": 0.19984832406044006
+        }
+      ],
+      "stars": 1069,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": [],
+      "review_result": "B",
+      "supplementary_comment": "",
+      "profile_difference": "主要用途是科研 Agent 技能库，关涉文献发现、写作及数据分析。主要文本词指向科研流程，现有归档缺少数据库或 SQL 作为核心功能的证据。"
+    },
+    {
+      "review_id": "R20",
+      "repository_id": 17,
+      "full_name": "zi-yue-1129/DATAGEN",
+      "cluster_id": 3,
+      "cluster_name": "数据库与SQL工具",
+      "cluster_profile": "该簇包含 39 个项目，描述常见词为 database、data、sql、ai、databases。21 个项目有已观察到的运行时包，常见包为 httpx、requests、pyyaml、typing-extensions。",
+      "description": "DATAGEN: AI-driven multi-agent research assistant automating hypothesis generation, data analysis, and report writing. ",
+      "text_status": "有效文本",
+      "sampling_type": "边界",
+      "sampling_reason": "排除代表后，最近其他簇与所属簇的平方中心距离差最小（0.086）；差值越小，归属越不明确。",
+      "model_version": "20261127T170332Z-7af4a431/all_euclidean_k-means++_4_text/71",
+      "center_cost": 0.9166481647169441,
+      "center_margin": 0.08563898473122789,
+      "tfidf": [
+        {
+          "keyword": "assistant",
+          "tfidf": 0.3861684799194336
+        },
+        {
+          "keyword": "generation",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "report",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "research",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "writing",
+          "tfidf": 0.3635517954826355
+        },
+        {
+          "keyword": "multi",
+          "tfidf": 0.33167535066604614
+        },
+        {
+          "keyword": "agent",
+          "tfidf": 0.2997988760471344
+        },
+        {
+          "keyword": "ai",
+          "tfidf": 0.24979937076568604
+        }
+      ],
+      "stars": 1818,
+      "runtime_status": "unknown",
+      "runtime_partial": true,
+      "runtime_dependencies": [],
+      "review_result": "B",
+      "supplementary_comment": "",
+      "profile_difference": "主要用途是多智能体科研助理，面向假设生成、数据分析与报告写作。其用途与分析及 AI 工作流交叉，项目主要词缺少 SQL 用途信号。与最近其他簇的平方距离差约 0.086。"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "original_name": "机器学习与模型开发",
+      "recommended_name": "机器学习与模型开发及实验工具",
+      "definition": "以机器学习模型及实验为核心，覆盖训练数据增强和模型编译等支撑环节。",
+      "project_count": 32,
+      "sampled": 5,
+      "review_counts": {
+        "A": 3,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "technical_features": "learning 与 machine 指向核心用途，open、python、analysis 较宽泛。典型项目涉及图像增强、机器学习库与模型编译。",
+      "keywords": [
+        {
+          "term": "learning",
+          "projects": 32
+        },
+        {
+          "term": "machine",
+          "projects": 32
+        },
+        {
+          "term": "open",
+          "projects": 8
+        },
+        {
+          "term": "python",
+          "projects": 8
+        },
+        {
+          "term": "analysis",
+          "projects": 6
+        },
+        {
+          "term": "data",
+          "projects": 6
+        },
+        {
+          "term": "model",
+          "projects": 5
+        },
+        {
+          "term": "framework",
+          "projects": 5
+        },
+        {
+          "term": "source",
+          "projects": 4
+        },
+        {
+          "term": "models",
+          "projects": 3
+        }
+      ],
+      "runtime_observed_projects": 12,
+      "runtime_dependencies": {
+        "numpy": 9,
+        "pandas": 7,
+        "scikit-learn": 7,
+        "scipy": 6,
+        "matplotlib": 4,
+        "joblib": 3,
+        "protobuf": 3,
+        "requests": 3,
+        "sqlalchemy": 3,
+        "tqdm": 3
+      },
+      "runtime_interpretation": "scikit-learn 支持模型开发定位，NumPy、SciPy 支持科学计算。pandas 也常见于分析可视化，区分度有限。",
+      "typical_projects": [
+        {
+          "full_name": "aleju/imgaug",
+          "description": "Image augmentation for machine learning experiments."
+        },
+        {
+          "full_name": "scikit-learn/scikit-learn",
+          "description": "scikit-learn: machine learning in Python"
+        },
+        {
+          "full_name": "apache/tvm",
+          "description": "Open Machine Learning Compiler Framework"
+        }
+      ],
+      "neighboring_fields": "按主要产出区分。训练准备、模型或实验工具靠近本簇，数据探索与图表呈现靠近 Cluster 2。",
+      "confidence": "中高。核心方向明确，通用技能库的归属证据较弱。",
+      "boundary_cases": "imgaug 可纳入实验工具。多用途 Agent 技能目录仅在机器学习是主要用途时支持该标签。"
+    },
+    {
+      "cluster_id": 1,
+      "original_name": "Web框架与应用开发",
+      "recommended_name": "Web框架与应用开发",
+      "definition": "以构建 Web 应用、服务接口和框架扩展为主。",
+      "project_count": 31,
+      "sampled": 5,
+      "review_counts": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "technical_features": "web、framework、django 直接体现框架用途，python 与 management 辅助区分度有限。典型项目涵盖 Web 框架和邮件队列扩展。",
+      "keywords": [
+        {
+          "term": "web",
+          "projects": 30
+        },
+        {
+          "term": "framework",
+          "projects": 28
+        },
+        {
+          "term": "python",
+          "projects": 18
+        },
+        {
+          "term": "django",
+          "projects": 11
+        },
+        {
+          "term": "management",
+          "projects": 5
+        },
+        {
+          "term": "fast",
+          "projects": 4
+        },
+        {
+          "term": "library",
+          "projects": 4
+        },
+        {
+          "term": "built",
+          "projects": 4
+        },
+        {
+          "term": "using",
+          "projects": 4
+        },
+        {
+          "term": "applications",
+          "projects": 3
+        }
+      ],
+      "runtime_observed_projects": 21,
+      "runtime_dependencies": {
+        "django": 6,
+        "click": 5,
+        "pyyaml": 4,
+        "jinja2": 4,
+        "httpx": 4,
+        "asgiref": 3,
+        "tzdata": 3,
+        "pillow": 3,
+        "orjson": 3,
+        "fastapi": 3
+      },
+      "runtime_interpretation": "Django、Jinja2、ASGI 相关的 asgiref 和 FastAPI 支持定位。Click、PyYAML 用途广泛。",
+      "typical_projects": [
+        {
+          "full_name": "Pylons/pyramid",
+          "description": "Pyramid - A Python web framework"
+        },
+        {
+          "full_name": "django/django",
+          "description": "The Web framework for perfectionists with deadlines."
+        },
+        {
+          "full_name": "pinax/django-mailer",
+          "description": "mail queuing and management for the Django web framework"
+        }
+      ],
+      "neighboring_fields": "Web 项目的主要产出通常是应用服务或请求接口。数据仪表盘也可使用 Web 技术，核心产出是分析结果时更接近 Cluster 2。",
+      "confidence": "高。5 个抽查均符合，框架词和依赖相互印证。",
+      "boundary_cases": "Web 与数据库接口、数据处理可能重叠。ibis 是本轮边界样本，人工评为符合，仍宜结合主要用途解释。"
+    },
+    {
+      "cluster_id": 2,
+      "original_name": "数据分析与可视化",
+      "recommended_name": "数据分析与可视化",
+      "definition": "以探索、解释数据并通过图表或交互界面呈现结果为主。",
+      "project_count": 47,
+      "sampled": 5,
+      "review_counts": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "technical_features": "data、visualization、analysis、interactive 支持定位，python 较宽泛。典型用途包括专题图表、文本主题和交互展示。",
+      "keywords": [
+        {
+          "term": "data",
+          "projects": 47
+        },
+        {
+          "term": "visualization",
+          "projects": 23
+        },
+        {
+          "term": "analysis",
+          "projects": 19
+        },
+        {
+          "term": "python",
+          "projects": 10
+        },
+        {
+          "term": "interactive",
+          "projects": 5
+        },
+        {
+          "term": "visualizations",
+          "projects": 5
+        },
+        {
+          "term": "high",
+          "projects": 4
+        },
+        {
+          "term": "tools",
+          "projects": 4
+        },
+        {
+          "term": "based",
+          "projects": 4
+        },
+        {
+          "term": "library",
+          "projects": 4
+        }
+      ],
+      "runtime_observed_projects": 27,
+      "runtime_dependencies": {
+        "pandas": 16,
+        "numpy": 16,
+        "matplotlib": 12,
+        "python-dotenv": 6,
+        "pyyaml": 6,
+        "requests": 6,
+        "scipy": 6,
+        "ipywidgets": 4,
+        "openai": 4,
+        "pydantic": 4
+      },
+      "runtime_interpretation": "pandas、NumPy 支持数据处理，Matplotlib、ipywidgets 支持图表与交互。python-dotenv 的区分度有限。",
+      "typical_projects": [
+        {
+          "full_name": "simonblowsnow/COVID-19-Visualization",
+          "description": "2019新型冠状病毒疫情可视化。COVID-2019(原NCOV)，武汉(WuHan)疫情、全国疫情地图及时间轴变化，各省市地图及疫情曲线。疫情数据分析系统，疫情小区可视化，COVID-2019 Data Visualization Analysis System (前端+后端+数据清洗)"
+        },
+        {
+          "full_name": "charlesdedampierre/BunkaTopics",
+          "description": "🗺️ Data Cleaning and Textual Data Visualization  🗺️"
+        },
+        {
+          "full_name": "patois/IDACyber",
+          "description": "Data Visualization Plugin for IDA Pro"
+        }
+      ],
+      "neighboring_fields": "聚焦分析成果和呈现。Cluster 3 的核心聚焦存取和查询，Cluster 0 聚焦模型训练与实验。",
+      "confidence": "高。5 个抽查均符合，词项和分析可视化依赖一致。",
+      "boundary_cases": "文本主题可能借助机器学习，仪表盘可能依赖 Web。两类情况均应依据项目主要产出判断。"
+    },
+    {
+      "cluster_id": 3,
+      "original_name": "数据库与SQL工具",
+      "recommended_name": "数据库与SQL工具",
+      "definition": "以数据库访问、查询构建、SQL 学习及数据库安全测试工具为主，包含科研与数据工作流边界项目。",
+      "project_count": 39,
+      "sampled": 5,
+      "review_counts": {
+        "A": 3,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "accepted": 5,
+      "technical_features": "database、databases、sql 支持核心定位，data 与 ai 跨域。典型项目覆盖查询构建、教程与数据库安全测试。",
+      "keywords": [
+        {
+          "term": "database",
+          "projects": 12
+        },
+        {
+          "term": "data",
+          "projects": 11
+        },
+        {
+          "term": "sql",
+          "projects": 9
+        },
+        {
+          "term": "ai",
+          "projects": 9
+        },
+        {
+          "term": "databases",
+          "projects": 8
+        },
+        {
+          "term": "agent",
+          "projects": 6
+        },
+        {
+          "term": "open",
+          "projects": 6
+        },
+        {
+          "term": "analysis",
+          "projects": 6
+        },
+        {
+          "term": "python",
+          "projects": 5
+        },
+        {
+          "term": "code",
+          "projects": 5
+        }
+      ],
+      "runtime_observed_projects": 21,
+      "runtime_dependencies": {
+        "httpx": 10,
+        "requests": 10,
+        "pyyaml": 10,
+        "typing-extensions": 8,
+        "pydantic": 8,
+        "cryptography": 7,
+        "psutil": 7,
+        "uvicorn": 7,
+        "sqlalchemy": 7,
+        "click": 6
+      },
+      "runtime_interpretation": "SQLAlchemy 提供较直接的数据库生态旁证。更高频的 HTTPX、Requests、PyYAML、typing-extensions 属通用依赖，定位证据较弱。",
+      "typical_projects": [
+        {
+          "full_name": "sqlmapproject/sqlmap",
+          "description": "Automatic SQL injection and database takeover tool"
+        },
+        {
+          "full_name": "kayak/pypika",
+          "description": "PyPika is a python SQL query builder that exposes the full richness of the SQL language using a syntax that reflects the resulting query. PyPika excels at all sorts of SQL queries but is especially useful for data analysis."
+        },
+        {
+          "full_name": "mouredev/hello-sql",
+          "description": "Curso para aprender los fundamentos del lenguaje SQL y bases de datos relacionales desde cero y para principiantes."
+        }
+      ],
+      "neighboring_fields": "核心项目的主要产出是数据库操作、存取或查询。科研 Agent 与分析工具的主要产出是研究辅助或分析结果。",
+      "confidence": "中。核心语义清晰，两个科研 Agent 样本显示出边界混杂。",
+      "boundary_cases": "保留核心簇名，明确科研 Agent 和数据分析工作流边界。现有证据只支持把通用 AI 与科研用途列为边界。"
+    }
+  ],
+  "source_sha256": {
+    "OPENPICK_V4_KMEANS_MANUAL_REVIEW.md": "475f5e7c92899888ca0964ee0a5c226dc0386428e685feb122400dbaebe2c703",
+    "data\\openpick.db": "9b954794808006192b5fd35ab2ca712b69869caa1f8d32a47fb1eb47066a4999",
+    "data\\experiments\\kmeans\\manual_review\\manual_review_results.json": "20b71d1299d49d4a88d77ff7bae19b859a317dc15fb625d7a2be0a307b0a64b7",
+    "data\\experiments\\kmeans\\manual_review\\review_samples.json": "e16ad853434d3cb4777d835c59435eae7ae8cb18674816b3654bab037e098f1b",
+    "data\\experiments\\kmeans\\20261127T170332Z-7af4a431\\cluster_assignments.csv": "27481c46ca25e78cec6e04aec529c4fe2542d0be663554f174513461ff7efb74",
+    "data\\experiments\\kmeans\\20261127T170332Z-7af4a431\\cluster_profiles.csv": "850824a963498af89488be2b7911afa1437fcd988706e1a2a2260f8b6d0169ab",
+    "data\\experiments\\kmeans\\20261127T170332Z-7af4a431\\cluster_keywords.csv": "c91e06dd214329aeda112437f2a921de20ab5a87cee13c1a26379a7fbb9e357f"
+  },
+  "decision": {
+    "primary": "Text Only 欧氏 K=4（暂定）",
+    "controls": [
+      "球面 K=4",
+      "欧氏 K=5"
+    ],
+    "recommend_label_taxonomy_design": true,
+    "classification_training_started": false
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "feature_source": "C:\\Projects\\OpenPick\\data\\features\\final\\382aee9c07494fd6896782bdd417daa9",
+  "feature_manifest_sha256": "a797ecf4bc99041ed26d45042ae2f6adc78b9957d7663b25fa8205d445284881",
+  "database_sha256_before": "9b954794808006192b5fd35ab2ca712b69869caa1f8d32a47fb1eb47066a4999",
+  "database_sha256_after": "9b954794808006192b5fd35ab2ca712b69869caa1f8d32a47fb1eb47066a4999",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71,
+    97
+  ],
+  "grid": [
+    {
+      "k": 2,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 6,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 8,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "random",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "cosine",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "cosine",
+      "init": "random",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "strict",
+      "max_iter": 300
+    },
+    {
+      "k": 3,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "strict",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "random",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "cosine",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "cosine",
+      "init": "random",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "strict",
+      "max_iter": 300
+    },
+    {
+      "k": 4,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "strict",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "random",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "cosine",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "cosine",
+      "init": "random",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "all",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "strict",
+      "max_iter": 300
+    },
+    {
+      "k": 5,
+      "random_state": 0,
+      "n_init": 3,
+      "blocks": [
+        "text",
+        "runtime",
+        "metadata"
+      ],
+      "geometry": "euclidean",
+      "init": "k-means++",
+      "scope": "strict",
+      "max_iter": 300
+    }
+  ],
+  "weights": {
+    "text": 1.0,
+    "runtime": 0.2,
+    "metadata": 0.1
+  },
+  "environment": {
+    "python": "3.11.0",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2"
+  },
+  "visualization": {
+    "pca_solver": "arpack",
+    "seed": 11,
+    "tsne_metric": "cosine",
+    "perplexity": 20,
+    "tsne_max_iter": 1000,
+    "tsne_init": "random"
+  },
+  "artifacts_sha256": {
+    "cluster_assignments.csv": "27481c46ca25e78cec6e04aec529c4fe2542d0be663554f174513461ff7efb74",
+    "cluster_keywords.csv": "c91e06dd214329aeda112437f2a921de20ab5a87cee13c1a26379a7fbb9e357f",
+    "cluster_profiles.csv": "850824a963498af89488be2b7911afa1437fcd988706e1a2a2260f8b6d0169ab",
+    "experiment_summary.json": "2300e86479ad80d8fd63abbaaa307e02b46eb35ced073eca452bd23e35655ff7",
+    "models/all_cosine_k-means++_3_text_11.json": "d37181781bea14176beed7c24309b8e05619fc167943470e8512c6c10d17257c",
+    "models/all_cosine_k-means++_3_text_23.json": "65b81af86f213f1779c3248c478f81f2f9e7f454f85705e0f42a638d3c3069bf",
+    "models/all_cosine_k-means++_3_text_37.json": "86562d6f33ae0e681ae750bf4e0cf065b802251a635c33a6fbf63abad136e3f4",
+    "models/all_cosine_k-means++_3_text_53.json": "8070e95618a35a7fc6f9e2910a52f5f8fadb1d3b4fff84fcb1a632908af6933b",
+    "models/all_cosine_k-means++_3_text_71.json": "8942e2b404d421a35ca5651d579dd9aeac10d893829738ec836298501a896714",
+    "models/all_cosine_k-means++_3_text_97.json": "11c328457122e1977dd2f48350b0af1c2aeff9b53040b597c8b8e4ffb8536887",
+    "models/all_cosine_k-means++_4_text_11.json": "79cadfae2a8eb7cf2280b33e3e1d3cbf5d1f74e566831d62a10b35ce43badacc",
+    "models/all_cosine_k-means++_4_text_23.json": "b51bfe5b504a8d057822d1376f23fdae8755046fa3be748421934cd0b571afd0",
+    "models/all_cosine_k-means++_4_text_37.json": "9298755bcf41e2f24032f040d3298cdb626aa2156f4ee6ca9e4b568ca75717aa",
+    "models/all_cosine_k-means++_4_text_53.json": "0c1b1405df3141768d8c808812604d0afe216a360951fba088616422eb8b260d",
+    "models/all_cosine_k-means++_4_text_71.json": "710505a086dcd104147cd6406fd1dcf99bebcb80334ad01cd7fd1f5b9efed9f5",
+    "models/all_cosine_k-means++_4_text_97.json": "cfe9d9882bb964dba06cc078c27ffe6c13a136b5e4faf6ceaa91a54fa86b141f",
+    "models/all_cosine_k-means++_5_text_11.json": "af5ed2a5000ebc4957ad163cbbc98f94687b335fecfcbcfeb442057d07b8d007",
+    "models/all_cosine_k-means++_5_text_23.json": "12c3a6d8619b1ff1a80830b4ecda91af2f724a6e3d2295b149f169eed5024c41",
+    "models/all_cosine_k-means++_5_text_37.json": "cd0fb9978fe6f5bba1610186310dce3a114da87bb64642e512fc0f42c2965006",
+    "models/all_cosine_k-means++_5_text_53.json": "9df6305785d22d0ea7e4c211201c92879eee3cbf3c56d5a03ac5ecbdaa2802e8",
+    "models/all_cosine_k-means++_5_text_71.json": "794fe64e9a83461404c771a9d490bb0aab2517f9141805243635b3ce2b492a8d",
+    "models/all_cosine_k-means++_5_text_97.json": "15705b3630f3323adbc104d044109125602e30b6dfb527b37f1756a2eebfa729",
+    "models/all_cosine_random_3_text_11.json": "74396b6b4def1f7dc7647a045a371ea9c0efc8e2b3b250c666976dd0c36e4169",
+    "models/all_cosine_random_3_text_23.json": "54f1894b4dbd8fa2f66bf83261089f40a23f04a2831298c5906cdcde6e41546a",
+    "models/all_cosine_random_3_text_37.json": "81c359e32cad71806456a90df3a3c2a69b98406f412ff6c000cfacc0f761d314",
+    "models/all_cosine_random_3_text_53.json": "5eeac1d0cbceca24263ff107ffe2131f5ea0c1216f134862b5f99256692b72d9",
+    "models/all_cosine_random_3_text_71.json": "4deda518cff23d95c32b2a93b418a22a2a207f02710b781e4f4552e9201b2c04",
+    "models/all_cosine_random_3_text_97.json": "6e21eb2671e911bdc22ff07289428766bce3a16f5be9f9f9cc5c2bc8c21f9b87",
+    "models/all_cosine_random_4_text_11.json": "5ceada8ebcca705f35bf011771c978a401a8356e2498ab9515b6cad98f84c94c",
+    "models/all_cosine_random_4_text_23.json": "786dc645d060fda5165719be0ec24f06caa3c280ea77aed703fcb4fbcae63e66",
+    "models/all_cosine_random_4_text_37.json": "14d59f552931bad1ba1a8ada3cf1097f4242f70e4ff670562e3bcbb43ba23031",
+    "models/all_cosine_random_4_text_53.json": "489aa5c63613d307379d77b38a14bd73f3333cc7cdf91a0c031d2f49826f64ca",
+    "models/all_cosine_random_4_text_71.json": "50bc85f330f94e12bb70d5dadef399e81bbe737dcda1f954c9f1dec4a1724d42",
+    "models/all_cosine_random_4_text_97.json": "2e78cb79c433138bce46c0021644be0950e818aac658d3146008033b4f7419e8",
+    "models/all_cosine_random_5_text_11.json": "d78bc4e7b871767493ad98d9d6ad21de742840ce2b0a10e95b1a26face8dbe5d",
+    "models/all_cosine_random_5_text_23.json": "64a1df695a7c01b0869c55e65e9eb139bffc145d3938feb05627b18bfb522ec2",
+    "models/all_cosine_random_5_text_37.json": "3605057b5b0e1037a005a543c82ed5ff6b8813984e306b12a478cc37b89e32eb",
+    "models/all_cosine_random_5_text_53.json": "4b9bfb5c4bf0682d8243fec91ecade4d61bc759ae74b8f632114bda06af1387d",
+    "models/all_cosine_random_5_text_71.json": "466d34284ac426d93ace026b4924aebadb8aa09572376c6cad9a0d9956d3c5f2",
+    "models/all_cosine_random_5_text_97.json": "8802cb4a8bde8fc941ce7c7e7a1325aa1c3ee03ce5098900849f10e5bab062f6",
+    "models/all_euclidean_k-means++_2_text_11.json": "966116df7c8ef4dc72de53095470796b4fc4c3539bdd1ba1acd53ab6991d0470",
+    "models/all_euclidean_k-means++_2_text_23.json": "8a1ac6157cf63a2dceb7c521828d03da6893b5ad690d7a8cd70652f8f546fda9",
+    "models/all_euclidean_k-means++_2_text_37.json": "514246398d7a72d206d0971e051a498308e34ea14c5adbddf05f243d44f4c425",
+    "models/all_euclidean_k-means++_2_text_53.json": "2b0bdc0a2679f2d70c971f05c9258d9de6b1f502325bfb4f96f2fe5366dec22e",
+    "models/all_euclidean_k-means++_2_text_71.json": "59e3fe1e5ef8ae943e97ed5c0e5e47ae3577af96cd0857d91b53d82baf15194d",
+    "models/all_euclidean_k-means++_2_text_97.json": "9d6f3697c740831a949a0775e7b61ef143220e83511a650541f558e7f0ab8013",
+    "models/all_euclidean_k-means++_3_text-metadata_11.json": "7156a96eaf7c6cbf44bb06925425179e6580966b49ba13ba746311dc5bd75abd",
+    "models/all_euclidean_k-means++_3_text-metadata_23.json": "592e9b71e34e9e43bd34e5137d655b3c1b732225c650311d95293b64ce9fc62f",
+    "models/all_euclidean_k-means++_3_text-metadata_37.json": "352b3f8fdca9450b08047057f7918b0b2012a38ae26f0c98df4824e4113b614b",
+    "models/all_euclidean_k-means++_3_text-metadata_53.json": "36098d1d9b05e3a764d353364d9fc4e3b8afb9b7af1dcf529f3500c853b6f74c",
+    "models/all_euclidean_k-means++_3_text-metadata_71.json": "53a06ff5eaa8ec1d32972d6e1e78a53c16dc20aea28cc3c2b15b7999fdf3d026",
+    "models/all_euclidean_k-means++_3_text-metadata_97.json": "3b1068a97d1cba2ed7654f24071d908bc15899672aea34f0e3c7605a4753259f",
+    "models/all_euclidean_k-means++_3_text-runtime-metadata_11.json": "bb6fc4c88380eccea6db69abec60f386f253a5a5e4f3984f8900a4da1ce5b574",
+    "models/all_euclidean_k-means++_3_text-runtime-metadata_23.json": "6bcee319276f392bd43d13073950b8f08b423443e2cae77998fb273738ee7784",
+    "models/all_euclidean_k-means++_3_text-runtime-metadata_37.json": "0b08756ac8bd1bd98f49b1bf1d1ea9de980f70c29f6f40a3c5d74032030fbe9f",
+    "models/all_euclidean_k-means++_3_text-runtime-metadata_53.json": "4b3118b08f9cfcec21b629b605ce7edf9e6a1180735fef3bd4fcc7af8e317ebb",
+    "models/all_euclidean_k-means++_3_text-runtime-metadata_71.json": "398e5d853ffa2fd77185b8baa056919b6bab57232c27d3c41d4ddbb508b5acbf",
+    "models/all_euclidean_k-means++_3_text-runtime-metadata_97.json": "1cf309d5186963f27fc78cddcb501adef57135d6e6bd53b14a1b233528f94ec7",
+    "models/all_euclidean_k-means++_3_text-runtime_11.json": "dd2002bbf54b745f9a63b1572078156a01e1a6671e67bc244ee3c487089c6cb6",
+    "models/all_euclidean_k-means++_3_text-runtime_23.json": "39740782afb7c58ac49711a8a92fe8da6d9d2142d29db186abc7e6a66260b7c3",
+    "models/all_euclidean_k-means++_3_text-runtime_37.json": "48894017d9e28e81f42b74912271e694f50f80f0aebb8705c56a156fd755e95f",
+    "models/all_euclidean_k-means++_3_text-runtime_53.json": "522dff1b1523945a5c6483868e0f51bc3b82eeb7b13a4f224478e47e0b527ecd",
+    "models/all_euclidean_k-means++_3_text-runtime_71.json": "e8fe855f263556cab7f12d006022aadc5910ac5efc32613e1cd6550625368585",
+    "models/all_euclidean_k-means++_3_text-runtime_97.json": "96a63442c7ea9c493e4b8049ace7b4def7c10a46b309ab0bf16dbc68ef2d6e0a",
+    "models/all_euclidean_k-means++_3_text_11.json": "babcbff99abbf637dc92df2bac8bef93cbc53d9c7997776d81b148bf78a6544b",
+    "models/all_euclidean_k-means++_3_text_23.json": "dd0410f8ed486c78085178fd1405aedc3b359be9d1c1c73ec3264481a15d1d88",
+    "models/all_euclidean_k-means++_3_text_37.json": "1cb6f093e9dd8c102bc2934280124a3e7fd5751f7a6648230ae9983c41a22524",
+    "models/all_euclidean_k-means++_3_text_53.json": "589c74e8e94fb14a4dccc34b220266585ba79d181dabed07f63061f21ab3c3d4",
+    "models/all_euclidean_k-means++_3_text_71.json": "66e5334fb14fad7787656d1b0b7cc89cf5bce667bccaa8c1f4c81fdc3055320c",
+    "models/all_euclidean_k-means++_3_text_97.json": "3ad3430ae160a5ca535f530970f91e63407b3e6e62d448f92f103615b93b5673",
+    "models/all_euclidean_k-means++_4_text-metadata_11.json": "1b64578fa8790b43a04c932c8999e0acf90f5de00f0fbd637b7db9bba5e8ee55",
+    "models/all_euclidean_k-means++_4_text-metadata_23.json": "3c60c02a6e078316f59375689d52984a27b05ff2eaf76c866551aca22c2aa2f8",
+    "models/all_euclidean_k-means++_4_text-metadata_37.json": "062b9cdd68cd18c3da70e2709b1df69fb57a952baec439a14c22ae460f92f94a",
+    "models/all_euclidean_k-means++_4_text-metadata_53.json": "919b9973a772206a6f508ecdd9b4b56b73294dcca70024ecf1b492b91c9776fc",
+    "models/all_euclidean_k-means++_4_text-metadata_71.json": "e271adf80d4d74e6964d73ef02e81ad44ad781bd77f417958e1663405df576c0",
+    "models/all_euclidean_k-means++_4_text-metadata_97.json": "dcdbd224b8802554e6c49c9a0a652526f1706c0273c459dc69f35c482b497b58",
+    "models/all_euclidean_k-means++_4_text-runtime-metadata_11.json": "1936e8663ceecd5160e9e75d6d21e71afca813a81a01b0e10b00a94683e6986d",
+    "models/all_euclidean_k-means++_4_text-runtime-metadata_23.json": "882b32496ba809e0d44075f60dda61db338b5ec44941e65ba2eed08a7bad8a4c",
+    "models/all_euclidean_k-means++_4_text-runtime-metadata_37.json": "7ae469a1c452e630d2360068f242e71235f4af59b52e6238ab146f22d8028c0a",
+    "models/all_euclidean_k-means++_4_text-runtime-metadata_53.json": "f63426000ced4579917eafae3b844708524ea5012de96db190435b1a4ba8a586",
+    "models/all_euclidean_k-means++_4_text-runtime-metadata_71.json": "cfd73d44dcf4b32668d5705b6af51e78c3fd6699778c145531123c05bde49902",
+    "models/all_euclidean_k-means++_4_text-runtime-metadata_97.json": "0c528f7ad2faacb26891389fd0cceb23a99f868cf3c61aed8f0492b5639bee68",
+    "models/all_euclidean_k-means++_4_text-runtime_11.json": "bc487c88a200e83eeced727072700d90e5c0c6b760857cdedccee4155dfbf2e5",
+    "models/all_euclidean_k-means++_4_text-runtime_23.json": "14cbebd1558407bb3672920bc6d6ac2383b795fcfdaf1cb0c05eeb3ce1bf185f",
+    "models/all_euclidean_k-means++_4_text-runtime_37.json": "7eae47c38b4c8c195ad9c551dfff9523e96d244d066947c846e77652e8d1b81c",
+    "models/all_euclidean_k-means++_4_text-runtime_53.json": "a12d95e3286c65b036211554597d5fa218c30462b0410084fc5c39e4d01a358e",
+    "models/all_euclidean_k-means++_4_text-runtime_71.json": "87f1335415c3b5df46ad810be10a51f6cec3520203c1de76044288befbe150a7",
+    "models/all_euclidean_k-means++_4_text-runtime_97.json": "35d0a537cd37d2effd568c6524ae9bbca683e3b75ee8c6f21eb8913972d10f64",
+    "models/all_euclidean_k-means++_4_text_11.json": "c915aaec15bdd9f8c9e97041795eb68e7617123a6e5b6d482ffc52b44773cea7",
+    "models/all_euclidean_k-means++_4_text_23.json": "10ce91fc409989a61248666686dc05897ae86a92a8df43f80a35c1c48191520c",
+    "models/all_euclidean_k-means++_4_text_37.json": "86b5eee239379501823681a6f692dfe27518df4437520c1f8005bbcb577b378b",
+    "models/all_euclidean_k-means++_4_text_53.json": "28c6f56103f57c167c39715a67335b8731c7a9130f10c8e70004361d556aa75b",
+    "models/all_euclidean_k-means++_4_text_71.json": "1dc464eda8be9b79c161f90c35d9226b1f56f3801872e1862c98357ac7a4448c",
+    "models/all_euclidean_k-means++_4_text_97.json": "250b31860d77b1e90fc6e921a599d7c073c6bf3d76c9f980b70fbef1a490f296",
+    "models/all_euclidean_k-means++_5_text-metadata_11.json": "cf04107f8aca1f9dc3d4778e0efa87502c9c05eac5d6910fd2a6c9bb66d51c53",
+    "models/all_euclidean_k-means++_5_text-metadata_23.json": "526a54ef08caed072ef30c8fbabad436f3dbd29e6eca2a67d6a0f9c4b9a1e939",
+    "models/all_euclidean_k-means++_5_text-metadata_37.json": "49fa4dd8c6fc7ef33f2d91ae38ec4cf5bc9d87cf2f89cd95a0eb7fd7057612aa",
+    "models/all_euclidean_k-means++_5_text-metadata_53.json": "d962eabc31b69b9a4fe00c87713cb067643207f5ad0aafb573a9acdb0997d47c",
+    "models/all_euclidean_k-means++_5_text-metadata_71.json": "7057b1172bc4db408ffe290da358b20f4543ea2d9d7cfde76374550628580c26",
+    "models/all_euclidean_k-means++_5_text-metadata_97.json": "b44bdb6c1ac92688b354855fa5dcd6f144a67ba82ddbc5042bb2c88b2a04c138",
+    "models/all_euclidean_k-means++_5_text-runtime-metadata_11.json": "90070973d2327dd79460f534dc91986ed2991815c55e6317fef952ecea5d55b1",
+    "models/all_euclidean_k-means++_5_text-runtime-metadata_23.json": "9fd49321c7315453940cfcfc9c6bac69bd84abca459d0bba4e6675f526a74148",
+    "models/all_euclidean_k-means++_5_text-runtime-metadata_37.json": "b80312ee870b608124c4a6690efd255edbe9e714adcb3f85e4a56336e0258a2e",
+    "models/all_euclidean_k-means++_5_text-runtime-metadata_53.json": "c923dc6236ace3759b96cc6717d009e7e07f41dfa8bc9adb8fcab3df7812c916",
+    "models/all_euclidean_k-means++_5_text-runtime-metadata_71.json": "e80051fe9ff82e167e0dfafbf80c17b6d9a6e58774488264133052b12ee01c4a",
+    "models/all_euclidean_k-means++_5_text-runtime-metadata_97.json": "b7550b975bca619d5298182ace8fa44bcd3b7b874c3b3868da2aae352e6b5be9",
+    "models/all_euclidean_k-means++_5_text-runtime_11.json": "2b9a5d8f5c3766705e0e56abd3fa3562aa6a1113f37649dbe38d61a061680dd2",
+    "models/all_euclidean_k-means++_5_text-runtime_23.json": "a9f270ffc289f53b8848ba5e67839fac41874450b041fde3f9753d2b55008c7c",
+    "models/all_euclidean_k-means++_5_text-runtime_37.json": "074d087b69e0387f024098953d9b647c0b121245e6a88a750e4fa6f04897d3ef",
+    "models/all_euclidean_k-means++_5_text-runtime_53.json": "c8da23668b083ffe9a272b4dffa4d5f077b140f9df3e0afc907d0a5eca8b0af3",
+    "models/all_euclidean_k-means++_5_text-runtime_71.json": "40e33f8e65a9e128a756777167392fe832f40e862bad077040d0c226cee35516",
+    "models/all_euclidean_k-means++_5_text-runtime_97.json": "518a43642bb43cc7b5cc43cec314b05f015021671ad2334449d9f7f5d4c7a453",
+    "models/all_euclidean_k-means++_5_text_11.json": "16e8afb9b83cba5dab7ba64bfd4d890f3d54b852ebb662718ad855fa4f7b2e28",
+    "models/all_euclidean_k-means++_5_text_23.json": "4bdd75960307110061a5e6cf85b1ba1438d88e976dec409acf4f70131e07746a",
+    "models/all_euclidean_k-means++_5_text_37.json": "0b87498c535ecd58fa429e21caf076223c7eee5e81f0336d4596c66813fd484a",
+    "models/all_euclidean_k-means++_5_text_53.json": "c4c05ab2e59e5ebca3206e6ffd0a879c5a0fbb82f4c1e8b0f16fa7c9f8e93c2a",
+    "models/all_euclidean_k-means++_5_text_71.json": "fa5c501ccf9285d41bfddde4b9a0b70da1215da0b6e039fecc5768a905e68741",
+    "models/all_euclidean_k-means++_5_text_97.json": "62b67f491c945abdaf3581fc1727bcb7dc4984c2cd63e2736e15f5cd8e83b459",
+    "models/all_euclidean_k-means++_6_text_11.json": "60de0ca35ffde1b3643afa5691cd4360439ec99fe24b95b47e4e95add5e7b1e6",
+    "models/all_euclidean_k-means++_6_text_23.json": "7e988e31636fc8c07d74cfb8b65ee7cc6964b68e9587c581acc37e9dbf8df6aa",
+    "models/all_euclidean_k-means++_6_text_37.json": "3cbc322999f392267cdc9b36db373b93c79217f7028e6e9cda83657944b8e302",
+    "models/all_euclidean_k-means++_6_text_53.json": "ab6d84f5f9347f6f8572b80820d4031f354e3a62ad01d49bf6b4982451a131c9",
+    "models/all_euclidean_k-means++_6_text_71.json": "e19e1e2087f5a0c67e3beaf2a0f606bb0055caa84b106b32ed0cb222c87ebb65",
+    "models/all_euclidean_k-means++_6_text_97.json": "be87258497b46bbeb6b65510c0e721f986d373fc1b942de2ccd1737c4e603f2c",
+    "models/all_euclidean_k-means++_8_text_11.json": "300ff06d839a97cd3eb52a064f05adf034cf598f33343bc40b7d444d051824de",
+    "models/all_euclidean_k-means++_8_text_23.json": "b6180c5b5987571a54699b369874239d62d6c9d961c0b9267d781ce9df45f1ec",
+    "models/all_euclidean_k-means++_8_text_37.json": "a46bcba6e4f49b6b0e3f511e7d713d9ad9647246fb08a01f3688f77fe522658d",
+    "models/all_euclidean_k-means++_8_text_53.json": "6e1acb9976133d25cec4f28122f06ad3411531ce411531904177d0226dbb68f8",
+    "models/all_euclidean_k-means++_8_text_71.json": "a0a78dc4e14dc5a8bd071c8c97428842ccac1ce9f90d0893b311773b675083c2",
+    "models/all_euclidean_k-means++_8_text_97.json": "75d2e3a13adb5e399ca2d796909292b567640093beadc0986c7d5a1d1e4e12ba",
+    "models/all_euclidean_random_3_text_11.json": "21df8e6c740b5415edb8bb088d45d4d0c27a85eeff0dba4bc0139af5fa61d62a",
+    "models/all_euclidean_random_3_text_23.json": "64995ae4f5deceaab1ddba8411f2a1dadeddb99cf309d03675d51e6cd7943c06",
+    "models/all_euclidean_random_3_text_37.json": "2b0a6e9e02d4df531450a7cc8a60cf065c98851d0650bd707136da10128bab67",
+    "models/all_euclidean_random_3_text_53.json": "64f5eb1e787ea6a822225b69c87efc95720ac466042e41ad93f9c26049d3f016",
+    "models/all_euclidean_random_3_text_71.json": "28b6f5b3aa987adb06b03cffb4ed4e8935ea14928901b30746c203b57a94a7a6",
+    "models/all_euclidean_random_3_text_97.json": "23a981025a93e8ff4e6173e95332340b2a02b61598ed1431a7cbc58f72989d4b",
+    "models/all_euclidean_random_4_text_11.json": "eb898154d11bb53146c64ac8f139657fb45289d091671b999c706446f009a4e7",
+    "models/all_euclidean_random_4_text_23.json": "45435153b9850d6af6d499eebeadff1998abd34c6302cd7b577df28fd60b6ca6",
+    "models/all_euclidean_random_4_text_37.json": "77439bd727a3a61b9b6445d9293a3c5d18a832d1b1aa42dacd0f287d083e9b2d",
+    "models/all_euclidean_random_4_text_53.json": "4851123c0cc127ee7ff5486077a7e63dfec0b760283f7b6af5b5f6e4ef029164",
+    "models/all_euclidean_random_4_text_71.json": "98e7eba6ceec3ed0e21c9d4d1f261e6e671d34808dcccb444d3f928de329c374",
+    "models/all_euclidean_random_4_text_97.json": "329484838d14e93b97d8522a3c3dc368313ecd688aaa465884ddcb35a82610f4",
+    "models/all_euclidean_random_5_text_11.json": "fa32b8e3008cdff008611933b3051e2c92f5f2a0bd35a73d021564a346b7ec07",
+    "models/all_euclidean_random_5_text_23.json": "95ee7ce6cc9fd34a83d0ef50553c388cff7d364fdd10155db80571bd3d3fdb7d",
+    "models/all_euclidean_random_5_text_37.json": "7a063bc1c8b241887743a7427de41c7414357a109977d5066856025ba3ad2a77",
+    "models/all_euclidean_random_5_text_53.json": "298d9f57f610069706d42f72fd957a185b0bc187b9fb431b33872abb68472cb0",
+    "models/all_euclidean_random_5_text_71.json": "f621dff4e69fda16db3b7247f7256ef8cd70018296a8878598450ee34f94f00d",
+    "models/all_euclidean_random_5_text_97.json": "1809001e32caa8adc453bad0d8da730a55e1737bcd4ba65117d8e4dacbab9583",
+    "models/strict_euclidean_k-means++_3_text-runtime-metadata_11.json": "ac6fb0e5afb6ef9ae7f8581b0fd41dca628668d02729fa3f6a264a47bba63892",
+    "models/strict_euclidean_k-means++_3_text-runtime-metadata_23.json": "bed42bc0901ebfc6105928d945967ec6d263c5f2b0deff76b0d14b2c5ee46746",
+    "models/strict_euclidean_k-means++_3_text-runtime-metadata_37.json": "5135f8e40755c614aebde51af2f81c838c98b2475a146a7c901de4ee6da496a0",
+    "models/strict_euclidean_k-means++_3_text-runtime-metadata_53.json": "92528360aedc1b8be6a99d7b376e0f3071b1f6f48ceb1cb8dcaca38a7d75bb2a",
+    "models/strict_euclidean_k-means++_3_text-runtime-metadata_71.json": "d1a9d4db052bcbcbcde1e92fafe6e2cff3541fdd9c7e71d3f9e81df8be8ceedd",
+    "models/strict_euclidean_k-means++_3_text-runtime-metadata_97.json": "4b94441f5ac9800012fe7cc136767397f6dc9d1972dea93ed01120eaa75c65e8",
+    "models/strict_euclidean_k-means++_3_text_11.json": "ad8b3516cd67b06e310d52d1d9081d4e755274910bddee7319accf233cb45d5f",
+    "models/strict_euclidean_k-means++_3_text_23.json": "ed068832929931840efd9e6b944431128e7c4eecd408bd0674fc67afac1b5610",
+    "models/strict_euclidean_k-means++_3_text_37.json": "929964ef2b28be0a99d51dd751d4738ecebbd2d4bea0980ecacdf150faabecdb",
+    "models/strict_euclidean_k-means++_3_text_53.json": "61fa34ab6def7364525ffe7d04984bf9ae19520b14c2fa43f17df06ec398ed6c",
+    "models/strict_euclidean_k-means++_3_text_71.json": "c767e065ee2e0b7218a72ce0294800a9e0c6d808af7933c3a4092c82a857a333",
+    "models/strict_euclidean_k-means++_3_text_97.json": "d4fe5e0457200b439cb6eec7f8a38a42ba9b9af19c0958d01c4a26c4b5e2112f",
+    "models/strict_euclidean_k-means++_4_text-runtime-metadata_11.json": "d965bf4d8ed7b2fcd1571ef482b1f3a857159744264ee0b99092c17f686783d3",
+    "models/strict_euclidean_k-means++_4_text-runtime-metadata_23.json": "c9d4be1451cb3fdbf9538b5be40006be517ecca9c958922475d726a675d75e5a",
+    "models/strict_euclidean_k-means++_4_text-runtime-metadata_37.json": "eb6549e1257ab511f62e5d46e5dccf715079959710f1d4097ec23649704f8f7e",
+    "models/strict_euclidean_k-means++_4_text-runtime-metadata_53.json": "352711e0d5592a3a7756d1a28a286a8379aec7044ec6bda32f74add448b0e00c",
+    "models/strict_euclidean_k-means++_4_text-runtime-metadata_71.json": "be23b5685ab0f7f4b1995aad39c580efcffdba81e3d66881b14c9511a1c20bcb",
+    "models/strict_euclidean_k-means++_4_text-runtime-metadata_97.json": "a3fcbe362a28462599206b043c9448bacbc0d74d6fa9bb51e73cabf57efa1da9",
+    "models/strict_euclidean_k-means++_4_text_11.json": "c92f71c6e286402d482eda20e58de0299d0d6495c659f9fe48b450d298c9c00d",
+    "models/strict_euclidean_k-means++_4_text_23.json": "9808e67e6f27b5d4426fae2479467b22cab7dd5c0279971022ed01232bffaa29",
+    "models/strict_euclidean_k-means++_4_text_37.json": "19ad6b5e6d2a9a570aba393ebe3411ae9c6062c34aadb367bd22b6cade97f47f",
+    "models/strict_euclidean_k-means++_4_text_53.json": "76a33d80294ea2b099cbdb81d084b59a78d6201c8b4a1f97e31b96ae0ff4d8dc",
+    "models/strict_euclidean_k-means++_4_text_71.json": "c8c550e6d619416cd147bda7ad00cc92941958e3958205e73165527374d4b8fb",
+    "models/strict_euclidean_k-means++_4_text_97.json": "564cbd55e7bfafce643ec7929854fcd436972d314a3c03bb7260491f7044fb0e",
+    "models/strict_euclidean_k-means++_5_text-runtime-metadata_11.json": "94517c8d789f0de49e7dce3c009cf87049d20631fb4dd0bd1519e03e3e420dba",
+    "models/strict_euclidean_k-means++_5_text-runtime-metadata_23.json": "b2c4c3127b6b75a16af1c27918ba6724eca9cc8190b1609870b08f20518d02d1",
+    "models/strict_euclidean_k-means++_5_text-runtime-metadata_37.json": "3ca0bc14f482a82b033c9935382db7aecdaaa8ee097e242fe1d968175f4ea9cb",
+    "models/strict_euclidean_k-means++_5_text-runtime-metadata_53.json": "02a80eff451a6bb2eafb347c13b8077ba210e293298d3f3ae8843e101266995b",
+    "models/strict_euclidean_k-means++_5_text-runtime-metadata_71.json": "3d24a22bf8b4bd728abaeea30ec10e9d2761d69ec8bbb6e0bb787038cf03a334",
+    "models/strict_euclidean_k-means++_5_text-runtime-metadata_97.json": "fa2c38c14219f8ef6e3b6c9f0d8bc86a1e928a6de093a707d813905fe31a0ae0",
+    "models/strict_euclidean_k-means++_5_text_11.json": "36730b82f317a0f69adcd0d891ee359c4563c08b9927ce2a5cb35f32aa9466cc",
+    "models/strict_euclidean_k-means++_5_text_23.json": "cde1fc09cbc89457d0b22584ae2cffc563d87ccab56747438e84f78e7272b937",
+    "models/strict_euclidean_k-means++_5_text_37.json": "50bcea699b5b1471d3124d4b6d3e2712da41cdc895e86ea3855410860ce001d0",
+    "models/strict_euclidean_k-means++_5_text_53.json": "0c259461ae8e29f732679b159c603813080f7d17981dcaf49b7c0d84c1a22b57",
+    "models/strict_euclidean_k-means++_5_text_71.json": "a90d655705ed38083f25b71121e28026453d0cb7deb4f96460e8b5edddf7de9b",
+    "models/strict_euclidean_k-means++_5_text_97.json": "8191fb332df67eadb465679df50e5186709f39911c0252e21034093c6ffaedaa",
+    "parameter_comparison.csv": "45cec9532f685be1216ed9318081bad2ec0e8af182ccf0a570b77e83901030ed",
+    "stability_analysis.csv": "d296dcc96b15f1aa809632e2294d7a0849dc489f02a8aae4f08a42e6836f376b",
+    "visualization/cluster_keywords.png": "824f97aaf9bfea6acfba306b4adc5e5373eca4ec931d38604e14d326273907a5",
+    "visualization/cluster_sizes.png": "0ab2c155cd8e62b6b9ea8e7542ceec4294594cc1d1c7fe126ddbfbbb7370f2dd",
+    "visualization/pca_by_k.png": "c37b58f4d7e2939cfa4c6e6c8354eef43fb706d8aafd7f0e4d041bda32dc778e",
+    "visualization/tsne_by_k.png": "538ebff3c536ac1eeb16357701cd7c2e566270a051c684578e6ff58e3d765643"
+  }
+}

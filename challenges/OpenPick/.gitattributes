@@ -1,0 +1,5 @@
+data/** -text
+evidence/** -text
+data/experiments/** linguist-generated=true
+data/features/** linguist-generated=true
+data/apriori_v4/** linguist-generated=true

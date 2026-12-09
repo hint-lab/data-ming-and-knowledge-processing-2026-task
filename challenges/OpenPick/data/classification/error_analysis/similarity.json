@@ -1,0 +1,519 @@
+{
+  "method": "Unweighted Jaccard on cleaned word sets or observed package sets; no overlap score when either side empty.",
+  "cross_parent_pairs": 233,
+  "top": {
+    "description": [
+      {
+        "ids": [
+          9,
+          13
+        ],
+        "projects": [
+          "rasbt/mlxtend",
+          "secretflow/secretflow"
+        ],
+        "parents": [
+          "ai_work",
+          "data_work"
+        ],
+        "description": 0.3684210526315789,
+        "description_shared": [
+          "a",
+          "analysis",
+          "and",
+          "data",
+          "for",
+          "learning",
+          "machine"
+        ],
+        "runtime": 0.10714285714285714,
+        "runtime_shared": [
+          "numpy",
+          "pandas",
+          "scikit-learn"
+        ]
+      },
+      {
+        "ids": [
+          7,
+          9
+        ],
+        "projects": [
+          "ujjwalkarn/DataSciencePython",
+          "rasbt/mlxtend"
+        ],
+        "parents": [
+          "resources",
+          "ai_work"
+        ],
+        "description": 0.3333333333333333,
+        "description_shared": [
+          "analysis",
+          "and",
+          "data",
+          "learning",
+          "machine",
+          "python"
+        ],
+        "runtime": null,
+        "runtime_shared": []
+      },
+      {
+        "ids": [
+          7,
+          13
+        ],
+        "projects": [
+          "ujjwalkarn/DataSciencePython",
+          "secretflow/secretflow"
+        ],
+        "parents": [
+          "resources",
+          "data_work"
+        ],
+        "description": 0.3333333333333333,
+        "description_shared": [
+          "analysis",
+          "and",
+          "data",
+          "learning",
+          "machine"
+        ],
+        "runtime": null,
+        "runtime_shared": []
+      },
+      {
+        "ids": [
+          2,
+          130
+        ],
+        "projects": [
+          "sinaptik-ai/pandas-ai",
+          "vanna-ai/vanna"
+        ],
+        "parents": [
+          "data_work",
+          "database_work"
+        ],
+        "description": 0.28,
+        "description_shared": [
+          "chat",
+          "database",
+          "llms",
+          "sql",
+          "using",
+          "with",
+          "your"
+        ],
+        "runtime": 0.17857142857142858,
+        "runtime_shared": [
+          "pandas",
+          "pydantic",
+          "pyyaml",
+          "requests",
+          "sqlalchemy"
+        ]
+      },
+      {
+        "ids": [
+          87,
+          90
+        ],
+        "projects": [
+          "charlesdedampierre/BunkaTopics",
+          "spacetelescope/jdaviz"
+        ],
+        "parents": [
+          "ai_work",
+          "data_work"
+        ],
+        "description": 0.2727272727272727,
+        "description_shared": [
+          "and",
+          "data",
+          "visualization"
+        ],
+        "runtime": 0.03571428571428571,
+        "runtime_shared": [
+          "ipywidgets",
+          "matplotlib"
+        ]
+      },
+      {
+        "ids": [
+          39,
+          42
+        ],
+        "projects": [
+          "onnx/onnx",
+          "ddbourgin/numpy-ml"
+        ],
+        "parents": [
+          "ai_work",
+          "resources"
+        ],
+        "description": 0.25,
+        "description_shared": [
+          "learning",
+          "machine"
+        ],
+        "runtime": null,
+        "runtime_shared": []
+      },
+      {
+        "ids": [
+          7,
+          57
+        ],
+        "projects": [
+          "ujjwalkarn/DataSciencePython",
+          "clips/pattern"
+        ],
+        "parents": [
+          "resources",
+          "ai_work"
+        ],
+        "description": 0.23809523809523808,
+        "description_shared": [
+          "analysis",
+          "and",
+          "learning",
+          "machine",
+          "python"
+        ],
+        "runtime": null,
+        "runtime_shared": []
+      },
+      {
+        "ids": [
+          57,
+          90
+        ],
+        "projects": [
+          "clips/pattern",
+          "spacetelescope/jdaviz"
+        ],
+        "parents": [
+          "ai_work",
+          "data_work"
+        ],
+        "description": 0.23809523809523808,
+        "description_shared": [
+          "analysis",
+          "and",
+          "for",
+          "tools",
+          "visualization"
+        ],
+        "runtime": null,
+        "runtime_shared": []
+      },
+      {
+        "ids": [
+          13,
+          57
+        ],
+        "projects": [
+          "secretflow/secretflow",
+          "clips/pattern"
+        ],
+        "parents": [
+          "data_work",
+          "ai_work"
+        ],
+        "description": 0.21739130434782608,
+        "description_shared": [
+          "analysis",
+          "and",
+          "for",
+          "learning",
+          "machine"
+        ],
+        "runtime": null,
+        "runtime_shared": []
+      },
+      {
+        "ids": [
+          13,
+          39
+        ],
+        "projects": [
+          "secretflow/secretflow",
+          "onnx/onnx"
+        ],
+        "parents": [
+          "data_work",
+          "ai_work"
+        ],
+        "description": 0.21428571428571427,
+        "description_shared": [
+          "for",
+          "learning",
+          "machine"
+        ],
+        "runtime": 0.07692307692307693,
+        "runtime_shared": [
+          "numpy",
+          "protobuf"
+        ]
+      }
+    ],
+    "runtime": [
+      {
+        "ids": [
+          9,
+          21
+        ],
+        "projects": [
+          "rasbt/mlxtend",
+          "nfstream/nfstream"
+        ],
+        "parents": [
+          "ai_work",
+          "data_work"
+        ],
+        "description": 0.16666666666666666,
+        "description_shared": [
+          "a",
+          "analysis",
+          "data"
+        ],
+        "runtime": 0.2222222222222222,
+        "runtime_shared": [
+          "numpy",
+          "pandas"
+        ]
+      },
+      {
+        "ids": [
+          9,
+          77
+        ],
+        "projects": [
+          "rasbt/mlxtend",
+          "PlotSenseAICommunity/PlotSense"
+        ],
+        "parents": [
+          "ai_work",
+          "data_work"
+        ],
+        "description": 0.058823529411764705,
+        "description_shared": [
+          "a",
+          "and",
+          "data"
+        ],
+        "runtime": 0.21428571428571427,
+        "runtime_shared": [
+          "matplotlib",
+          "numpy",
+          "pandas"
+        ]
+      },
+      {
+        "ids": [
+          2,
+          130
+        ],
+        "projects": [
+          "sinaptik-ai/pandas-ai",
+          "vanna-ai/vanna"
+        ],
+        "parents": [
+          "data_work",
+          "database_work"
+        ],
+        "description": 0.28,
+        "description_shared": [
+          "chat",
+          "database",
+          "llms",
+          "sql",
+          "using",
+          "with",
+          "your"
+        ],
+        "runtime": 0.17857142857142858,
+        "runtime_shared": [
+          "pandas",
+          "pydantic",
+          "pyyaml",
+          "requests",
+          "sqlalchemy"
+        ]
+      },
+      {
+        "ids": [
+          2,
+          9
+        ],
+        "projects": [
+          "sinaptik-ai/pandas-ai",
+          "rasbt/mlxtend"
+        ],
+        "parents": [
+          "data_work",
+          "ai_work"
+        ],
+        "description": 0.1,
+        "description_shared": [
+          "analysis",
+          "and",
+          "data"
+        ],
+        "runtime": 0.16,
+        "runtime_shared": [
+          "matplotlib",
+          "numpy",
+          "pandas",
+          "scipy"
+        ]
+      },
+      {
+        "ids": [
+          9,
+          67
+        ],
+        "projects": [
+          "rasbt/mlxtend",
+          "holoviz/holoviews"
+        ],
+        "parents": [
+          "ai_work",
+          "data_work"
+        ],
+        "description": 0.05263157894736842,
+        "description_shared": [
+          "data"
+        ],
+        "runtime": 0.15384615384615385,
+        "runtime_shared": [
+          "numpy",
+          "pandas"
+        ]
+      },
+      {
+        "ids": [
+          23,
+          130
+        ],
+        "projects": [
+          "alpacahq/alpaca-mcp-server",
+          "vanna-ai/vanna"
+        ],
+        "parents": [
+          "ai_work",
+          "database_work"
+        ],
+        "description": 0.024390243902439025,
+        "description_shared": [
+          "your"
+        ],
+        "runtime": 0.15384615384615385,
+        "runtime_shared": [
+          "click",
+          "httpx"
+        ]
+      },
+      {
+        "ids": [
+          21,
+          39
+        ],
+        "projects": [
+          "nfstream/nfstream",
+          "onnx/onnx"
+        ],
+        "parents": [
+          "data_work",
+          "ai_work"
+        ],
+        "description": 0.0,
+        "description_shared": [],
+        "runtime": 0.14285714285714285,
+        "runtime_shared": [
+          "numpy"
+        ]
+      },
+      {
+        "ids": [
+          122,
+          130
+        ],
+        "projects": [
+          "pathwaycom/serviette",
+          "vanna-ai/vanna"
+        ],
+        "parents": [
+          "ai_work",
+          "database_work"
+        ],
+        "description": 0.0625,
+        "description_shared": [
+          "with",
+          "your"
+        ],
+        "runtime": 0.14285714285714285,
+        "runtime_shared": [
+          "httpx",
+          "pydantic",
+          "pyyaml"
+        ]
+      },
+      {
+        "ids": [
+          77,
+          87
+        ],
+        "projects": [
+          "PlotSenseAICommunity/PlotSense",
+          "charlesdedampierre/BunkaTopics"
+        ],
+        "parents": [
+          "data_work",
+          "ai_work"
+        ],
+        "description": 0.07317073170731707,
+        "description_shared": [
+          "and",
+          "data",
+          "visualization"
+        ],
+        "runtime": 0.13333333333333333,
+        "runtime_shared": [
+          "matplotlib",
+          "openai",
+          "pandas",
+          "python-dotenv"
+        ]
+      },
+      {
+        "ids": [
+          2,
+          87
+        ],
+        "projects": [
+          "sinaptik-ai/pandas-ai",
+          "charlesdedampierre/BunkaTopics"
+        ],
+        "parents": [
+          "data_work",
+          "ai_work"
+        ],
+        "description": 0.09523809523809523,
+        "description_shared": [
+          "and",
+          "data"
+        ],
+        "runtime": 0.12195121951219512,
+        "runtime_shared": [
+          "matplotlib",
+          "openai",
+          "pandas",
+          "pydantic",
+          "python-dotenv"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "request": "GET http://127.0.0.1:6543/health",
+    "request_headers": {
+      "Cache-Control": "no-cache"
+    },
+    "status": 200,
+    "headers": {
+      "Date": "Sun, 29 Nov 2026 04:30:17 GMT",
+      "Server": "WSGIServer/0.2 CPython/3.11.0",
+      "Content-Type": "text/plain; charset=UTF-8",
+      "Content-Length": "2"
+    },
+    "body_bytes": 2,
+    "response_sha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df",
+    "label": "health",
+    "file_sha256": null,
+    "body_text": "ok"
+  },
+  {
+    "request": "GET http://127.0.0.1:6543/map.png",
+    "request_headers": {
+      "Cache-Control": "no-cache"
+    },
+    "status": 404,
+    "headers": {
+      "Date": "Sun, 29 Nov 2026 04:30:17 GMT",
+      "Server": "WSGIServer/0.2 CPython/3.11.0",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Content-Length": "0"
+    },
+    "body_bytes": 0,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "label": "before_handoff",
+    "file_sha256": null
+  },
+  {
+    "request": "GET http://127.0.0.1:6543/map.png",
+    "request_headers": {
+      "Cache-Control": "no-cache"
+    },
+    "status": 200,
+    "headers": {
+      "Date": "Sun, 29 Nov 2026 04:30:18 GMT",
+      "Server": "WSGIServer/0.2 CPython/3.11.0",
+      "Content-Type": "image/png",
+      "Content-Length": "3154"
+    },
+    "body_bytes": 3154,
+    "response_sha256": "65a599a290a985e3a762b0f39c6891713b36543a74fd3a6d0d1365b51d63141f",
+    "label": "first_png",
+    "file_sha256": "65a599a290a985e3a762b0f39c6891713b36543a74fd3a6d0d1365b51d63141f",
+    "matches_file": true
+  },
+  {
+    "request": "GET http://127.0.0.1:6543/map.png",
+    "request_headers": {
+      "Cache-Control": "no-cache"
+    },
+    "status": 200,
+    "headers": {
+      "Date": "Sun, 29 Nov 2026 04:30:19 GMT",
+      "Server": "WSGIServer/0.2 CPython/3.11.0",
+      "Content-Type": "image/png",
+      "Content-Length": "3153"
+    },
+    "body_bytes": 3153,
+    "response_sha256": "756c55d8201c80bb5e1170a379a9ab4918d4dba00e2f6b20dbb52e2512a8ac3e",
+    "label": "second_png",
+    "file_sha256": "756c55d8201c80bb5e1170a379a9ab4918d4dba00e2f6b20dbb52e2512a8ac3e",
+    "matches_file": true
+  },
+  {
+    "request": "GET http://127.0.0.1:6543/map.png",
+    "request_headers": {
+      "Cache-Control": "no-cache"
+    },
+    "status": 404,
+    "headers": {
+      "Date": "Sun, 29 Nov 2026 04:30:19 GMT",
+      "Server": "WSGIServer/0.2 CPython/3.11.0",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Content-Length": "0"
+    },
+    "body_bytes": 0,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "label": "after_removal",
+    "file_sha256": null
+  }
+]

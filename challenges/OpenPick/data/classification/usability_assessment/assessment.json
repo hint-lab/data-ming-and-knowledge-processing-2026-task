@@ -1,0 +1,12 @@
+{
+  "candidate_screening": "assistive_only_offline_shadow",
+  "ranking": "not_recommended",
+  "unseen_autoclassification": "not_recommended",
+  "multi_purpose": "assistive_only_existing_label_schema",
+  "retain_exploratory_svm": true,
+  "recommended_optional_review_sample": [
+    30,
+    40
+  ],
+  "new_reviews_started": 0
+}
