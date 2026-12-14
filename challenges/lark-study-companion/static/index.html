@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>云雀 · 伴学自习室与资料库</title>
+    <link rel="icon" type="image/png" href="favicon.png?v={{asset_version}}" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v={{asset_version}}" />
+    <link rel="stylesheet" href="styles.css?v={{asset_version}}" />
+    <link rel="stylesheet" href="companion.css?v={{asset_version}}" />
+  </head>
+  <body>
+    <main class="app-shell companion-app" id="appShell" data-view="home">
+      <button class="sidebar-scrim" id="sidebarScrim" type="button" aria-label="关闭菜单"></button>
+
+      <section class="workspace">
+        <div class="workspace-bg" aria-hidden="true"></div>
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="home-back" id="homeBackButton" type="button" hidden aria-label="返回主界面"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" /></svg><span>返回</span></button>
+            <button class="companion-brand" id="brandHomeButton" type="button" aria-label="云雀主界面">
+              <span class="brand-logo"><img src="branding/icon.png?v={{asset_version}}" alt="" /></span>
+              <span>云雀</span>
+            </button>
+            <button class="icon-button mobile-menu" id="mobileSidebarToggle" type="button" aria-label="打开菜单">
+              <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+            </button>
+            <h2 id="activeViewTitle" hidden>主界面</h2>
+          </div>
+
+          <nav class="main-nav top-nav" id="appSidebar" aria-label="主导航">
+            <button class="nav-item is-active" id="sidebarHomeTab" data-view="home" type="button"><span>主界面</span></button>
+            <button class="nav-item" id="sidebarStudyTab" data-view="study" type="button"><span>自习室</span></button>
+            <button class="nav-item" id="sidebarLibraryTab" data-view="library" type="button"><span>资料库</span></button>
+          </nav>
+
+          <div class="topbar-right" hidden aria-hidden="true"></div>
+        </header>
+
+        <div class="companion-stage" id="companionStage" aria-label="坐着的云雀"><div class="character-mount" id="mainCharacter"></div><span class="character-ground"></span></div>
+        <section class="view-stack">
+          <section class="app-view home-view is-active" id="homeView" aria-label="云雀主页">
+            <nav class="home-quick-cards" id="orbitNav" aria-label="云雀快捷方式">
+              <button class="home-quick-card" data-shortcut-id="study" data-open-view="study" type="button">
+                <div class="quick-card-head">
+                  <strong>自习室</strong>
+                  <span class="quick-tag">专注</span>
+                </div>
+                <span class="quick-sub">安静陪伴，一起拆解问题</span>
+              </button>
+              <button class="home-quick-card" data-shortcut-id="library" data-open-view="library" type="button">
+                <div class="quick-card-head">
+                  <strong>资料库</strong>
+                  <span class="quick-tag">阅读</span>
+                </div>
+                <span class="quick-sub">整理笔记、阅读与知识脉络</span>
+              </button>
+            </nav>
+            <div class="lark-greeting-wrap">
+              <button class="lark-greeting-bubble" id="larkGreetingBubble" type="button" title="点击让云雀换一句问候">
+                <span class="lark-greeting-dot" aria-hidden="true"></span>
+                <span class="lark-greeting-text" id="larkGreetingText"></span>
+              </button>
+            </div>
+          </section>
+
+          <!-- 独立学习聊天页面（自习室） -->
+          <section class="app-view study-view" id="studyView">
+            <div class="study-workspace-layout">
+              <!-- 云雀与自习室对话框中间：新建按钮 + 无边框轮盘式 Session 列表 -->
+              <aside class="study-wheel-column" aria-label="自习室轮盘列表">
+                <button class="study-new-pill-btn" id="newStudySessionBtn" type="button">
+                  <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>新建自习室</span>
+                </button>
+                <div class="study-wheel-stage" id="studyWheelStage" title="滚动鼠标滚轮或点击条目切换自习室">
+                  <div class="study-wheel-list" id="studySessionWheel" role="listbox" aria-label="切换学习会话">
+                    <!-- 动态渲染轮盘项 -->
+                  </div>
+                </div>
+                <select id="studySessionSelect" hidden aria-hidden="true"></select>
+              </aside>
+
+              <!-- 右侧自习室对话框 -->
+              <article class="study-panel">
+                <header class="study-header">
+                  <div class="study-header-info">
+                    <strong id="currentStudySessionTitle">自习室</strong>
+                    <span class="study-badge" id="currentStudySubject">专注自习室</span>
+                  </div>
+                  <div class="study-header-actions">
+                    <button class="header-action" id="studyFilesToggle" type="button" aria-expanded="false" title="选择本自习室关联的学习资料">
+                      <svg class="header-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                      <span>关联资料</span><b id="studyFilesCount">0</b>
+                    </button>
+                    <button class="header-action card-expand-btn" id="studyExpandToggle" type="button" aria-pressed="false" title="展开全屏">
+                      <svg class="header-action-icon expand-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" /></svg>
+                      <svg class="header-action-icon collapse-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7" /></svg>
+                      <span>展开</span>
+                    </button>
+                  </div>
+                </header>
+
+                <div class="study-chat-list" id="studyChatList"></div>
+
+                <form class="composer study-composer" id="studyForm">
+                  <div class="pending-attachments" id="studyPendingAttachments" hidden></div>
+                  <input id="studyAttachmentInput" type="file" accept="image/*,audio/*,.pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.csv,.txt,.md,.json,.py,.js,.ts,.html,.css,.java,.c,.cpp" multiple hidden />
+                  <textarea id="studyMessageInput" rows="2" placeholder="向云雀提问：这道题怎么解、考点怎么推导、概念怎么理解……"></textarea>
+                  <button class="attachment-button" id="studyAttachmentButton" type="button" aria-label="添加学习资料或媒体" title="上传题目图片、音频、PDF 或文档"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg></button>
+                  <button class="send-button" id="studySendButton" type="submit" aria-label="发送" title="发送">
+                    <svg viewBox="0 0 24 24"><path d="m4 4 17 8-17 8 3-8-3-8zM7 12h14" /></svg>
+                  </button>
+                </form>
+              </article>
+            </div>
+          </section>
+
+          <section class="app-view library-view" id="libraryView">
+            <div class="library-panel" id="libraryPanel">
+              <header class="library-header" id="libraryHeader">
+                <div class="library-title-group">
+                  <h3>学习资料库</h3>
+                  <div class="library-mode-switch" id="libraryModeSwitch" role="tablist" aria-label="资料库视图模式">
+                    <button type="button" class="lib-mode-btn is-active" data-lib-mode="cards">资料卡片</button>
+                    <button type="button" class="lib-mode-btn" data-lib-mode="graph">知识图谱</button>
+                  </div>
+                  <div class="library-filters" id="libraryFilterBar" role="tablist" aria-label="按文件类型筛选">
+                    <button type="button" class="lib-filter-pill is-active" data-lib-filter="all">全部</button>
+                    <button type="button" class="lib-filter-pill" data-lib-filter="pdf">PDF</button>
+                    <button type="button" class="lib-filter-pill" data-lib-filter="pptx">PPT</button>
+                    <button type="button" class="lib-filter-pill" data-lib-filter="docx">Word</button>
+                    <button type="button" class="lib-filter-pill" data-lib-filter="markdown">Markdown</button>
+                    <button type="button" class="lib-filter-pill" data-lib-filter="code">代码</button>
+                  </div>
+                </div>
+                <div class="library-actions">
+                  <input id="studyLibraryUploadInput" type="file" accept="image/*,audio/*,.pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.csv,.txt,.md,.json,.py,.js,.ts,.html,.css,.java,.c,.cpp" multiple hidden />
+                  <button type="button" class="button button-primary" id="studyLibraryUploadBtn">+ 上传资料</button>
+                </div>
+              </header>
+
+              <div class="library-cards-grid" id="libraryCardsGrid"></div>
+
+              <!-- 关联规则挖掘 · 无向知识图谱 -->
+              <div class="library-graph-shell" id="libraryGraphShell" hidden>
+                <div class="library-graph-canvas-wrap">
+                  <div class="library-graph-stats" id="libraryGraphStats">正在基于关联规则挖掘知识图谱…</div>
+                  <svg class="library-graph-svg" id="libraryGraphSvg" viewBox="0 0 820 520" preserveAspectRatio="xMidYMid meet"></svg>
+                </div>
+                <aside class="library-graph-card" id="libraryGraphNodeCard" hidden>
+                  <header class="graph-card-head">
+                    <div>
+                      <strong id="graphNodeTitle">概念节点</strong>
+                      <div class="graph-card-meta" id="graphNodeMeta"></div>
+                    </div>
+                    <button type="button" class="icon-button" id="graphNodeCloseBtn" aria-label="关闭卡片">×</button>
+                  </header>
+                  <div class="graph-card-section-title">关联度最高的切片</div>
+                  <div class="graph-card-chunks" id="graphNodeChunks"></div>
+                  <div class="graph-card-divider" aria-hidden="true"></div>
+                  <div class="graph-card-qa-scroll">
+                    <div class="graph-card-answer" id="graphNodeAnswer" hidden></div>
+                  </div>
+                  <form class="graph-card-ask-form" id="graphNodeAskForm">
+                    <input type="text" id="graphNodeAskInput" placeholder="直接针对该节点提问（不写入对话历史）…" autocomplete="off" />
+                    <button type="submit" class="button button-primary" id="graphNodeAskSubmit">提问</button>
+                  </form>
+                </aside>
+              </div>
+
+              <!-- 内置分栏阅读器：左侧文件列表 + 叉键退出，右侧内置阅读器 -->
+              <div class="library-reader-shell" id="libraryReaderShell" hidden>
+                <aside class="lib-reader-sidebar">
+                  <header class="lib-reader-side-head">
+                    <button type="button" class="lib-reader-close-btn" id="libraryReaderCloseBtn" title="退出阅读" aria-label="退出阅读">×</button>
+                    <strong>资料列表</strong>
+                  </header>
+                  <div class="lib-reader-file-list" id="libraryReaderFileList"></div>
+                </aside>
+                <section class="lib-reader-main">
+                  <header class="lib-reader-main-head">
+                    <div>
+                      <strong id="libraryReaderTitle">文档阅读</strong>
+                      <span class="lib-reader-sub" id="libraryReaderSub"></span>
+                    </div>
+                    <div class="lib-reader-tabs" id="libraryReaderTabs">
+                      <button type="button" class="lib-reader-tab is-active" data-reader-tab="read">内置阅读</button>
+                      <button type="button" class="lib-reader-tab" data-reader-tab="chunks">切片与主题词</button>
+                    </div>
+                  </header>
+                  <div class="lib-reader-body" id="libraryReaderBody"></div>
+                </section>
+              </div>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <!-- 新建自习室弹窗 -->
+    <div class="modal-backdrop" id="newStudySessionModal" hidden>
+      <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="newStudyTitle">
+        <h3 id="newStudyTitle">新建自习室</h3>
+        <p>为自习室指定学科科目和重点目标，云雀将以专属辅导导师身份进行互动答疑。</p>
+
+        <form id="newStudySessionForm" style="margin: 16px 0;">
+          <div class="profile-form-grid">
+            <label class="field-item">
+              <span>学科科目 <b style="color: #e05252;">*</b></span>
+              <input id="newStudySubjectInput" required />
+            </label>
+            <label class="field-item">
+              <span>自习主题 / 章节</span>
+              <input id="newStudyTopicInput" />
+            </label>
+            <label class="field-item full-width">
+              <span>辅导期望与要求（可选）</span>
+              <input id="newStudySeedInput" placeholder="例如：请多用启发式提问，引导我思考解题第一步" />
+            </label>
+          </div>
+          <div class="button-row align-end" style="margin-top:16px;">
+            <button class="button" id="newStudyCancelBtn" type="button">取消</button>
+            <button class="button button-primary" id="newStudyConfirmBtn" type="submit">立即开启</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- 自习室关联资料弹窗卡片 -->
+    <div class="modal-backdrop study-files-modal" id="studyFilesDrawer" hidden>
+      <section class="modal-card study-files-popup-card" role="dialog" aria-modal="true" aria-label="本自习室关联资料">
+        <div class="study-files-drawer-head">
+          <div class="study-files-drawer-title">
+            <strong>本自习室关联资料</strong>
+            <span id="studyFilesSummary">勾选当前会话可读取的资料（不勾选则不检索其他资料）</span>
+          </div>
+          <div class="study-files-drawer-btns">
+            <button type="button" class="header-action" id="studyFilesFilterLinkedBtn" aria-pressed="false">仅看已关联</button>
+            <button type="button" class="header-action" id="studyGoLibraryBtn">去资料库管理</button>
+            <button type="button" class="header-action" id="studyFilesCloseBtn" aria-label="关闭">×</button>
+          </div>
+        </div>
+        <div class="study-files-list" id="studyFilesList"></div>
+      </section>
+    </div>
+
+    <div class="companion-toast" id="companionToast" role="status" aria-live="polite" hidden></div>
+    <dialog class="study-chunk-modal" id="studyChunkModal" aria-labelledby="studyChunkModalTitle">
+      <div class="study-chunk-modal-head">
+        <div>
+          <strong id="studyChunkModalTitle">切片详情</strong>
+          <div class="study-chunk-modal-sub" id="studyChunkModalSub"></div>
+        </div>
+        <button class="dialog-close icon-button" id="studyChunkModalClose" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="study-chunk-modal-body" id="studyChunkModalBody"></div>
+    </dialog>
+
+    <script src="app.js?v={{asset_version}}"></script>
+    <script type="module" src="companion.js?v={{asset_version}}"></script>
+  </body>
+</html>
