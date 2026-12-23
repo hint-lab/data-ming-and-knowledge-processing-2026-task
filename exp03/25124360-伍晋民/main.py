@@ -1497,16 +1497,27 @@ def cmd_finalize(args):
     (out / "triples_final.json").write_text(
         json.dumps(kept, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # 实验 4 只需要这几个字段，单独出一份精简版
-    slim = [{k: r[k] for k in ("head", "head_type", "relation", "tail", "tail_type",
-                               "doc_id", "para_id", "evidence", "verification")}
-            for r in kept]
+    # 实验 4 只需要这几个字段，单独出一份精简版。
+    # 同时按课件命名补一份 scope_* 字段，标明每条事实的核对范围（文档/段落/证据句）。
+    slim = []
+    for r in kept:
+        row = {k: r[k] for k in ("head", "head_type", "relation", "tail", "tail_type",
+                                 "doc_id", "para_id", "evidence", "verification")}
+        row["scope_doc_id"] = r["doc_id"]
+        row["scope_para_id"] = r["para_id"]
+        row["scope_evidence"] = r["evidence"]
+        slim.append(row)
     write_rows(slim, out / "triples_for_exp4.csv",
                fields=["head", "head_type", "relation", "tail", "tail_type",
-                       "doc_id", "para_id", "evidence", "verification"])
+                       "doc_id", "para_id", "evidence", "verification",
+                       "scope_doc_id", "scope_para_id", "scope_evidence"])
+    # 与课件命名对齐：实验 4 的输入既可用 CSV，也可直接用 verified.json
+    (out / "verified.json").write_text(
+        json.dumps(slim, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"保留 {len(kept)} 条，剔除 {dropped} 条 → {out / 'triples_final.csv'}")
     print(f"实验 4 输入 → {out / 'triples_for_exp4.csv'}")
+    print(f"实验 4 输入（JSON） → {out / 'verified.json'}")
 
 
 def cmd_flow(args):
